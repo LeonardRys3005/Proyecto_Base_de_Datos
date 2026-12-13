@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% block titulo %}Expediente {{ a.num_expediente }}{% endblock %}
+{% block cuerpo %}<h1>Expediente {{ a.num_expediente }}</h1>
+<p>{{ a.juzgado }} · {{ a.alcaldia }} · <span class="tag {{ a.estado }}">{{ a.estado }}</span> · inicio {{ a.fecha_inicio }} · {{ a.materia }}
+{% for d in detalle %} · {{ d.detalle }}{% if d.monto_reclamado %} (${{ '{:,.2f}'.format(d.monto_reclamado) }}){% endif %}{% endfor %}</p>
+<div class="grid">
+<section class="card"><h2>Abogados</h2><table><tbody>{% for b in abogados %}<tr><td>{{ b.nombre }}</td><td class="mut">{{ b.nombre_rol }}</td></tr>{% endfor %}</tbody></table></section>
+<section class="card"><h2>Partes</h2><table><tbody>{% for p in partes %}<tr><td>{{ p.nombre }}{% if p.es_cliente %} <span class="tag">cliente</span>{% endif %}</td><td class="mut">{{ p.rol_procesal }}</td></tr>{% endfor %}</tbody></table></section>
+</div>
+<h2>Audiencias</h2><table><thead><tr><th>Fecha</th><th>Hora</th><th>Sala</th><th>Abogado</th><th>Resultado</th></tr></thead><tbody>
+{% for u in audiencias %}<tr><td>{{ u.fecha }}</td><td>{{ u.hora.strftime('%H:%M') }}</td><td>{{ u.sala }}</td><td>{{ u.abogado }} ({{ u.rol }})</td><td>{{ u.resultado or '—' }}</td></tr>{% else %}<tr><td colspan="5" class="mut">Sin audiencias.</td></tr>{% endfor %}</tbody></table>
+<h2>Actuaciones ({{ a.total_actuaciones }})</h2>
+{% if a.estado == 'activo' %}<form class="fila" method="post" action="{{ url_for('nueva_actuacion', id_asunto=a.id_asunto) }}"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label>Tipo<select name="tipo">{% for t in ['promocion','acuerdo','notificacion','contestacion','audiencia','sentencia','recurso'] %}<option>{{ t }}</option>{% endfor %}</select></label>
+<label>Fecha<input type="date" name="fecha" required></label><label>Días de término (opcional)<input type="number" name="dias_termino" min="1"></label>
+<label>Descripción<input name="descripcion"></label><button>Registrar actuación</button></form>{% endif %}
+<table><thead><tr><th>#</th><th>Fecha</th><th>Tipo</th><th>Descripción</th><th>Término</th></tr></thead><tbody>
+{% for x in actuaciones %}<tr><td>{{ x.no_actuacion }}</td><td>{{ x.fecha }}</td><td>{{ x.tipo }}</td><td>{{ x.descripcion or '—' }}</td><td>{{ x.vence or '' }}</td></tr>{% endfor %}</tbody></table>
+{% if a.estado in ('activo','suspendido') %}<h2>Cerrar asunto</h2><form class="fila" method="post" action="{{ url_for('cerrar', id_asunto=a.id_asunto) }}"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label>Estado final<select name="estado_final"><option>concluido</option><option>archivado</option></select></label><button class="sec">Cerrar</button>
+<span class="mut">Se rechaza si quedan términos sin cumplir.</span></form>{% endif %}{% endblock %}

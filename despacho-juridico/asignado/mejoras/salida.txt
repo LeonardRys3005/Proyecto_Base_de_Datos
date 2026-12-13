@@ -1,0 +1,64 @@
+NOTICE:  database "data_warehouse_mejoras" does not exist, skipping
+
+########## m1-restricciones-dominio
+== ANTES: filas =
+ hechos 
+--------
+  70886
+(1 row)
+
+   ^ ANTES: el INSERT con consumo_total = -999 se ACEPTO (se revierte a continuación)
+   ^ ANTES: el INSERT con mes=13 y bimestre=9 se ACEPTO (se revierte)
+== CAMBIO
+== DESPUÉS
+psql:/home/claude/despacho-juridico/asignado/mejoras/m1-restricciones-dominio.sql:32: ERROR:  new row for relation "fact_consumo_agua" violates check constraint "ck_consumo_no_negativo"
+psql:/home/claude/despacho-juridico/asignado/mejoras/m1-restricciones-dominio.sql:35: ERROR:  new row for relation "dim_tiempo" violates check constraint "ck_bimestre"
+   ^ DESPUÉS: ambos INSERT deben mostrar ERROR (violates check constraint)
+ hechos_sin_cambio 
+-------------------
+             70886
+(1 row)
+
+
+########## m2-vista-grano-colonia
+== ANTES (sobre la tabla de hechos)
+ filas | combinaciones |  suma_total  
+-------+---------------+--------------
+ 70886 |         10641 | 120357145.33
+(1 row)
+
+== CAMBIO
+== DESPUÉS (sobre la vista)
+ filas | combinaciones |  suma_total  | max_renglones_colapsados 
+-------+---------------+--------------+--------------------------
+ 10641 |         10641 | 120357145.33 |                      111
+(1 row)
+
+== Comprobación: la vista es única por (fecha, colonia, índice) y la suma coincide
+ mismo_grano | misma_suma 
+-------------+------------
+ t           | t
+(1 row)
+
+== Uso: colonias distintas con consumo en el bimestre 1 (antes COUNT(*) sobrecontaba)
+ filas_hechos_b1 | colonias_b1 
+-----------------+-------------
+           23266 |        1553
+(1 row)
+
+
+########## m3-rol-solo-lectura
+== ANTES: el rol actual puede borrar
+   ^ DELETE aceptado (0 filas, pero sin error de permisos)
+== CAMBIO
+psql:/home/claude/despacho-juridico/asignado/mejoras/m3-rol-solo-lectura.sql:10: NOTICE:  role "dw_lectura" does not exist, skipping
+== DESPUÉS: como dw_lectura
+ hechos_visibles 
+-----------------
+           70886
+(1 row)
+
+psql:/home/claude/despacho-juridico/asignado/mejoras/m3-rol-solo-lectura.sql:20: ERROR:  permission denied for table fact_consumo_agua
+psql:/home/claude/despacho-juridico/asignado/mejoras/m3-rol-solo-lectura.sql:21: ERROR:  permission denied for table dim_indice_des
+psql:/home/claude/despacho-juridico/asignado/mejoras/m3-rol-solo-lectura.sql:22: ERROR:  permission denied for table dim_indice_des
+   ^ DESPUÉS: DELETE, UPDATE e INSERT deben mostrar ERROR: permission denied

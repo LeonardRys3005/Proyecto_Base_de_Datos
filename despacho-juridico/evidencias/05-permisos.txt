@@ -1,0 +1,50 @@
+== despacho_app (la aplicación web y la carga)
+OK     [despacho_app] PERMITIDO: leer asuntos
+OK     [despacho_app] PERMITIDO: actualizar un juzgado (necesario para la carga)
+OK     [despacho_app] NEGADO:    borrar asuntos (la aplicación no borra)
+         gestor: ERROR:  permission denied for table asunto
+OK     [despacho_app] NEGADO:    borrar una tabla
+         gestor: ERROR:  must be owner of table juzgado
+OK     [despacho_app] NEGADO:    ejecutar un procedimiento (llega hasta su validación, no hay error de permiso)
+         gestor: ERROR:  El asunto 999999 no existe
+== despacho_consulta (reportes, solo lectura)
+OK     [despacho_consulta] PERMITIDO: leer la vista resumen de asuntos
+OK     [despacho_consulta] PERMITIDO: leer el catálogo de juzgados
+OK     [despacho_consulta] NEGADO:    leer datos personales de las partes
+         gestor: ERROR:  permission denied for table parte
+OK     [despacho_consulta] NEGADO:    modificar un juzgado
+         gestor: ERROR:  permission denied for table juzgado
+OK     [despacho_consulta] NEGADO:    ejecutar un procedimiento
+         gestor: ERROR:  permission denied for procedure cerrar_asunto
+== despacho_admin (migraciones y mantenimiento)
+OK     [despacho_admin] PERMITIDO: leer cualquier tabla
+OK     [despacho_admin] PERMITIDO: modificar datos
+== REVOKE: se retira UPDATE sobre juzgado al rol de la aplicación
+OK     [despacho_app] NEGADO:    la misma operación de antes, ahora sin permiso
+         gestor: ERROR:  permission denied for table juzgado
+OK     [despacho_app] PERMITIDO: con GRANT de nuevo vuelve a funcionar
+== Matriz de permisos (S=SELECT I=INSERT U=UPDATE D=DELETE; - = ninguno)
+| Objeto | despacho_admin | despacho_app | despacho_consulta |
+|---|---|---|---|
+| v_agenda_audiencias | SIUD | S | S |
+| v_asunto_resumen | SIUD | S | S |
+| v_asuntos_activos | SIUD | S | S |
+| v_terminos_pendientes | SIUD | S | S |
+| abogado | SIUD | SIU | S |
+| actuacion | SIUD | SIU | - |
+| asunto | SIUD | SIU | - |
+| audiencia | SIUD | SIU | - |
+| bitacora_asunto | SIUD | S | - |
+| correo_parte | SIUD | SIU | - |
+| intervencion | SIUD | SIU | - |
+| juicio_civil | SIUD | SIU | - |
+| juicio_familiar | SIUD | SIU | - |
+| juzgado | SIUD | SIU | S |
+| parte | SIUD | SIU | - |
+| participacion | SIUD | SIU | - |
+| persona_fisica | SIUD | SIU | - |
+| persona_moral | SIUD | SIU | - |
+| rol | SIUD | SIU | S |
+| telefono_parte | SIUD | SIU | - |
+| termino | SIUD | SIU | - |
+== Permisos: todo como se esperaba

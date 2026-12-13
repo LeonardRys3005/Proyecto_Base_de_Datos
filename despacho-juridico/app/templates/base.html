@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block titulo %}Despacho{% endblock %} · Despacho jurídico</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}"></head>
+<body><header><nav><span class="marca">Despacho jurídico</span>
+<a href="{{ url_for('inicio') }}">Inicio</a><a href="{{ url_for('asuntos') }}">Asuntos</a><a href="{{ url_for('registro') }}">Registrar asunto</a></nav></header>
+<main>{% for cat, m in get_flashed_messages(with_categories=true) %}<p class="msg {{ cat }}">{{ m }}</p>{% endfor %}
+{% block cuerpo %}{% endblock %}</main></body></html>

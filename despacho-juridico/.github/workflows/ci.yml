@@ -1,0 +1,23 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir y correr TODAS las pruebas (falla si una falla)
+        run: docker compose run --build --rm pruebas
+      - name: Guardar la evidencia generada
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias
+          path: |
+            evidencias/
+            permisos/
+            consultas.md
+            algebra/algebra.md
+            calculo/calculo-relacional.md

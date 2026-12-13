@@ -1,0 +1,57 @@
+== Granularidad: tabla de hechos, dimensiones y cuántas filas hay
+       tabla       | count 
+-------------------+-------
+ fact_consumo_agua | 70886
+ fact_clima        |   181
+ dim_tiempo        |   181
+ dim_ubicacion     |  1553
+ dim_indice_des    |     4
+(5 rows)
+
+== Claves foráneas declaradas en el esquema
+      hechos       |               conname                |   dimension    
+-------------------+--------------------------------------+----------------
+ fact_consumo_agua | fact_consumo_agua_id_indice_des_fkey | dim_indice_des
+ fact_consumo_agua | fact_consumo_agua_id_tiempo_fkey     | dim_tiempo
+ fact_consumo_agua | fact_consumo_agua_id_ubicacion_fkey  | dim_ubicacion
+ fact_clima        | fact_clima_id_tiempo_fkey            | dim_tiempo
+(4 rows)
+
+== Hechos que apuntan a dimensiones inexistentes (todo debe ser 0)
+     comprobacion     | count 
+----------------------+-------
+ clima -> tiempo      |     0
+ consumo -> tiempo    |     0
+ consumo -> indice    |     0
+ consumo -> ubicacion |     0
+(4 rows)
+
+== Nulos en las claves foráneas de los hechos (todo debe ser 0)
+ tiempo_nulo | ubicacion_nula | indice_nulo 
+-------------+----------------+-------------
+           0 |              0 |           0
+(1 row)
+
+== Hallazgo sobre la granularidad: (fecha, colonia, índice) NO identifica un renglón de hechos
+ filas | combinaciones_distintas 
+-------+-------------------------
+ 70886 |                   10641
+(1 row)
+
+ veces_repetida | combinaciones 
+----------------+---------------
+              1 |          2509
+              2 |          1630
+              3 |          1155
+              4 |           794
+              5 |           618
+(5 rows)
+
+== Las fechas de los hechos son solo 3 (una por bimestre): el tiempo se registra al cierre del bimestre
+   fecha    | bimestre | filas 
+------------+----------+-------
+ 2019-02-28 |        1 | 23266
+ 2019-04-30 |        2 | 23870
+ 2019-06-30 |        3 | 23750
+(3 rows)
+

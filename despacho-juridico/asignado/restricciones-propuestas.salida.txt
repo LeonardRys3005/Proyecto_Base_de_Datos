@@ -1,0 +1,9 @@
+== Propuesta 1: CHECK (consumo_total >= 0) -- el agua consumida no puede ser negativa
+ALTER TABLE
+   -> se acepta: los datos la cumplen
+== Propuesta 2: CHECK (bimestre BETWEEN 1 AND 6) y (mes BETWEEN 1 AND 12) en dim_tiempo
+ALTER TABLE
+ALTER TABLE
+   -> se acepta: los datos la cumplen
+== Propuesta 3: UNIQUE (id_tiempo, id_ubicacion, id_indice_des) -- una fila de hechos por fecha, colonia e índice
+psql:despacho-juridico/asignado/restricciones-propuestas.sql:12: ERROR:  could not create unique index "uq_grano"

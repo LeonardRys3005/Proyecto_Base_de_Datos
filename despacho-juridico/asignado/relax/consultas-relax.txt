@@ -1,0 +1,16 @@
+-- ============================================================
+-- Consultas para RelaX (pestaña "Relational Algebra", escribe el texto, no los símbolos)
+-- Se ejecutan una por una, con el grupo grupo-agua.txt cargado.
+-- Resultados esperados: ver resultado-esperado.txt (sobre la misma muestra).
+-- ============================================================
+
+-- Consulta 1: selección y proyección
+pi colonia, latitud, longitud ( sigma alcaldia = 'CUAUHTEMOC' ( dim_ubicacion ) )
+
+-- Consulta 2: reunión natural y agrupación
+gamma alcaldia; sum(consumo_total)->total ( fact_consumo_agua join dim_ubicacion )
+
+-- Consulta 3: reunión de dos agregaciones (con asignaciones)
+A = gamma anio, bimestre; sum(consumo_total)->total_agua ( fact_consumo_agua join dim_tiempo )
+C = gamma anio, bimestre; avg(temp_promedio)->temp_prom, sum(lluvia_total)->lluvia ( fact_clima join dim_tiempo )
+A join C

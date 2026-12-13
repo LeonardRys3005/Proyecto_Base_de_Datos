@@ -1,0 +1,38 @@
+== Vista de REPORTE: v_agenda_audiencias (próximas 5 audiencias a partir del 14-dic-2026)
+   fecha    |   hora   |       juzgado        | num_expediente |          abogado           |     rol     
+------------+----------+----------------------+----------------+----------------------------+-------------
+ 2026-12-14 | 09:00:00 | Juzgado 3.º Civil    | 344/2026       | Ana Aguilar Castillo       | Apoyo
+ 2026-12-14 | 16:30:00 | Juzgado 6.º Civil    | 771/2026       | Verónica Robles Pérez      | Responsable
+ 2026-12-14 | 16:30:00 | Juzgado 8.º Familiar | 392/2026       | Fernando Jiménez Rodríguez | Responsable
+ 2026-12-14 | 16:30:00 | Juzgado 7.º Familiar | 398/2024       | Miguel Ortega Álvarez      | Pasante
+ 2026-12-16 | 10:00:00 | Juzgado 7.º Civil    | 964/2026       | Ricardo Vega Medina        | Responsable
+(5 rows)
+
+   No es actualizable (reúne cinco tablas):
+psql:tests/06-vistas.sql:10: NOTICE:  RECHAZADO [55000] cannot update view "v_agenda_audiencias"
+== Vista de SEGURIDAD: v_asunto_resumen (lo único de los asuntos que ve despacho_consulta)
+ num_expediente | materia |  estado   |      juzgado       
+----------------+---------+-----------+--------------------
+ 846/2023       | civil   | activo    | Juzgado 12.º Civil
+ 822/2023       | civil   | concluido | Juzgado 12.º Civil
+ 981/2024       | civil   | activo    | Juzgado 12.º Civil
+(3 rows)
+
+psql:tests/06-vistas.sql:17: NOTICE:  RECHAZADO [42501] permission denied for table parte
+psql:tests/06-vistas.sql:18: NOTICE:  RECHAZADO [42501] permission denied for table juicio_civil
+== Vista ACTUALIZABLE: v_asuntos_activos (con WITH CHECK OPTION)
+   UPDATE a través de la vista (cambia el expediente del asunto base):
+ id_asunto | num_expediente 
+-----------+----------------
+         1 | EDITADO-1/2026
+(1 row)
+
+   INSERT a través de la vista:
+ num_expediente | estado 
+----------------+--------
+ VISTA-INS/2026 | activo
+(1 row)
+
+   Pero WITH CHECK OPTION impide sacar un renglón de la vista:
+psql:tests/06-vistas.sql:33: NOTICE:  RECHAZADO [44000] new row violates check option for view "v_asuntos_activos"
+   Un asunto concluido no aparece en la vista, así que no se puede tocar por ella:

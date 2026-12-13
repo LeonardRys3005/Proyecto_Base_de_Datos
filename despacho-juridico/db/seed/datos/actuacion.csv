@@ -1,0 +1,1624 @@
+id_asunto,no_actuacion,fecha,tipo,descripcion
+1,1,2023-04-02,demanda,Demanda en el expediente 846/2023
+1,2,2023-04-27,sentencia,Sentencia en el expediente 846/2023
+1,3,2023-05-12,audiencia,Audiencia en el expediente 846/2023
+1,4,2023-09-08,sentencia,Sentencia en el expediente 846/2023
+1,5,2023-09-29,notificacion,Notificacion en el expediente 846/2023
+1,6,2023-10-16,acuerdo,Acuerdo en el expediente 846/2023
+1,7,2024-01-01,audiencia,Audiencia en el expediente 846/2023
+1,8,2024-07-17,acuerdo,Acuerdo en el expediente 846/2023
+2,1,2023-04-28,demanda,
+2,2,2023-10-04,sentencia,Sentencia en el expediente 822/2023
+2,3,2023-12-07,acuerdo,Acuerdo en el expediente 822/2023
+2,4,2024-03-22,contestacion,Contestacion en el expediente 822/2023
+3,1,2025-01-30,demanda,Demanda en el expediente 981/2024
+3,2,2025-02-04,promocion,Promocion en el expediente 981/2024
+3,3,2025-04-08,contestacion,Contestacion en el expediente 981/2024
+3,4,2025-05-28,promocion,Promocion en el expediente 981/2024
+3,5,2025-06-17,sentencia,
+3,6,2025-08-21,audiencia,Audiencia en el expediente 981/2024
+3,7,2025-09-14,sentencia,Sentencia en el expediente 981/2024
+3,8,2025-09-19,sentencia,Sentencia en el expediente 981/2024
+3,9,2025-11-28,contestacion,Contestacion en el expediente 981/2024
+4,1,2024-12-25,demanda,Demanda en el expediente 765/2024
+4,2,2024-12-25,notificacion,Notificacion en el expediente 765/2024
+4,3,2026-01-24,audiencia,Audiencia en el expediente 765/2024
+4,4,2026-04-13,acuerdo,Acuerdo en el expediente 765/2024
+5,1,2024-08-05,demanda,Demanda en el expediente 259/2024
+5,2,2024-08-07,promocion,
+5,3,2024-12-05,sentencia,Sentencia en el expediente 259/2024
+5,4,2025-02-25,recurso,Recurso en el expediente 259/2024
+5,5,2025-06-20,notificacion,Notificacion en el expediente 259/2024
+5,6,2025-08-03,promocion,
+6,1,2025-11-08,demanda,Demanda en el expediente 361/2025
+6,2,2026-02-28,contestacion,Contestacion en el expediente 361/2025
+6,3,2026-03-08,promocion,Promocion en el expediente 361/2025
+6,4,2026-08-02,audiencia,Audiencia en el expediente 361/2025
+7,1,2025-06-14,demanda,Demanda en el expediente 700/2025
+7,2,2025-06-24,promocion,Promocion en el expediente 700/2025
+7,3,2025-08-13,sentencia,Sentencia en el expediente 700/2025
+7,4,2025-08-17,audiencia,Audiencia en el expediente 700/2025
+7,5,2025-08-23,promocion,Promocion en el expediente 700/2025
+7,6,2025-11-05,audiencia,Audiencia en el expediente 700/2025
+7,7,2026-06-07,contestacion,Contestacion en el expediente 700/2025
+8,1,2024-01-28,demanda,
+8,2,2024-05-25,acuerdo,
+8,3,2024-06-24,contestacion,Contestacion en el expediente 44/2023
+8,4,2024-09-04,audiencia,Audiencia en el expediente 44/2023
+8,5,2024-09-08,acuerdo,
+8,6,2024-12-05,promocion,Promocion en el expediente 44/2023
+8,7,2025-01-18,promocion,
+8,8,2025-02-28,audiencia,Audiencia en el expediente 44/2023
+9,1,2024-10-25,demanda,Demanda en el expediente 341/2024
+9,2,2025-03-21,acuerdo,Acuerdo en el expediente 341/2024
+9,3,2025-03-29,contestacion,
+9,4,2025-06-02,promocion,Promocion en el expediente 341/2024
+10,1,2024-03-05,demanda,
+10,2,2024-03-16,contestacion,Contestacion en el expediente 388/2024
+10,3,2024-03-16,recurso,Recurso en el expediente 388/2024
+10,4,2024-03-24,notificacion,Notificacion en el expediente 388/2024
+10,5,2024-08-09,sentencia,Sentencia en el expediente 388/2024
+10,6,2024-12-22,contestacion,Contestacion en el expediente 388/2024
+10,7,2025-01-12,promocion,Promocion en el expediente 388/2024
+11,1,2026-08-08,demanda,Demanda en el expediente 883/2026
+11,2,2026-08-13,sentencia,Sentencia en el expediente 883/2026
+11,3,2026-09-07,audiencia,Audiencia en el expediente 883/2026
+11,4,2026-09-11,recurso,
+11,5,2026-09-12,acuerdo,Acuerdo en el expediente 883/2026
+11,6,2026-10-06,contestacion,Contestacion en el expediente 883/2026
+11,7,2026-12-03,notificacion,Notificacion en el expediente 883/2026
+11,8,2026-12-09,acuerdo,Acuerdo en el expediente 883/2026
+12,1,2024-05-15,demanda,
+12,2,2024-05-17,contestacion,Contestacion en el expediente 770/2024
+12,3,2025-03-04,promocion,Promocion en el expediente 770/2024
+12,4,2025-03-19,acuerdo,Acuerdo en el expediente 770/2024
+12,5,2025-08-06,recurso,Recurso en el expediente 770/2024
+13,1,2023-12-13,demanda,Demanda en el expediente 294/2023
+13,2,2024-02-11,promocion,Promocion en el expediente 294/2023
+13,3,2024-04-01,contestacion,Contestacion en el expediente 294/2023
+13,4,2025-02-09,contestacion,Contestacion en el expediente 294/2023
+14,1,2024-08-22,demanda,Demanda en el expediente 333/2024
+14,2,2024-09-06,sentencia,Sentencia en el expediente 333/2024
+14,3,2024-10-04,recurso,
+14,4,2024-10-06,acuerdo,Acuerdo en el expediente 333/2024
+14,5,2025-04-25,audiencia,
+14,6,2025-07-10,sentencia,Sentencia en el expediente 333/2024
+14,7,2025-07-19,promocion,Promocion en el expediente 333/2024
+15,1,2024-12-28,demanda,Demanda en el expediente 283/2024
+15,2,2025-02-27,recurso,Recurso en el expediente 283/2024
+15,3,2025-10-03,acuerdo,Acuerdo en el expediente 283/2024
+16,1,2026-09-05,demanda,
+16,2,2026-09-26,contestacion,Contestacion en el expediente 302/2026
+16,3,2026-10-02,contestacion,Contestacion en el expediente 302/2026
+16,4,2026-10-09,notificacion,Notificacion en el expediente 302/2026
+16,5,2026-10-17,recurso,Recurso en el expediente 302/2026
+16,6,2026-10-27,notificacion,Notificacion en el expediente 302/2026
+16,7,2026-10-29,notificacion,
+16,8,2026-11-25,contestacion,Contestacion en el expediente 302/2026
+17,1,2025-01-23,demanda,Demanda en el expediente 625/2024
+17,2,2025-03-09,sentencia,Sentencia en el expediente 625/2024
+17,3,2025-06-22,acuerdo,Acuerdo en el expediente 625/2024
+17,4,2025-07-17,notificacion,Notificacion en el expediente 625/2024
+18,1,2026-07-27,demanda,Demanda en el expediente 367/2026
+18,2,2026-07-28,audiencia,Audiencia en el expediente 367/2026
+18,3,2026-09-11,contestacion,Contestacion en el expediente 367/2026
+18,4,2026-12-01,recurso,Recurso en el expediente 367/2026
+19,1,2025-06-11,demanda,Demanda en el expediente 974/2025
+19,2,2025-07-14,promocion,Promocion en el expediente 974/2025
+19,3,2025-07-22,promocion,
+19,4,2025-11-23,notificacion,
+19,5,2026-03-17,recurso,Recurso en el expediente 974/2025
+19,6,2026-05-31,recurso,
+19,7,2026-06-06,promocion,Promocion en el expediente 974/2025
+20,1,2024-05-10,demanda,Demanda en el expediente 477/2024
+20,2,2024-08-03,sentencia,Sentencia en el expediente 477/2024
+20,3,2024-10-08,contestacion,
+20,4,2024-10-19,acuerdo,Acuerdo en el expediente 477/2024
+20,5,2024-11-14,recurso,Recurso en el expediente 477/2024
+20,6,2024-12-11,recurso,Recurso en el expediente 477/2024
+20,7,2025-02-08,notificacion,Notificacion en el expediente 477/2024
+20,8,2025-04-04,acuerdo,
+20,9,2025-06-21,audiencia,Audiencia en el expediente 477/2024
+21,1,2025-12-23,demanda,Demanda en el expediente 453/2025
+21,2,2026-03-13,notificacion,Notificacion en el expediente 453/2025
+21,3,2026-03-16,audiencia,
+21,4,2026-04-01,notificacion,Notificacion en el expediente 453/2025
+21,5,2026-04-03,notificacion,Notificacion en el expediente 453/2025
+21,6,2026-05-29,sentencia,Sentencia en el expediente 453/2025
+21,7,2026-06-06,promocion,Promocion en el expediente 453/2025
+21,8,2026-07-04,sentencia,Sentencia en el expediente 453/2025
+22,1,2026-04-07,demanda,
+22,2,2026-04-24,audiencia,Audiencia en el expediente 234/2025
+22,3,2026-08-15,contestacion,
+22,4,2026-09-04,contestacion,Contestacion en el expediente 234/2025
+22,5,2026-11-03,promocion,Promocion en el expediente 234/2025
+22,6,2026-11-27,audiencia,Audiencia en el expediente 234/2025
+23,1,2025-08-06,demanda,Demanda en el expediente 799/2025
+23,2,2026-01-13,acuerdo,Acuerdo en el expediente 799/2025
+23,3,2026-03-20,promocion,Promocion en el expediente 799/2025
+24,1,2023-12-11,demanda,Demanda en el expediente 432/2023
+24,2,2024-02-13,audiencia,Audiencia en el expediente 432/2023
+24,3,2024-03-28,contestacion,Contestacion en el expediente 432/2023
+24,4,2024-04-11,recurso,Recurso en el expediente 432/2023
+24,5,2024-06-01,contestacion,
+24,6,2024-07-09,sentencia,Sentencia en el expediente 432/2023
+24,7,2024-10-14,sentencia,Sentencia en el expediente 432/2023
+24,8,2024-12-12,contestacion,Contestacion en el expediente 432/2023
+24,9,2024-12-20,audiencia,
+25,1,2024-09-19,demanda,
+25,2,2024-09-25,recurso,Recurso en el expediente 624/2024
+25,3,2024-12-12,acuerdo,Acuerdo en el expediente 624/2024
+25,4,2024-12-13,notificacion,Notificacion en el expediente 624/2024
+25,5,2025-05-21,recurso,Recurso en el expediente 624/2024
+25,6,2025-08-11,audiencia,Audiencia en el expediente 624/2024
+26,1,2026-09-03,demanda,Demanda en el expediente 766/2026
+26,2,2026-09-08,acuerdo,Acuerdo en el expediente 766/2026
+26,3,2026-09-13,recurso,
+26,4,2026-11-05,notificacion,Notificacion en el expediente 766/2026
+26,5,2026-11-10,promocion,
+26,6,2026-11-18,audiencia,
+26,7,2026-11-25,sentencia,Sentencia en el expediente 766/2026
+26,8,2026-12-09,audiencia,
+27,1,2025-10-22,demanda,Demanda en el expediente 448/2025
+27,2,2025-11-10,audiencia,
+27,3,2026-02-01,audiencia,Audiencia en el expediente 448/2025
+28,1,2026-02-03,demanda,Demanda en el expediente 74/2026
+28,2,2026-02-04,audiencia,Audiencia en el expediente 74/2026
+28,3,2026-04-23,promocion,
+28,4,2026-06-27,recurso,Recurso en el expediente 74/2026
+28,5,2026-07-23,notificacion,Notificacion en el expediente 74/2026
+28,6,2026-09-20,acuerdo,Acuerdo en el expediente 74/2026
+28,7,2026-10-02,contestacion,Contestacion en el expediente 74/2026
+29,1,2024-04-03,demanda,
+29,2,2024-04-30,recurso,Recurso en el expediente 930/2024
+29,3,2024-08-03,contestacion,Contestacion en el expediente 930/2024
+29,4,2024-10-06,recurso,Recurso en el expediente 930/2024
+29,5,2024-11-01,notificacion,Notificacion en el expediente 930/2024
+29,6,2024-11-24,acuerdo,Acuerdo en el expediente 930/2024
+29,7,2025-02-26,acuerdo,Acuerdo en el expediente 930/2024
+29,8,2025-07-02,sentencia,
+30,1,2026-06-15,demanda,Demanda en el expediente 84/2026
+30,2,2026-07-04,contestacion,Contestacion en el expediente 84/2026
+30,3,2026-07-22,notificacion,Notificacion en el expediente 84/2026
+30,4,2026-09-17,notificacion,Notificacion en el expediente 84/2026
+31,1,2026-07-04,demanda,Demanda en el expediente 926/2025
+31,2,2026-07-22,contestacion,Contestacion en el expediente 926/2025
+31,3,2026-08-27,promocion,Promocion en el expediente 926/2025
+31,4,2026-10-06,promocion,Promocion en el expediente 926/2025
+32,1,2023-10-12,demanda,
+32,2,2024-01-20,notificacion,Notificacion en el expediente 407/2023
+32,3,2024-04-17,acuerdo,Acuerdo en el expediente 407/2023
+32,4,2024-05-28,acuerdo,Acuerdo en el expediente 407/2023
+33,1,2023-12-03,demanda,
+33,2,2024-06-01,recurso,Recurso en el expediente 630/2023
+33,3,2024-09-20,promocion,
+34,1,2023-02-26,demanda,Demanda en el expediente 722/2023
+34,2,2023-03-19,sentencia,Sentencia en el expediente 722/2023
+34,3,2023-04-17,recurso,Recurso en el expediente 722/2023
+34,4,2023-05-21,promocion,Promocion en el expediente 722/2023
+34,5,2023-08-10,sentencia,
+34,6,2023-12-03,notificacion,
+34,7,2023-12-24,contestacion,Contestacion en el expediente 722/2023
+34,8,2024-03-19,sentencia,Sentencia en el expediente 722/2023
+34,9,2024-03-28,promocion,Promocion en el expediente 722/2023
+35,1,2026-08-02,demanda,Demanda en el expediente 852/2026
+35,2,2026-09-18,promocion,
+35,3,2026-11-09,audiencia,Audiencia en el expediente 852/2026
+36,1,2023-07-29,demanda,Demanda en el expediente 298/2023
+36,2,2023-08-03,contestacion,Contestacion en el expediente 298/2023
+36,3,2023-08-29,promocion,Promocion en el expediente 298/2023
+36,4,2023-11-10,recurso,Recurso en el expediente 298/2023
+36,5,2024-01-12,audiencia,Audiencia en el expediente 298/2023
+36,6,2024-04-09,acuerdo,
+36,7,2024-04-10,acuerdo,Acuerdo en el expediente 298/2023
+37,1,2025-02-14,demanda,Demanda en el expediente 404/2024
+37,2,2025-03-19,promocion,Promocion en el expediente 404/2024
+37,3,2026-04-18,audiencia,Audiencia en el expediente 404/2024
+38,1,2025-10-08,demanda,Demanda en el expediente 213/2025
+38,2,2026-02-16,notificacion,Notificacion en el expediente 213/2025
+38,3,2026-07-26,sentencia,Sentencia en el expediente 213/2025
+38,4,2026-08-05,sentencia,Sentencia en el expediente 213/2025
+39,1,2026-06-26,demanda,
+39,2,2026-07-06,contestacion,
+39,3,2026-07-08,recurso,Recurso en el expediente 413/2026
+39,4,2026-07-13,acuerdo,Acuerdo en el expediente 413/2026
+39,5,2026-09-03,acuerdo,Acuerdo en el expediente 413/2026
+39,6,2026-10-10,audiencia,Audiencia en el expediente 413/2026
+39,7,2026-10-11,promocion,Promocion en el expediente 413/2026
+39,8,2026-11-11,notificacion,Notificacion en el expediente 413/2026
+39,9,2026-12-05,recurso,Recurso en el expediente 413/2026
+40,1,2024-12-16,demanda,
+40,2,2024-12-19,notificacion,Notificacion en el expediente 404/2024
+40,3,2025-02-06,recurso,Recurso en el expediente 404/2024
+40,4,2025-08-06,acuerdo,Acuerdo en el expediente 404/2024
+40,5,2025-08-22,sentencia,
+40,6,2025-09-02,acuerdo,Acuerdo en el expediente 404/2024
+40,7,2026-04-15,promocion,Promocion en el expediente 404/2024
+41,1,2026-08-27,demanda,Demanda en el expediente 226/2026
+41,2,2026-09-21,sentencia,Sentencia en el expediente 226/2026
+41,3,2026-11-29,audiencia,Audiencia en el expediente 226/2026
+42,1,2026-07-17,demanda,Demanda en el expediente 817/2026
+42,2,2026-08-31,recurso,Recurso en el expediente 817/2026
+42,3,2026-09-23,contestacion,
+42,4,2026-10-03,promocion,Promocion en el expediente 817/2026
+42,5,2026-10-05,recurso,Recurso en el expediente 817/2026
+42,6,2026-10-12,notificacion,
+42,7,2026-10-17,notificacion,Notificacion en el expediente 817/2026
+42,8,2026-11-14,promocion,
+43,1,2025-08-09,demanda,Demanda en el expediente 394/2025
+43,2,2025-09-12,recurso,Recurso en el expediente 394/2025
+43,3,2025-10-06,acuerdo,Acuerdo en el expediente 394/2025
+43,4,2026-02-01,promocion,
+43,5,2026-04-16,notificacion,Notificacion en el expediente 394/2025
+43,6,2026-05-19,acuerdo,Acuerdo en el expediente 394/2025
+43,7,2026-07-07,contestacion,Contestacion en el expediente 394/2025
+43,8,2026-09-04,notificacion,Notificacion en el expediente 394/2025
+43,9,2026-09-06,notificacion,
+44,1,2025-09-23,demanda,Demanda en el expediente 89/2025
+44,2,2025-09-30,contestacion,Contestacion en el expediente 89/2025
+44,3,2026-01-06,promocion,
+44,4,2026-01-11,notificacion,Notificacion en el expediente 89/2025
+44,5,2026-01-28,sentencia,Sentencia en el expediente 89/2025
+44,6,2026-07-06,sentencia,Sentencia en el expediente 89/2025
+45,1,2024-07-06,demanda,Demanda en el expediente 43/2023
+45,2,2024-10-10,contestacion,
+45,3,2025-04-28,audiencia,Audiencia en el expediente 43/2023
+46,1,2023-06-28,demanda,Demanda en el expediente 839/2023
+46,2,2023-11-15,promocion,Promocion en el expediente 839/2023
+46,3,2024-04-10,recurso,
+46,4,2024-04-30,acuerdo,Acuerdo en el expediente 839/2023
+46,5,2024-05-17,promocion,
+46,6,2024-06-15,sentencia,Sentencia en el expediente 839/2023
+46,7,2024-06-29,acuerdo,Acuerdo en el expediente 839/2023
+46,8,2024-09-19,audiencia,Audiencia en el expediente 839/2023
+47,1,2023-09-16,demanda,Demanda en el expediente 484/2023
+47,2,2023-09-26,promocion,
+47,3,2023-10-06,contestacion,Contestacion en el expediente 484/2023
+47,4,2023-10-18,sentencia,Sentencia en el expediente 484/2023
+47,5,2023-11-21,promocion,Promocion en el expediente 484/2023
+47,6,2023-12-24,acuerdo,Acuerdo en el expediente 484/2023
+47,7,2024-06-27,audiencia,
+47,8,2024-07-10,contestacion,Contestacion en el expediente 484/2023
+47,9,2024-11-24,audiencia,
+48,1,2025-08-27,demanda,
+48,2,2026-02-24,contestacion,Contestacion en el expediente 470/2025
+48,3,2026-03-26,notificacion,
+48,4,2026-05-19,acuerdo,Acuerdo en el expediente 470/2025
+48,5,2026-10-02,recurso,
+48,6,2026-10-16,recurso,Recurso en el expediente 470/2025
+49,1,2024-03-30,demanda,
+49,2,2024-04-21,sentencia,Sentencia en el expediente 982/2024
+49,3,2024-06-09,sentencia,
+49,4,2024-07-29,acuerdo,Acuerdo en el expediente 982/2024
+49,5,2024-10-12,contestacion,Contestacion en el expediente 982/2024
+49,6,2024-12-10,recurso,Recurso en el expediente 982/2024
+49,7,2025-02-03,promocion,Promocion en el expediente 982/2024
+49,8,2025-05-07,notificacion,Notificacion en el expediente 982/2024
+49,9,2025-06-22,promocion,Promocion en el expediente 982/2024
+50,1,2023-07-26,demanda,Demanda en el expediente 931/2023
+50,2,2023-10-18,recurso,Recurso en el expediente 931/2023
+50,3,2024-07-23,sentencia,Sentencia en el expediente 931/2023
+50,4,2024-07-28,notificacion,Notificacion en el expediente 931/2023
+50,5,2024-10-10,contestacion,
+51,1,2026-04-10,demanda,Demanda en el expediente 980/2026
+51,2,2026-04-16,audiencia,
+51,3,2026-07-03,contestacion,Contestacion en el expediente 980/2026
+51,4,2026-07-23,contestacion,
+51,5,2026-10-03,audiencia,Audiencia en el expediente 980/2026
+51,6,2026-11-19,promocion,Promocion en el expediente 980/2026
+52,1,2023-05-07,demanda,Demanda en el expediente 718/2023
+52,2,2023-08-19,notificacion,Notificacion en el expediente 718/2023
+52,3,2024-03-24,promocion,Promocion en el expediente 718/2023
+52,4,2024-06-28,recurso,Recurso en el expediente 718/2023
+53,1,2026-09-26,demanda,Demanda en el expediente 747/2026
+53,2,2026-10-03,notificacion,
+53,3,2026-10-07,promocion,
+53,4,2026-10-17,audiencia,Audiencia en el expediente 747/2026
+53,5,2026-10-19,contestacion,Contestacion en el expediente 747/2026
+53,6,2026-10-30,sentencia,Sentencia en el expediente 747/2026
+53,7,2026-11-04,notificacion,Notificacion en el expediente 747/2026
+53,8,2026-12-10,sentencia,Sentencia en el expediente 747/2026
+54,1,2025-10-30,demanda,Demanda en el expediente 322/2025
+54,2,2025-12-10,notificacion,Notificacion en el expediente 322/2025
+54,3,2025-12-10,contestacion,Contestacion en el expediente 322/2025
+54,4,2026-05-15,notificacion,Notificacion en el expediente 322/2025
+54,5,2026-12-09,notificacion,Notificacion en el expediente 322/2025
+55,1,2026-02-09,demanda,
+55,2,2026-02-10,promocion,
+55,3,2026-05-20,audiencia,Audiencia en el expediente 629/2026
+55,4,2026-07-13,recurso,Recurso en el expediente 629/2026
+55,5,2026-07-20,recurso,Recurso en el expediente 629/2026
+55,6,2026-09-17,notificacion,Notificacion en el expediente 629/2026
+55,7,2026-09-28,audiencia,Audiencia en el expediente 629/2026
+55,8,2026-10-27,promocion,Promocion en el expediente 629/2026
+55,9,2026-11-28,contestacion,Contestacion en el expediente 629/2026
+56,1,2023-10-17,demanda,Demanda en el expediente 825/2023
+56,2,2024-01-13,promocion,Promocion en el expediente 825/2023
+56,3,2024-01-30,notificacion,Notificacion en el expediente 825/2023
+56,4,2024-02-10,acuerdo,Acuerdo en el expediente 825/2023
+56,5,2024-05-26,contestacion,Contestacion en el expediente 825/2023
+56,6,2024-10-21,contestacion,Contestacion en el expediente 825/2023
+56,7,2024-11-29,recurso,Recurso en el expediente 825/2023
+56,8,2024-12-25,notificacion,Notificacion en el expediente 825/2023
+56,9,2025-01-19,audiencia,
+57,1,2026-07-06,demanda,Demanda en el expediente 492/2026
+57,2,2026-08-12,audiencia,Audiencia en el expediente 492/2026
+57,3,2026-11-10,notificacion,Notificacion en el expediente 492/2026
+58,1,2025-08-01,demanda,Demanda en el expediente 852/2024
+58,2,2025-11-15,contestacion,
+58,3,2025-11-23,audiencia,Audiencia en el expediente 852/2024
+58,4,2025-12-16,contestacion,Contestacion en el expediente 852/2024
+58,5,2026-01-18,promocion,Promocion en el expediente 852/2024
+59,1,2024-01-16,demanda,Demanda en el expediente 917/2023
+59,2,2024-03-20,acuerdo,Acuerdo en el expediente 917/2023
+59,3,2024-10-28,audiencia,Audiencia en el expediente 917/2023
+60,1,2023-10-06,demanda,Demanda en el expediente 666/2023
+60,2,2024-02-01,audiencia,Audiencia en el expediente 666/2023
+60,3,2024-02-05,sentencia,Sentencia en el expediente 666/2023
+60,4,2024-05-05,promocion,Promocion en el expediente 666/2023
+60,5,2024-09-25,notificacion,Notificacion en el expediente 666/2023
+61,1,2024-01-25,demanda,Demanda en el expediente 338/2023
+61,2,2024-04-15,audiencia,Audiencia en el expediente 338/2023
+61,3,2024-05-27,acuerdo,Acuerdo en el expediente 338/2023
+61,4,2024-06-19,sentencia,
+61,5,2024-09-18,contestacion,Contestacion en el expediente 338/2023
+61,6,2024-12-25,acuerdo,Acuerdo en el expediente 338/2023
+61,7,2025-04-09,notificacion,Notificacion en el expediente 338/2023
+62,1,2024-06-01,demanda,Demanda en el expediente 773/2024
+62,2,2024-07-27,acuerdo,Acuerdo en el expediente 773/2024
+62,3,2025-01-27,recurso,Recurso en el expediente 773/2024
+62,4,2025-02-10,sentencia,Sentencia en el expediente 773/2024
+62,5,2025-02-13,acuerdo,Acuerdo en el expediente 773/2024
+62,6,2025-04-19,contestacion,Contestacion en el expediente 773/2024
+62,7,2025-05-29,audiencia,
+62,8,2025-08-27,sentencia,
+62,9,2025-10-03,sentencia,
+63,1,2023-03-27,demanda,
+63,2,2023-07-16,contestacion,Contestacion en el expediente 820/2023
+63,3,2023-09-14,recurso,
+63,4,2023-11-17,notificacion,Notificacion en el expediente 820/2023
+63,5,2023-12-29,sentencia,Sentencia en el expediente 820/2023
+63,6,2024-05-14,contestacion,Contestacion en el expediente 820/2023
+63,7,2024-06-12,contestacion,Contestacion en el expediente 820/2023
+63,8,2024-07-15,recurso,Recurso en el expediente 820/2023
+64,1,2025-10-16,demanda,Demanda en el expediente 898/2025
+64,2,2026-02-27,acuerdo,Acuerdo en el expediente 898/2025
+64,3,2026-03-20,sentencia,Sentencia en el expediente 898/2025
+64,4,2026-04-15,recurso,Recurso en el expediente 898/2025
+64,5,2026-06-15,contestacion,Contestacion en el expediente 898/2025
+64,6,2026-11-06,acuerdo,Acuerdo en el expediente 898/2025
+64,7,2026-12-06,sentencia,
+65,1,2025-10-09,demanda,Demanda en el expediente 461/2025
+65,2,2026-01-28,contestacion,Contestacion en el expediente 461/2025
+65,3,2026-06-29,notificacion,Notificacion en el expediente 461/2025
+65,4,2026-10-16,promocion,
+66,1,2024-08-07,demanda,
+66,2,2024-09-28,sentencia,Sentencia en el expediente 785/2024
+66,3,2025-02-23,notificacion,Notificacion en el expediente 785/2024
+66,4,2025-03-10,audiencia,Audiencia en el expediente 785/2024
+66,5,2025-07-11,promocion,Promocion en el expediente 785/2024
+67,1,2026-08-15,demanda,Demanda en el expediente 780/2026
+67,2,2026-09-01,audiencia,Audiencia en el expediente 780/2026
+67,3,2026-10-04,audiencia,Audiencia en el expediente 780/2026
+67,4,2026-10-14,notificacion,Notificacion en el expediente 780/2026
+68,1,2026-02-20,demanda,Demanda en el expediente 696/2026
+68,2,2026-03-18,notificacion,
+68,3,2026-04-30,recurso,
+68,4,2026-07-17,sentencia,
+68,5,2026-09-13,contestacion,
+68,6,2026-10-16,contestacion,Contestacion en el expediente 696/2026
+68,7,2026-11-09,promocion,Promocion en el expediente 696/2026
+68,8,2026-11-25,recurso,Recurso en el expediente 696/2026
+69,1,2025-04-07,demanda,Demanda en el expediente 478/2025
+69,2,2025-04-29,acuerdo,Acuerdo en el expediente 478/2025
+69,3,2025-05-07,notificacion,Notificacion en el expediente 478/2025
+69,4,2025-07-16,notificacion,Notificacion en el expediente 478/2025
+69,5,2025-08-14,promocion,
+69,6,2025-09-27,notificacion,Notificacion en el expediente 478/2025
+69,7,2025-10-07,promocion,Promocion en el expediente 478/2025
+69,8,2026-04-25,notificacion,Notificacion en el expediente 478/2025
+70,1,2026-06-03,demanda,Demanda en el expediente 280/2026
+70,2,2026-06-25,contestacion,Contestacion en el expediente 280/2026
+70,3,2026-08-14,promocion,Promocion en el expediente 280/2026
+71,1,2024-06-04,demanda,
+71,2,2024-08-06,audiencia,Audiencia en el expediente 447/2024
+71,3,2024-09-22,sentencia,Sentencia en el expediente 447/2024
+71,4,2024-11-25,recurso,Recurso en el expediente 447/2024
+71,5,2024-12-30,audiencia,Audiencia en el expediente 447/2024
+71,6,2025-05-19,acuerdo,Acuerdo en el expediente 447/2024
+71,7,2025-06-03,audiencia,Audiencia en el expediente 447/2024
+71,8,2025-07-22,audiencia,
+71,9,2025-08-21,promocion,Promocion en el expediente 447/2024
+72,1,2025-10-17,demanda,Demanda en el expediente 886/2025
+72,2,2026-03-20,recurso,Recurso en el expediente 886/2025
+72,3,2026-04-26,acuerdo,Acuerdo en el expediente 886/2025
+72,4,2026-06-23,notificacion,Notificacion en el expediente 886/2025
+72,5,2026-08-31,audiencia,Audiencia en el expediente 886/2025
+72,6,2026-09-04,acuerdo,Acuerdo en el expediente 886/2025
+72,7,2026-12-03,contestacion,Contestacion en el expediente 886/2025
+73,1,2024-10-27,demanda,
+73,2,2024-12-19,sentencia,
+73,3,2025-02-14,audiencia,Audiencia en el expediente 131/2024
+73,4,2025-03-21,promocion,Promocion en el expediente 131/2024
+73,5,2025-03-27,audiencia,
+73,6,2025-05-19,sentencia,Sentencia en el expediente 131/2024
+73,7,2025-07-07,acuerdo,Acuerdo en el expediente 131/2024
+73,8,2025-10-04,sentencia,Sentencia en el expediente 131/2024
+74,1,2025-06-20,demanda,
+74,2,2025-08-12,audiencia,Audiencia en el expediente 701/2025
+74,3,2025-10-22,contestacion,Contestacion en el expediente 701/2025
+74,4,2025-11-28,sentencia,
+74,5,2025-12-13,notificacion,Notificacion en el expediente 701/2025
+74,6,2025-12-24,acuerdo,Acuerdo en el expediente 701/2025
+74,7,2026-04-12,promocion,
+74,8,2026-05-13,promocion,Promocion en el expediente 701/2025
+74,9,2026-06-20,contestacion,Contestacion en el expediente 701/2025
+75,1,2023-09-13,demanda,Demanda en el expediente 704/2023
+75,2,2023-12-30,audiencia,
+75,3,2024-02-03,promocion,
+75,4,2024-04-07,audiencia,Audiencia en el expediente 704/2023
+75,5,2024-05-21,promocion,Promocion en el expediente 704/2023
+76,1,2026-08-20,demanda,Demanda en el expediente 323/2026
+76,2,2026-08-23,contestacion,Contestacion en el expediente 323/2026
+76,3,2026-09-08,recurso,Recurso en el expediente 323/2026
+76,4,2026-10-23,sentencia,Sentencia en el expediente 323/2026
+76,5,2026-10-23,sentencia,Sentencia en el expediente 323/2026
+76,6,2026-11-08,recurso,Recurso en el expediente 323/2026
+76,7,2026-11-20,audiencia,Audiencia en el expediente 323/2026
+77,1,2024-06-27,demanda,
+77,2,2024-07-11,recurso,Recurso en el expediente 825/2024
+77,3,2025-03-23,sentencia,
+78,1,2025-08-24,demanda,Demanda en el expediente 253/2025
+78,2,2025-12-25,acuerdo,Acuerdo en el expediente 253/2025
+78,3,2026-05-14,recurso,Recurso en el expediente 253/2025
+78,4,2026-06-18,audiencia,
+78,5,2026-07-31,audiencia,Audiencia en el expediente 253/2025
+78,6,2026-10-09,contestacion,Contestacion en el expediente 253/2025
+79,1,2025-09-23,demanda,Demanda en el expediente 721/2025
+79,2,2025-09-26,audiencia,Audiencia en el expediente 721/2025
+79,3,2025-11-12,recurso,
+79,4,2025-11-22,acuerdo,
+79,5,2026-07-11,recurso,Recurso en el expediente 721/2025
+79,6,2026-07-22,recurso,Recurso en el expediente 721/2025
+79,7,2026-07-31,audiencia,Audiencia en el expediente 721/2025
+80,1,2026-04-17,demanda,Demanda en el expediente 344/2026
+80,2,2026-06-27,audiencia,Audiencia en el expediente 344/2026
+80,3,2026-07-24,acuerdo,Acuerdo en el expediente 344/2026
+80,4,2026-08-09,sentencia,Sentencia en el expediente 344/2026
+80,5,2026-08-23,promocion,Promocion en el expediente 344/2026
+80,6,2026-09-04,notificacion,Notificacion en el expediente 344/2026
+80,7,2026-10-05,audiencia,Audiencia en el expediente 344/2026
+80,8,2026-10-13,acuerdo,Acuerdo en el expediente 344/2026
+80,9,2026-11-22,acuerdo,Acuerdo en el expediente 344/2026
+81,1,2025-06-20,demanda,
+81,2,2025-09-08,promocion,Promocion en el expediente 919/2024
+81,3,2026-03-23,notificacion,Notificacion en el expediente 919/2024
+81,4,2026-04-01,recurso,
+82,1,2024-08-15,demanda,
+82,2,2024-12-09,audiencia,Audiencia en el expediente 930/2024
+82,3,2024-12-29,sentencia,Sentencia en el expediente 930/2024
+82,4,2025-02-03,notificacion,
+82,5,2025-06-19,contestacion,Contestacion en el expediente 930/2024
+82,6,2025-08-08,contestacion,Contestacion en el expediente 930/2024
+83,1,2025-06-29,demanda,Demanda en el expediente 942/2025
+83,2,2026-07-24,recurso,Recurso en el expediente 942/2025
+83,3,2026-08-28,audiencia,Audiencia en el expediente 942/2025
+83,4,2026-10-20,notificacion,Notificacion en el expediente 942/2025
+83,5,2026-10-28,promocion,Promocion en el expediente 942/2025
+84,1,2025-08-22,demanda,Demanda en el expediente 809/2025
+84,2,2026-01-22,sentencia,
+84,3,2026-08-13,sentencia,Sentencia en el expediente 809/2025
+84,4,2026-09-03,acuerdo,Acuerdo en el expediente 809/2025
+85,1,2025-07-02,demanda,Demanda en el expediente 749/2025
+85,2,2025-10-06,audiencia,Audiencia en el expediente 749/2025
+85,3,2025-11-14,notificacion,Notificacion en el expediente 749/2025
+85,4,2026-02-06,notificacion,Notificacion en el expediente 749/2025
+85,5,2026-03-16,recurso,
+85,6,2026-06-07,sentencia,Sentencia en el expediente 749/2025
+85,7,2026-08-28,promocion,Promocion en el expediente 749/2025
+85,8,2026-08-31,sentencia,
+85,9,2026-09-15,promocion,Promocion en el expediente 749/2025
+86,1,2025-12-30,demanda,Demanda en el expediente 853/2025
+86,2,2026-06-20,recurso,Recurso en el expediente 853/2025
+86,3,2026-09-30,acuerdo,Acuerdo en el expediente 853/2025
+87,1,2023-04-06,demanda,Demanda en el expediente 242/2023
+87,2,2023-08-05,contestacion,Contestacion en el expediente 242/2023
+87,3,2023-10-14,recurso,Recurso en el expediente 242/2023
+87,4,2024-02-23,contestacion,Contestacion en el expediente 242/2023
+87,5,2024-04-06,acuerdo,Acuerdo en el expediente 242/2023
+88,1,2025-03-24,demanda,
+88,2,2025-04-27,sentencia,Sentencia en el expediente 632/2025
+88,3,2025-07-20,audiencia,Audiencia en el expediente 632/2025
+88,4,2025-09-17,promocion,Promocion en el expediente 632/2025
+88,5,2025-12-25,audiencia,Audiencia en el expediente 632/2025
+88,6,2026-01-31,acuerdo,Acuerdo en el expediente 632/2025
+89,1,2026-07-08,demanda,Demanda en el expediente 184/2026
+89,2,2026-07-09,promocion,Promocion en el expediente 184/2026
+89,3,2026-07-15,audiencia,Audiencia en el expediente 184/2026
+89,4,2026-08-14,acuerdo,Acuerdo en el expediente 184/2026
+89,5,2026-08-26,acuerdo,Acuerdo en el expediente 184/2026
+89,6,2026-09-23,recurso,
+89,7,2026-09-26,audiencia,Audiencia en el expediente 184/2026
+89,8,2026-11-03,promocion,Promocion en el expediente 184/2026
+89,9,2026-12-05,sentencia,Sentencia en el expediente 184/2026
+90,1,2024-08-09,demanda,Demanda en el expediente 173/2024
+90,2,2024-11-09,sentencia,Sentencia en el expediente 173/2024
+90,3,2024-12-08,sentencia,Sentencia en el expediente 173/2024
+90,4,2024-12-08,sentencia,Sentencia en el expediente 173/2024
+90,5,2025-01-14,audiencia,Audiencia en el expediente 173/2024
+90,6,2025-01-16,acuerdo,Acuerdo en el expediente 173/2024
+90,7,2025-01-20,sentencia,Sentencia en el expediente 173/2024
+91,1,2026-07-21,demanda,Demanda en el expediente 771/2026
+91,2,2026-10-04,promocion,
+91,3,2026-10-13,contestacion,Contestacion en el expediente 771/2026
+92,1,2025-10-20,demanda,Demanda en el expediente 937/2025
+92,2,2025-11-22,promocion,Promocion en el expediente 937/2025
+92,3,2025-11-28,sentencia,Sentencia en el expediente 937/2025
+92,4,2026-03-20,notificacion,Notificacion en el expediente 937/2025
+92,5,2026-09-07,acuerdo,Acuerdo en el expediente 937/2025
+93,1,2026-07-09,demanda,
+93,2,2026-08-04,recurso,Recurso en el expediente 879/2026
+93,3,2026-08-08,contestacion,Contestacion en el expediente 879/2026
+93,4,2026-08-12,audiencia,Audiencia en el expediente 879/2026
+93,5,2026-09-07,contestacion,Contestacion en el expediente 879/2026
+93,6,2026-09-13,notificacion,Notificacion en el expediente 879/2026
+93,7,2026-09-20,sentencia,Sentencia en el expediente 879/2026
+93,8,2026-10-11,recurso,Recurso en el expediente 879/2026
+93,9,2026-11-24,notificacion,Notificacion en el expediente 879/2026
+94,1,2023-10-18,demanda,Demanda en el expediente 377/2023
+94,2,2024-05-01,contestacion,Contestacion en el expediente 377/2023
+94,3,2024-06-14,contestacion,Contestacion en el expediente 377/2023
+94,4,2024-07-02,contestacion,Contestacion en el expediente 377/2023
+94,5,2024-07-13,promocion,Promocion en el expediente 377/2023
+94,6,2024-09-02,acuerdo,Acuerdo en el expediente 377/2023
+94,7,2024-09-17,contestacion,Contestacion en el expediente 377/2023
+95,1,2024-10-27,demanda,Demanda en el expediente 703/2024
+95,2,2024-12-01,contestacion,Contestacion en el expediente 703/2024
+95,3,2025-03-12,acuerdo,
+95,4,2025-05-19,notificacion,Notificacion en el expediente 703/2024
+95,5,2025-07-08,contestacion,
+95,6,2025-09-19,recurso,Recurso en el expediente 703/2024
+95,7,2025-12-23,audiencia,Audiencia en el expediente 703/2024
+95,8,2026-01-02,promocion,Promocion en el expediente 703/2024
+96,1,2025-06-01,demanda,Demanda en el expediente 333/2025
+96,2,2025-07-06,audiencia,
+96,3,2025-07-30,promocion,Promocion en el expediente 333/2025
+96,4,2026-01-23,sentencia,Sentencia en el expediente 333/2025
+96,5,2026-04-18,sentencia,Sentencia en el expediente 333/2025
+96,6,2026-06-07,promocion,Promocion en el expediente 333/2025
+96,7,2026-06-13,promocion,Promocion en el expediente 333/2025
+97,1,2023-01-29,demanda,Demanda en el expediente 546/2023
+97,2,2023-05-25,promocion,Promocion en el expediente 546/2023
+97,3,2024-01-11,sentencia,
+97,4,2024-03-30,contestacion,Contestacion en el expediente 546/2023
+98,1,2025-07-06,demanda,Demanda en el expediente 179/2025
+98,2,2025-07-08,sentencia,
+98,3,2026-01-02,promocion,
+98,4,2026-01-03,contestacion,Contestacion en el expediente 179/2025
+98,5,2026-02-07,contestacion,
+98,6,2026-02-20,notificacion,Notificacion en el expediente 179/2025
+98,7,2026-06-16,audiencia,Audiencia en el expediente 179/2025
+98,8,2026-07-02,contestacion,Contestacion en el expediente 179/2025
+99,1,2026-04-18,demanda,Demanda en el expediente 538/2025
+99,2,2026-06-12,recurso,Recurso en el expediente 538/2025
+99,3,2026-09-06,promocion,Promocion en el expediente 538/2025
+100,1,2023-07-01,demanda,Demanda en el expediente 89/2023
+100,2,2023-09-02,notificacion,Notificacion en el expediente 89/2023
+100,3,2023-09-05,acuerdo,Acuerdo en el expediente 89/2023
+100,4,2023-09-11,promocion,Promocion en el expediente 89/2023
+100,5,2023-09-18,acuerdo,Acuerdo en el expediente 89/2023
+100,6,2024-01-08,acuerdo,Acuerdo en el expediente 89/2023
+100,7,2024-01-21,sentencia,Sentencia en el expediente 89/2023
+100,8,2024-05-15,recurso,Recurso en el expediente 89/2023
+101,1,2025-04-26,demanda,Demanda en el expediente 681/2024
+101,2,2025-05-26,contestacion,Contestacion en el expediente 681/2024
+101,3,2025-11-12,contestacion,Contestacion en el expediente 681/2024
+101,4,2026-03-18,recurso,Recurso en el expediente 681/2024
+102,1,2023-06-15,demanda,Demanda en el expediente 130/2023
+102,2,2023-08-20,contestacion,Contestacion en el expediente 130/2023
+102,3,2023-10-08,acuerdo,Acuerdo en el expediente 130/2023
+102,4,2023-12-31,sentencia,Sentencia en el expediente 130/2023
+102,5,2024-01-03,audiencia,Audiencia en el expediente 130/2023
+102,6,2024-02-27,acuerdo,Acuerdo en el expediente 130/2023
+102,7,2024-03-11,acuerdo,Acuerdo en el expediente 130/2023
+102,8,2024-07-26,contestacion,Contestacion en el expediente 130/2023
+103,1,2024-06-20,demanda,Demanda en el expediente 867/2023
+103,2,2024-07-05,contestacion,Contestacion en el expediente 867/2023
+103,3,2024-08-18,recurso,Recurso en el expediente 867/2023
+103,4,2025-04-16,notificacion,Notificacion en el expediente 867/2023
+104,1,2024-12-01,demanda,Demanda en el expediente 592/2024
+104,2,2025-01-26,contestacion,Contestacion en el expediente 592/2024
+104,3,2025-06-19,contestacion,Contestacion en el expediente 592/2024
+104,4,2025-07-11,acuerdo,Acuerdo en el expediente 592/2024
+105,1,2023-09-29,demanda,
+105,2,2023-11-12,recurso,Recurso en el expediente 732/2023
+105,3,2023-11-24,audiencia,Audiencia en el expediente 732/2023
+105,4,2024-02-03,promocion,Promocion en el expediente 732/2023
+105,5,2024-08-05,acuerdo,Acuerdo en el expediente 732/2023
+105,6,2024-09-22,notificacion,Notificacion en el expediente 732/2023
+105,7,2024-10-06,acuerdo,Acuerdo en el expediente 732/2023
+105,8,2024-10-30,acuerdo,
+105,9,2024-11-16,sentencia,Sentencia en el expediente 732/2023
+106,1,2025-06-05,demanda,Demanda en el expediente 729/2025
+106,2,2025-12-22,recurso,Recurso en el expediente 729/2025
+106,3,2026-01-28,contestacion,Contestacion en el expediente 729/2025
+106,4,2026-03-20,audiencia,Audiencia en el expediente 729/2025
+106,5,2026-07-21,audiencia,Audiencia en el expediente 729/2025
+106,6,2026-08-28,sentencia,Sentencia en el expediente 729/2025
+106,7,2026-09-04,notificacion,
+106,8,2026-09-05,notificacion,Notificacion en el expediente 729/2025
+106,9,2026-09-09,acuerdo,Acuerdo en el expediente 729/2025
+107,1,2026-06-14,demanda,Demanda en el expediente 548/2026
+107,2,2026-06-23,promocion,Promocion en el expediente 548/2026
+107,3,2026-07-05,promocion,Promocion en el expediente 548/2026
+107,4,2026-07-07,acuerdo,Acuerdo en el expediente 548/2026
+107,5,2026-08-05,contestacion,
+108,1,2025-10-28,demanda,Demanda en el expediente 957/2025
+108,2,2025-12-13,promocion,
+108,3,2026-03-04,recurso,Recurso en el expediente 957/2025
+108,4,2026-03-10,recurso,Recurso en el expediente 957/2025
+108,5,2026-04-14,sentencia,Sentencia en el expediente 957/2025
+108,6,2026-05-14,recurso,Recurso en el expediente 957/2025
+108,7,2026-11-06,acuerdo,Acuerdo en el expediente 957/2025
+109,1,2024-03-14,demanda,Demanda en el expediente 259/2024
+109,2,2024-10-08,promocion,Promocion en el expediente 259/2024
+109,3,2024-11-13,recurso,
+109,4,2024-11-18,notificacion,Notificacion en el expediente 259/2024
+109,5,2024-12-26,notificacion,Notificacion en el expediente 259/2024
+109,6,2025-02-09,sentencia,
+109,7,2025-02-13,notificacion,Notificacion en el expediente 259/2024
+109,8,2025-07-13,sentencia,Sentencia en el expediente 259/2024
+110,1,2023-05-06,demanda,Demanda en el expediente 982/2023
+110,2,2023-06-17,sentencia,Sentencia en el expediente 982/2023
+110,3,2023-12-03,sentencia,Sentencia en el expediente 982/2023
+110,4,2024-03-21,promocion,Promocion en el expediente 982/2023
+110,5,2024-06-19,contestacion,Contestacion en el expediente 982/2023
+111,1,2025-01-11,demanda,Demanda en el expediente 190/2024
+111,2,2025-01-23,recurso,Recurso en el expediente 190/2024
+111,3,2025-02-02,audiencia,Audiencia en el expediente 190/2024
+111,4,2025-06-26,contestacion,
+111,5,2025-12-12,promocion,Promocion en el expediente 190/2024
+111,6,2025-12-21,recurso,Recurso en el expediente 190/2024
+111,7,2026-02-18,acuerdo,Acuerdo en el expediente 190/2024
+111,8,2026-03-20,acuerdo,
+112,1,2026-05-29,demanda,
+112,2,2026-07-17,notificacion,
+112,3,2026-08-13,contestacion,Contestacion en el expediente 895/2026
+112,4,2026-10-26,audiencia,Audiencia en el expediente 895/2026
+113,1,2025-09-08,demanda,Demanda en el expediente 833/2025
+113,2,2025-11-03,notificacion,Notificacion en el expediente 833/2025
+113,3,2025-11-08,audiencia,Audiencia en el expediente 833/2025
+113,4,2025-11-17,promocion,
+113,5,2026-04-06,contestacion,
+113,6,2026-04-26,audiencia,
+113,7,2026-05-03,promocion,Promocion en el expediente 833/2025
+113,8,2026-08-23,recurso,Recurso en el expediente 833/2025
+114,1,2024-09-08,demanda,Demanda en el expediente 736/2024
+114,2,2025-01-06,recurso,Recurso en el expediente 736/2024
+114,3,2025-03-06,contestacion,Contestacion en el expediente 736/2024
+114,4,2025-03-24,contestacion,Contestacion en el expediente 736/2024
+114,5,2025-05-09,audiencia,Audiencia en el expediente 736/2024
+114,6,2025-05-14,notificacion,
+114,7,2025-08-23,recurso,Recurso en el expediente 736/2024
+114,8,2025-11-30,contestacion,Contestacion en el expediente 736/2024
+114,9,2025-12-06,notificacion,Notificacion en el expediente 736/2024
+115,1,2023-07-16,demanda,Demanda en el expediente 102/2023
+115,2,2023-10-25,acuerdo,Acuerdo en el expediente 102/2023
+115,3,2023-11-21,audiencia,
+115,4,2024-01-08,recurso,Recurso en el expediente 102/2023
+115,5,2024-01-15,contestacion,Contestacion en el expediente 102/2023
+115,6,2024-05-05,acuerdo,Acuerdo en el expediente 102/2023
+115,7,2024-05-22,recurso,Recurso en el expediente 102/2023
+115,8,2024-08-05,acuerdo,Acuerdo en el expediente 102/2023
+115,9,2024-10-16,audiencia,
+116,1,2025-07-01,demanda,Demanda en el expediente 480/2025
+116,2,2025-08-24,audiencia,
+116,3,2025-11-05,notificacion,Notificacion en el expediente 480/2025
+116,4,2026-03-03,recurso,Recurso en el expediente 480/2025
+116,5,2026-03-13,notificacion,
+116,6,2026-06-01,recurso,Recurso en el expediente 480/2025
+117,1,2023-05-25,demanda,Demanda en el expediente 691/2023
+117,2,2023-07-06,promocion,
+117,3,2023-07-17,notificacion,Notificacion en el expediente 691/2023
+117,4,2023-08-01,notificacion,Notificacion en el expediente 691/2023
+117,5,2023-09-08,promocion,
+117,6,2024-04-01,sentencia,Sentencia en el expediente 691/2023
+117,7,2024-08-23,recurso,Recurso en el expediente 691/2023
+117,8,2024-09-20,sentencia,Sentencia en el expediente 691/2023
+118,1,2026-05-31,demanda,Demanda en el expediente 881/2026
+118,2,2026-06-11,acuerdo,Acuerdo en el expediente 881/2026
+118,3,2026-06-27,notificacion,
+118,4,2026-07-12,notificacion,Notificacion en el expediente 881/2026
+118,5,2026-07-25,acuerdo,
+118,6,2026-08-13,notificacion,
+118,7,2026-09-25,notificacion,Notificacion en el expediente 881/2026
+118,8,2026-10-25,notificacion,Notificacion en el expediente 881/2026
+118,9,2026-11-27,audiencia,Audiencia en el expediente 881/2026
+119,1,2026-11-11,demanda,Demanda en el expediente 480/2026
+119,2,2026-11-20,notificacion,Notificacion en el expediente 480/2026
+119,3,2026-11-27,contestacion,Contestacion en el expediente 480/2026
+119,4,2026-12-01,recurso,Recurso en el expediente 480/2026
+119,5,2026-12-03,audiencia,Audiencia en el expediente 480/2026
+119,6,2026-12-08,promocion,
+119,7,2026-12-10,sentencia,Sentencia en el expediente 480/2026
+119,8,2026-12-11,promocion,Promocion en el expediente 480/2026
+120,1,2024-01-14,demanda,
+120,2,2024-02-11,sentencia,Sentencia en el expediente 118/2023
+120,3,2024-02-19,recurso,
+120,4,2024-03-22,notificacion,Notificacion en el expediente 118/2023
+120,5,2024-06-22,acuerdo,Acuerdo en el expediente 118/2023
+120,6,2024-07-27,notificacion,Notificacion en el expediente 118/2023
+120,7,2024-11-16,promocion,Promocion en el expediente 118/2023
+121,1,2025-07-10,demanda,Demanda en el expediente 376/2025
+121,2,2026-04-24,audiencia,
+121,3,2026-05-29,recurso,
+121,4,2026-07-23,contestacion,
+121,5,2026-08-29,recurso,
+121,6,2026-09-07,contestacion,Contestacion en el expediente 376/2025
+121,7,2026-09-21,audiencia,Audiencia en el expediente 376/2025
+122,1,2024-05-06,demanda,Demanda en el expediente 387/2024
+122,2,2024-05-21,contestacion,Contestacion en el expediente 387/2024
+122,3,2024-05-31,sentencia,Sentencia en el expediente 387/2024
+122,4,2024-09-22,acuerdo,Acuerdo en el expediente 387/2024
+122,5,2024-12-08,sentencia,
+122,6,2025-02-09,recurso,Recurso en el expediente 387/2024
+122,7,2025-04-02,recurso,
+122,8,2025-04-27,recurso,Recurso en el expediente 387/2024
+123,1,2024-12-08,demanda,
+123,2,2025-05-20,recurso,Recurso en el expediente 178/2024
+123,3,2025-05-22,acuerdo,Acuerdo en el expediente 178/2024
+123,4,2025-08-15,recurso,Recurso en el expediente 178/2024
+124,1,2025-09-03,demanda,
+124,2,2026-02-01,acuerdo,Acuerdo en el expediente 156/2025
+124,3,2026-04-11,promocion,Promocion en el expediente 156/2025
+124,4,2026-06-13,recurso,Recurso en el expediente 156/2025
+125,1,2026-08-22,demanda,Demanda en el expediente 457/2026
+125,2,2026-08-27,acuerdo,Acuerdo en el expediente 457/2026
+125,3,2026-09-04,promocion,Promocion en el expediente 457/2026
+125,4,2026-10-01,recurso,Recurso en el expediente 457/2026
+125,5,2026-10-19,acuerdo,
+125,6,2026-11-03,sentencia,Sentencia en el expediente 457/2026
+125,7,2026-11-17,recurso,Recurso en el expediente 457/2026
+125,8,2026-11-27,contestacion,Contestacion en el expediente 457/2026
+125,9,2026-12-06,sentencia,Sentencia en el expediente 457/2026
+126,1,2024-03-01,demanda,Demanda en el expediente 694/2023
+126,2,2024-05-27,notificacion,Notificacion en el expediente 694/2023
+126,3,2024-06-23,acuerdo,Acuerdo en el expediente 694/2023
+126,4,2024-07-08,audiencia,Audiencia en el expediente 694/2023
+126,5,2024-09-11,acuerdo,Acuerdo en el expediente 694/2023
+126,6,2024-11-08,contestacion,Contestacion en el expediente 694/2023
+126,7,2024-11-13,recurso,Recurso en el expediente 694/2023
+126,8,2025-01-20,notificacion,
+127,1,2025-08-11,demanda,Demanda en el expediente 679/2025
+127,2,2025-10-08,contestacion,Contestacion en el expediente 679/2025
+127,3,2025-11-21,contestacion,Contestacion en el expediente 679/2025
+127,4,2025-12-09,promocion,Promocion en el expediente 679/2025
+127,5,2025-12-12,recurso,Recurso en el expediente 679/2025
+127,6,2026-01-26,recurso,
+127,7,2026-05-16,acuerdo,Acuerdo en el expediente 679/2025
+127,8,2026-07-13,promocion,Promocion en el expediente 679/2025
+128,1,2026-10-27,demanda,Demanda en el expediente 506/2026
+128,2,2026-10-30,acuerdo,Acuerdo en el expediente 506/2026
+128,3,2026-11-08,acuerdo,
+128,4,2026-11-22,promocion,Promocion en el expediente 506/2026
+128,5,2026-11-27,sentencia,Sentencia en el expediente 506/2026
+128,6,2026-11-30,notificacion,Notificacion en el expediente 506/2026
+128,7,2026-12-03,contestacion,Contestacion en el expediente 506/2026
+128,8,2026-12-03,notificacion,
+128,9,2026-12-08,contestacion,Contestacion en el expediente 506/2026
+129,1,2026-08-18,demanda,Demanda en el expediente 620/2026
+129,2,2026-08-21,recurso,
+129,3,2026-08-28,audiencia,Audiencia en el expediente 620/2026
+129,4,2026-09-15,notificacion,Notificacion en el expediente 620/2026
+129,5,2026-09-19,audiencia,
+129,6,2026-10-06,notificacion,Notificacion en el expediente 620/2026
+130,1,2025-10-06,demanda,Demanda en el expediente 888/2025
+130,2,2025-10-18,acuerdo,Acuerdo en el expediente 888/2025
+130,3,2025-12-01,notificacion,Notificacion en el expediente 888/2025
+130,4,2026-05-08,promocion,
+130,5,2026-07-04,acuerdo,
+130,6,2026-08-16,sentencia,Sentencia en el expediente 888/2025
+130,7,2026-08-17,notificacion,Notificacion en el expediente 888/2025
+130,8,2026-09-06,audiencia,Audiencia en el expediente 888/2025
+130,9,2026-10-13,acuerdo,Acuerdo en el expediente 888/2025
+131,1,2026-05-14,demanda,Demanda en el expediente 213/2026
+131,2,2026-06-23,recurso,Recurso en el expediente 213/2026
+131,3,2026-07-06,sentencia,
+131,4,2026-08-05,notificacion,Notificacion en el expediente 213/2026
+131,5,2026-09-02,recurso,Recurso en el expediente 213/2026
+131,6,2026-09-18,audiencia,Audiencia en el expediente 213/2026
+131,7,2026-10-09,recurso,Recurso en el expediente 213/2026
+131,8,2026-10-13,promocion,Promocion en el expediente 213/2026
+131,9,2026-11-20,acuerdo,Acuerdo en el expediente 213/2026
+132,1,2026-02-13,demanda,Demanda en el expediente 41/2026
+132,2,2026-02-16,sentencia,Sentencia en el expediente 41/2026
+132,3,2026-06-30,promocion,Promocion en el expediente 41/2026
+132,4,2026-08-06,acuerdo,
+132,5,2026-10-12,acuerdo,Acuerdo en el expediente 41/2026
+132,6,2026-11-11,audiencia,
+132,7,2026-11-22,audiencia,Audiencia en el expediente 41/2026
+133,1,2025-04-19,demanda,Demanda en el expediente 59/2024
+133,2,2025-10-29,audiencia,Audiencia en el expediente 59/2024
+133,3,2025-11-11,recurso,
+134,1,2023-05-18,demanda,Demanda en el expediente 469/2023
+134,2,2023-07-03,sentencia,Sentencia en el expediente 469/2023
+134,3,2023-10-07,audiencia,Audiencia en el expediente 469/2023
+134,4,2024-01-10,contestacion,Contestacion en el expediente 469/2023
+134,5,2024-04-26,acuerdo,Acuerdo en el expediente 469/2023
+134,6,2024-06-20,notificacion,Notificacion en el expediente 469/2023
+134,7,2024-06-30,recurso,Recurso en el expediente 469/2023
+135,1,2024-07-23,demanda,Demanda en el expediente 422/2024
+135,2,2024-08-08,sentencia,
+135,3,2024-10-02,notificacion,
+135,4,2025-02-04,promocion,Promocion en el expediente 422/2024
+135,5,2025-03-12,sentencia,Sentencia en el expediente 422/2024
+135,6,2025-07-13,contestacion,Contestacion en el expediente 422/2024
+135,7,2025-08-02,audiencia,Audiencia en el expediente 422/2024
+136,1,2026-08-20,demanda,
+136,2,2026-08-28,notificacion,Notificacion en el expediente 92/2026
+136,3,2026-11-23,notificacion,
+136,4,2026-12-02,sentencia,Sentencia en el expediente 92/2026
+136,5,2026-12-11,audiencia,Audiencia en el expediente 92/2026
+137,1,2025-08-15,demanda,Demanda en el expediente 710/2025
+137,2,2025-11-02,notificacion,Notificacion en el expediente 710/2025
+137,3,2026-02-17,recurso,
+137,4,2026-03-17,audiencia,Audiencia en el expediente 710/2025
+137,5,2026-07-15,recurso,Recurso en el expediente 710/2025
+137,6,2026-07-22,promocion,Promocion en el expediente 710/2025
+138,1,2025-10-24,demanda,Demanda en el expediente 874/2025
+138,2,2026-02-02,audiencia,
+138,3,2026-03-01,promocion,
+138,4,2026-04-07,recurso,Recurso en el expediente 874/2025
+138,5,2026-07-28,acuerdo,
+138,6,2026-07-28,contestacion,Contestacion en el expediente 874/2025
+139,1,2024-05-05,demanda,Demanda en el expediente 973/2023
+139,2,2024-07-11,sentencia,Sentencia en el expediente 973/2023
+139,3,2024-07-22,promocion,Promocion en el expediente 973/2023
+139,4,2024-09-22,acuerdo,Acuerdo en el expediente 973/2023
+139,5,2024-10-12,acuerdo,Acuerdo en el expediente 973/2023
+139,6,2024-12-09,notificacion,
+139,7,2024-12-28,recurso,Recurso en el expediente 973/2023
+140,1,2025-08-06,demanda,Demanda en el expediente 615/2025
+140,2,2025-10-28,audiencia,Audiencia en el expediente 615/2025
+140,3,2025-12-14,sentencia,
+140,4,2026-01-02,recurso,Recurso en el expediente 615/2025
+140,5,2026-01-05,acuerdo,
+140,6,2026-03-03,audiencia,Audiencia en el expediente 615/2025
+140,7,2026-04-19,acuerdo,
+140,8,2026-04-28,acuerdo,
+140,9,2026-07-22,sentencia,
+141,1,2024-10-02,demanda,
+141,2,2024-12-12,audiencia,
+141,3,2025-01-05,contestacion,Contestacion en el expediente 357/2024
+141,4,2025-03-04,audiencia,Audiencia en el expediente 357/2024
+141,5,2025-05-20,contestacion,Contestacion en el expediente 357/2024
+141,6,2025-06-13,contestacion,Contestacion en el expediente 357/2024
+141,7,2025-08-20,contestacion,Contestacion en el expediente 357/2024
+141,8,2025-09-17,promocion,Promocion en el expediente 357/2024
+141,9,2025-10-30,promocion,Promocion en el expediente 357/2024
+142,1,2024-11-16,demanda,Demanda en el expediente 545/2024
+142,2,2025-04-03,audiencia,Audiencia en el expediente 545/2024
+142,3,2025-09-13,notificacion,Notificacion en el expediente 545/2024
+143,1,2026-09-16,demanda,
+143,2,2026-10-15,audiencia,Audiencia en el expediente 465/2026
+143,3,2026-11-22,sentencia,Sentencia en el expediente 465/2026
+144,1,2026-11-08,demanda,Demanda en el expediente 783/2026
+144,2,2026-11-11,sentencia,Sentencia en el expediente 783/2026
+144,3,2026-11-12,notificacion,
+144,4,2026-11-23,acuerdo,Acuerdo en el expediente 783/2026
+144,5,2026-11-30,audiencia,Audiencia en el expediente 783/2026
+144,6,2026-12-01,acuerdo,Acuerdo en el expediente 783/2026
+144,7,2026-12-06,acuerdo,Acuerdo en el expediente 783/2026
+145,1,2025-01-20,demanda,
+145,2,2025-02-01,acuerdo,Acuerdo en el expediente 914/2024
+145,3,2025-03-03,promocion,Promocion en el expediente 914/2024
+145,4,2025-06-12,recurso,Recurso en el expediente 914/2024
+145,5,2025-07-02,sentencia,Sentencia en el expediente 914/2024
+146,1,2024-12-27,demanda,Demanda en el expediente 338/2024
+146,2,2025-01-01,promocion,Promocion en el expediente 338/2024
+146,3,2025-03-26,notificacion,Notificacion en el expediente 338/2024
+146,4,2025-08-06,recurso,Recurso en el expediente 338/2024
+146,5,2025-08-07,acuerdo,Acuerdo en el expediente 338/2024
+146,6,2025-10-07,acuerdo,
+147,1,2024-01-27,demanda,Demanda en el expediente 428/2023
+147,2,2024-03-11,promocion,Promocion en el expediente 428/2023
+147,3,2024-04-13,audiencia,Audiencia en el expediente 428/2023
+147,4,2024-07-08,acuerdo,Acuerdo en el expediente 428/2023
+147,5,2024-10-31,notificacion,Notificacion en el expediente 428/2023
+148,1,2025-09-22,demanda,Demanda en el expediente 540/2025
+148,2,2025-11-19,sentencia,Sentencia en el expediente 540/2025
+148,3,2026-02-07,audiencia,Audiencia en el expediente 540/2025
+148,4,2026-06-05,sentencia,
+148,5,2026-06-07,acuerdo,Acuerdo en el expediente 540/2025
+148,6,2026-07-20,promocion,
+148,7,2026-10-28,sentencia,Sentencia en el expediente 540/2025
+149,1,2026-10-16,demanda,Demanda en el expediente 964/2026
+149,2,2026-10-25,promocion,Promocion en el expediente 964/2026
+149,3,2026-11-12,contestacion,
+149,4,2026-11-13,recurso,Recurso en el expediente 964/2026
+149,5,2026-11-17,notificacion,Notificacion en el expediente 964/2026
+149,6,2026-12-08,sentencia,Sentencia en el expediente 964/2026
+150,1,2025-05-13,demanda,Demanda en el expediente 794/2025
+150,2,2025-06-04,recurso,Recurso en el expediente 794/2025
+150,3,2025-06-06,promocion,Promocion en el expediente 794/2025
+150,4,2025-06-15,contestacion,Contestacion en el expediente 794/2025
+150,5,2025-09-09,notificacion,Notificacion en el expediente 794/2025
+150,6,2025-10-18,audiencia,Audiencia en el expediente 794/2025
+150,7,2026-02-01,recurso,Recurso en el expediente 794/2025
+150,8,2026-04-09,acuerdo,Acuerdo en el expediente 794/2025
+151,1,2025-01-27,demanda,Demanda en el expediente 325/2024
+151,2,2025-03-28,recurso,Recurso en el expediente 325/2024
+151,3,2025-04-14,promocion,Promocion en el expediente 325/2024
+151,4,2025-04-29,contestacion,Contestacion en el expediente 325/2024
+151,5,2025-06-28,audiencia,Audiencia en el expediente 325/2024
+151,6,2025-08-21,promocion,Promocion en el expediente 325/2024
+151,7,2025-09-16,audiencia,
+151,8,2026-01-23,promocion,Promocion en el expediente 325/2024
+151,9,2026-01-26,recurso,Recurso en el expediente 325/2024
+152,1,2025-10-14,demanda,Demanda en el expediente 780/2025
+152,2,2026-03-10,recurso,Recurso en el expediente 780/2025
+152,3,2026-03-13,promocion,Promocion en el expediente 780/2025
+152,4,2026-04-16,audiencia,Audiencia en el expediente 780/2025
+152,5,2026-05-16,sentencia,Sentencia en el expediente 780/2025
+152,6,2026-07-10,notificacion,Notificacion en el expediente 780/2025
+152,7,2026-07-14,acuerdo,Acuerdo en el expediente 780/2025
+152,8,2026-09-13,recurso,Recurso en el expediente 780/2025
+153,1,2025-02-07,demanda,Demanda en el expediente 808/2024
+153,2,2025-02-18,promocion,Promocion en el expediente 808/2024
+153,3,2025-02-21,recurso,
+153,4,2025-03-17,sentencia,Sentencia en el expediente 808/2024
+153,5,2025-07-14,notificacion,Notificacion en el expediente 808/2024
+153,6,2025-09-10,notificacion,Notificacion en el expediente 808/2024
+153,7,2025-10-29,promocion,Promocion en el expediente 808/2024
+154,1,2024-04-17,demanda,Demanda en el expediente 193/2024
+154,2,2024-10-07,promocion,Promocion en el expediente 193/2024
+154,3,2025-03-24,sentencia,
+154,4,2025-04-04,notificacion,Notificacion en el expediente 193/2024
+154,5,2025-05-02,promocion,Promocion en el expediente 193/2024
+155,1,2024-06-08,demanda,Demanda en el expediente 64/2023
+155,2,2024-06-17,sentencia,Sentencia en el expediente 64/2023
+155,3,2024-09-03,acuerdo,Acuerdo en el expediente 64/2023
+155,4,2025-01-24,promocion,
+156,1,2025-03-26,demanda,Demanda en el expediente 628/2025
+156,2,2025-07-05,audiencia,Audiencia en el expediente 628/2025
+156,3,2025-08-14,contestacion,
+156,4,2025-10-19,audiencia,Audiencia en el expediente 628/2025
+156,5,2026-02-05,acuerdo,Acuerdo en el expediente 628/2025
+156,6,2026-05-01,sentencia,Sentencia en el expediente 628/2025
+156,7,2026-06-15,audiencia,Audiencia en el expediente 628/2025
+157,1,2023-09-20,demanda,Demanda en el expediente 572/2023
+157,2,2024-03-07,acuerdo,Acuerdo en el expediente 572/2023
+157,3,2024-03-12,recurso,
+157,4,2024-07-30,promocion,
+157,5,2024-09-01,sentencia,Sentencia en el expediente 572/2023
+157,6,2024-09-03,contestacion,Contestacion en el expediente 572/2023
+157,7,2025-01-05,sentencia,Sentencia en el expediente 572/2023
+158,1,2026-05-11,demanda,Demanda en el expediente 160/2026
+158,2,2026-05-17,promocion,Promocion en el expediente 160/2026
+158,3,2026-10-26,contestacion,
+158,4,2026-11-23,contestacion,Contestacion en el expediente 160/2026
+159,1,2025-02-20,demanda,Demanda en el expediente 730/2024
+159,2,2025-03-16,audiencia,Audiencia en el expediente 730/2024
+159,3,2025-04-13,recurso,Recurso en el expediente 730/2024
+160,1,2026-06-15,demanda,
+160,2,2026-10-15,promocion,Promocion en el expediente 741/2026
+160,3,2026-11-27,recurso,Recurso en el expediente 741/2026
+161,1,2024-08-08,demanda,Demanda en el expediente 760/2024
+161,2,2024-12-25,recurso,Recurso en el expediente 760/2024
+161,3,2025-06-22,audiencia,Audiencia en el expediente 760/2024
+161,4,2025-07-04,sentencia,Sentencia en el expediente 760/2024
+161,5,2025-08-13,promocion,Promocion en el expediente 760/2024
+161,6,2025-08-17,contestacion,
+161,7,2025-09-26,audiencia,
+161,8,2025-11-12,recurso,Recurso en el expediente 760/2024
+161,9,2025-11-21,acuerdo,Acuerdo en el expediente 760/2024
+162,1,2026-05-22,demanda,Demanda en el expediente 497/2026
+162,2,2026-07-16,promocion,Promocion en el expediente 497/2026
+162,3,2026-08-05,acuerdo,Acuerdo en el expediente 497/2026
+162,4,2026-11-19,notificacion,Notificacion en el expediente 497/2026
+163,1,2025-10-31,demanda,Demanda en el expediente 968/2025
+163,2,2026-01-10,audiencia,
+163,3,2026-01-20,promocion,Promocion en el expediente 968/2025
+163,4,2026-02-26,notificacion,Notificacion en el expediente 968/2025
+163,5,2026-03-14,audiencia,Audiencia en el expediente 968/2025
+163,6,2026-05-06,sentencia,Sentencia en el expediente 968/2025
+163,7,2026-12-06,acuerdo,
+164,1,2026-10-25,demanda,
+164,2,2026-10-29,recurso,Recurso en el expediente 586/2026
+164,3,2026-10-30,contestacion,Contestacion en el expediente 586/2026
+164,4,2026-11-02,recurso,Recurso en el expediente 586/2026
+164,5,2026-11-17,acuerdo,Acuerdo en el expediente 586/2026
+164,6,2026-11-23,audiencia,
+164,7,2026-11-25,sentencia,
+164,8,2026-11-30,recurso,Recurso en el expediente 586/2026
+164,9,2026-12-03,contestacion,Contestacion en el expediente 586/2026
+165,1,2026-08-14,demanda,
+165,2,2026-09-21,contestacion,Contestacion en el expediente 130/2026
+165,3,2026-10-03,notificacion,Notificacion en el expediente 130/2026
+165,4,2026-10-05,contestacion,Contestacion en el expediente 130/2026
+165,5,2026-10-17,recurso,Recurso en el expediente 130/2026
+165,6,2026-11-02,acuerdo,Acuerdo en el expediente 130/2026
+165,7,2026-12-09,promocion,
+166,1,2024-11-02,demanda,Demanda en el expediente 962/2024
+166,2,2024-12-08,sentencia,
+166,3,2025-01-05,acuerdo,Acuerdo en el expediente 962/2024
+167,1,2026-02-16,demanda,Demanda en el expediente 890/2026
+167,2,2026-04-13,promocion,Promocion en el expediente 890/2026
+167,3,2026-04-14,sentencia,
+167,4,2026-05-13,contestacion,Contestacion en el expediente 890/2026
+167,5,2026-06-29,notificacion,
+167,6,2026-07-29,sentencia,Sentencia en el expediente 890/2026
+167,7,2026-09-12,audiencia,Audiencia en el expediente 890/2026
+167,8,2026-10-03,sentencia,Sentencia en el expediente 890/2026
+167,9,2026-11-27,audiencia,Audiencia en el expediente 890/2026
+168,1,2023-10-23,demanda,Demanda en el expediente 1/2023
+168,2,2024-03-19,acuerdo,
+168,3,2024-12-03,notificacion,Notificacion en el expediente 1/2023
+169,1,2023-03-20,demanda,Demanda en el expediente 570/2023
+169,2,2023-04-22,promocion,
+169,3,2023-06-18,contestacion,
+169,4,2024-05-16,acuerdo,Acuerdo en el expediente 570/2023
+170,1,2024-04-19,demanda,Demanda en el expediente 324/2024
+170,2,2024-07-30,sentencia,Sentencia en el expediente 324/2024
+170,3,2025-01-24,sentencia,Sentencia en el expediente 324/2024
+170,4,2025-02-05,acuerdo,
+170,5,2025-05-30,contestacion,Contestacion en el expediente 324/2024
+170,6,2025-06-01,audiencia,Audiencia en el expediente 324/2024
+171,1,2026-08-04,demanda,Demanda en el expediente 260/2026
+171,2,2026-08-05,recurso,Recurso en el expediente 260/2026
+171,3,2026-08-12,contestacion,Contestacion en el expediente 260/2026
+171,4,2026-08-13,audiencia,
+171,5,2026-08-14,sentencia,Sentencia en el expediente 260/2026
+171,6,2026-08-14,notificacion,Notificacion en el expediente 260/2026
+171,7,2026-09-08,acuerdo,Acuerdo en el expediente 260/2026
+171,8,2026-10-28,notificacion,Notificacion en el expediente 260/2026
+172,1,2026-08-07,demanda,Demanda en el expediente 463/2026
+172,2,2026-09-09,acuerdo,Acuerdo en el expediente 463/2026
+172,3,2026-09-16,acuerdo,Acuerdo en el expediente 463/2026
+172,4,2026-09-26,promocion,Promocion en el expediente 463/2026
+172,5,2026-10-25,contestacion,Contestacion en el expediente 463/2026
+172,6,2026-11-11,recurso,Recurso en el expediente 463/2026
+173,1,2026-01-02,demanda,Demanda en el expediente 496/2025
+173,2,2026-02-02,sentencia,
+173,3,2026-03-06,notificacion,Notificacion en el expediente 496/2025
+173,4,2026-03-29,recurso,Recurso en el expediente 496/2025
+173,5,2026-07-11,acuerdo,Acuerdo en el expediente 496/2025
+173,6,2026-09-17,acuerdo,
+173,7,2026-10-30,audiencia,Audiencia en el expediente 496/2025
+173,8,2026-11-04,promocion,Promocion en el expediente 496/2025
+174,1,2023-07-11,demanda,Demanda en el expediente 65/2023
+174,2,2023-08-09,sentencia,Sentencia en el expediente 65/2023
+174,3,2023-08-14,contestacion,Contestacion en el expediente 65/2023
+174,4,2023-09-02,acuerdo,Acuerdo en el expediente 65/2023
+174,5,2023-09-27,promocion,
+174,6,2024-03-13,recurso,Recurso en el expediente 65/2023
+174,7,2024-04-10,sentencia,Sentencia en el expediente 65/2023
+174,8,2024-08-20,sentencia,Sentencia en el expediente 65/2023
+174,9,2024-09-23,notificacion,
+175,1,2025-11-04,demanda,Demanda en el expediente 566/2025
+175,2,2026-05-07,sentencia,
+175,3,2026-05-16,audiencia,Audiencia en el expediente 566/2025
+175,4,2026-06-04,sentencia,
+175,5,2026-07-22,sentencia,Sentencia en el expediente 566/2025
+175,6,2026-09-01,recurso,
+175,7,2026-09-23,acuerdo,
+175,8,2026-12-04,promocion,
+176,1,2025-06-26,demanda,
+176,2,2025-09-22,contestacion,
+176,3,2025-10-01,recurso,
+176,4,2026-05-22,notificacion,Notificacion en el expediente 635/2025
+177,1,2023-08-12,demanda,Demanda en el expediente 896/2023
+177,2,2023-11-13,contestacion,Contestacion en el expediente 896/2023
+177,3,2024-01-29,promocion,Promocion en el expediente 896/2023
+177,4,2024-05-03,contestacion,Contestacion en el expediente 896/2023
+177,5,2024-06-20,sentencia,Sentencia en el expediente 896/2023
+177,6,2024-10-26,notificacion,Notificacion en el expediente 896/2023
+178,1,2023-04-25,demanda,
+178,2,2023-05-13,contestacion,Contestacion en el expediente 944/2023
+178,3,2023-09-14,notificacion,Notificacion en el expediente 944/2023
+178,4,2023-10-18,recurso,
+178,5,2023-11-20,contestacion,Contestacion en el expediente 944/2023
+178,6,2023-11-22,recurso,Recurso en el expediente 944/2023
+178,7,2024-06-30,notificacion,Notificacion en el expediente 944/2023
+179,1,2026-10-27,demanda,Demanda en el expediente 615/2026
+179,2,2026-10-31,sentencia,Sentencia en el expediente 615/2026
+179,3,2026-11-05,sentencia,Sentencia en el expediente 615/2026
+179,4,2026-11-09,contestacion,
+179,5,2026-11-18,notificacion,Notificacion en el expediente 615/2026
+179,6,2026-12-05,acuerdo,Acuerdo en el expediente 615/2026
+180,1,2024-05-06,demanda,Demanda en el expediente 786/2024
+180,2,2024-10-01,promocion,Promocion en el expediente 786/2024
+180,3,2024-12-23,recurso,
+180,4,2025-07-17,acuerdo,
+180,5,2025-08-06,contestacion,
+180,6,2025-08-07,acuerdo,Acuerdo en el expediente 786/2024
+181,1,2025-03-08,demanda,Demanda en el expediente 736/2025
+181,2,2025-07-20,audiencia,Audiencia en el expediente 736/2025
+181,3,2025-09-04,acuerdo,
+181,4,2025-09-22,contestacion,Contestacion en el expediente 736/2025
+181,5,2025-12-02,contestacion,Contestacion en el expediente 736/2025
+181,6,2026-03-20,notificacion,Notificacion en el expediente 736/2025
+181,7,2026-03-25,audiencia,Audiencia en el expediente 736/2025
+182,1,2023-10-06,demanda,Demanda en el expediente 335/2023
+182,2,2023-11-17,contestacion,Contestacion en el expediente 335/2023
+182,3,2024-03-13,promocion,
+182,4,2024-04-29,promocion,
+182,5,2024-07-20,promocion,Promocion en el expediente 335/2023
+182,6,2024-08-31,notificacion,Notificacion en el expediente 335/2023
+183,1,2024-03-14,demanda,Demanda en el expediente 839/2024
+183,2,2024-04-25,audiencia,
+183,3,2024-07-14,notificacion,
+183,4,2024-10-14,contestacion,Contestacion en el expediente 839/2024
+183,5,2024-12-03,notificacion,
+183,6,2025-03-28,acuerdo,
+184,1,2024-06-02,demanda,Demanda en el expediente 980/2023
+184,2,2024-07-14,acuerdo,Acuerdo en el expediente 980/2023
+184,3,2024-10-17,recurso,Recurso en el expediente 980/2023
+185,1,2023-02-24,demanda,Demanda en el expediente 267/2023
+185,2,2023-08-27,notificacion,Notificacion en el expediente 267/2023
+185,3,2024-03-08,notificacion,Notificacion en el expediente 267/2023
+185,4,2024-03-10,audiencia,
+185,5,2024-03-16,contestacion,Contestacion en el expediente 267/2023
+185,6,2024-04-03,sentencia,
+185,7,2024-04-27,notificacion,Notificacion en el expediente 267/2023
+186,1,2026-09-06,demanda,Demanda en el expediente 226/2026
+186,2,2026-09-19,recurso,Recurso en el expediente 226/2026
+186,3,2026-10-20,recurso,Recurso en el expediente 226/2026
+186,4,2026-11-04,acuerdo,Acuerdo en el expediente 226/2026
+186,5,2026-11-06,promocion,Promocion en el expediente 226/2026
+186,6,2026-12-01,contestacion,Contestacion en el expediente 226/2026
+187,1,2026-05-01,demanda,Demanda en el expediente 21/2025
+187,2,2026-05-28,notificacion,Notificacion en el expediente 21/2025
+187,3,2026-07-25,audiencia,
+187,4,2026-08-10,notificacion,Notificacion en el expediente 21/2025
+187,5,2026-10-18,audiencia,Audiencia en el expediente 21/2025
+188,1,2025-05-17,demanda,Demanda en el expediente 682/2025
+188,2,2026-02-10,notificacion,Notificacion en el expediente 682/2025
+188,3,2026-03-03,acuerdo,Acuerdo en el expediente 682/2025
+188,4,2026-06-02,acuerdo,Acuerdo en el expediente 682/2025
+188,5,2026-07-15,sentencia,
+189,1,2026-05-30,demanda,Demanda en el expediente 989/2026
+189,2,2026-06-07,sentencia,
+189,3,2026-06-24,recurso,Recurso en el expediente 989/2026
+189,4,2026-09-23,notificacion,Notificacion en el expediente 989/2026
+190,1,2025-11-17,demanda,Demanda en el expediente 746/2025
+190,2,2025-12-25,audiencia,Audiencia en el expediente 746/2025
+190,3,2026-03-05,recurso,Recurso en el expediente 746/2025
+190,4,2026-06-08,recurso,Recurso en el expediente 746/2025
+190,5,2026-09-07,acuerdo,Acuerdo en el expediente 746/2025
+191,1,2025-07-27,demanda,Demanda en el expediente 645/2025
+191,2,2026-01-07,contestacion,Contestacion en el expediente 645/2025
+191,3,2026-02-05,acuerdo,
+191,4,2026-04-24,recurso,Recurso en el expediente 645/2025
+191,5,2026-10-18,acuerdo,Acuerdo en el expediente 645/2025
+192,1,2026-08-11,demanda,Demanda en el expediente 508/2026
+192,2,2026-09-13,recurso,
+192,3,2026-10-21,audiencia,Audiencia en el expediente 508/2026
+193,1,2025-11-01,demanda,
+193,2,2025-11-11,promocion,Promocion en el expediente 302/2025
+193,3,2025-12-05,recurso,Recurso en el expediente 302/2025
+193,4,2026-04-22,audiencia,Audiencia en el expediente 302/2025
+193,5,2026-06-07,acuerdo,Acuerdo en el expediente 302/2025
+193,6,2026-09-17,promocion,Promocion en el expediente 302/2025
+193,7,2026-10-30,sentencia,
+193,8,2026-11-11,contestacion,Contestacion en el expediente 302/2025
+194,1,2026-04-26,demanda,
+194,2,2026-07-11,notificacion,Notificacion en el expediente 119/2026
+194,3,2026-08-11,acuerdo,
+194,4,2026-10-10,contestacion,
+194,5,2026-10-18,notificacion,Notificacion en el expediente 119/2026
+195,1,2023-04-16,demanda,Demanda en el expediente 199/2023
+195,2,2023-06-18,recurso,Recurso en el expediente 199/2023
+195,3,2023-10-03,sentencia,
+195,4,2024-02-05,promocion,
+195,5,2024-02-13,promocion,Promocion en el expediente 199/2023
+195,6,2024-06-07,notificacion,Notificacion en el expediente 199/2023
+196,1,2024-11-10,demanda,Demanda en el expediente 204/2024
+196,2,2024-11-13,notificacion,
+196,3,2025-08-21,contestacion,Contestacion en el expediente 204/2024
+196,4,2025-10-10,recurso,
+196,5,2025-11-23,promocion,Promocion en el expediente 204/2024
+197,1,2025-08-18,demanda,Demanda en el expediente 984/2025
+197,2,2025-10-31,promocion,Promocion en el expediente 984/2025
+197,3,2026-05-30,sentencia,Sentencia en el expediente 984/2025
+197,4,2026-05-31,acuerdo,Acuerdo en el expediente 984/2025
+197,5,2026-07-08,promocion,Promocion en el expediente 984/2025
+197,6,2026-07-14,contestacion,Contestacion en el expediente 984/2025
+197,7,2026-08-07,acuerdo,Acuerdo en el expediente 984/2025
+197,8,2026-09-29,promocion,Promocion en el expediente 984/2025
+198,1,2026-09-17,demanda,Demanda en el expediente 48/2026
+198,2,2026-09-18,recurso,Recurso en el expediente 48/2026
+198,3,2026-10-04,sentencia,Sentencia en el expediente 48/2026
+198,4,2026-10-15,recurso,Recurso en el expediente 48/2026
+198,5,2026-10-27,acuerdo,Acuerdo en el expediente 48/2026
+198,6,2026-11-21,acuerdo,
+198,7,2026-11-30,sentencia,Sentencia en el expediente 48/2026
+198,8,2026-12-04,acuerdo,Acuerdo en el expediente 48/2026
+198,9,2026-12-04,notificacion,
+199,1,2026-09-04,demanda,Demanda en el expediente 714/2026
+199,2,2026-09-12,recurso,Recurso en el expediente 714/2026
+199,3,2026-10-20,sentencia,Sentencia en el expediente 714/2026
+199,4,2026-11-23,audiencia,
+199,5,2026-11-29,audiencia,
+200,1,2026-09-19,demanda,Demanda en el expediente 388/2026
+200,2,2026-10-01,acuerdo,Acuerdo en el expediente 388/2026
+200,3,2026-10-01,notificacion,Notificacion en el expediente 388/2026
+200,4,2026-10-10,recurso,
+200,5,2026-10-27,audiencia,Audiencia en el expediente 388/2026
+200,6,2026-11-04,acuerdo,Acuerdo en el expediente 388/2026
+200,7,2026-11-30,acuerdo,Acuerdo en el expediente 388/2026
+201,1,2023-11-05,demanda,Demanda en el expediente 667/2023
+201,2,2023-11-08,acuerdo,Acuerdo en el expediente 667/2023
+201,3,2023-12-17,promocion,
+201,4,2023-12-28,audiencia,
+201,5,2024-03-12,recurso,Recurso en el expediente 667/2023
+201,6,2024-03-13,audiencia,
+201,7,2024-03-15,acuerdo,Acuerdo en el expediente 667/2023
+201,8,2024-04-16,acuerdo,
+201,9,2024-09-02,contestacion,Contestacion en el expediente 667/2023
+202,1,2025-02-28,demanda,Demanda en el expediente 432/2025
+202,2,2025-03-31,contestacion,Contestacion en el expediente 432/2025
+202,3,2025-05-07,promocion,Promocion en el expediente 432/2025
+202,4,2025-08-20,notificacion,Notificacion en el expediente 432/2025
+202,5,2025-12-28,sentencia,Sentencia en el expediente 432/2025
+202,6,2026-01-10,notificacion,Notificacion en el expediente 432/2025
+202,7,2026-01-14,notificacion,
+202,8,2026-04-04,acuerdo,Acuerdo en el expediente 432/2025
+202,9,2026-04-14,sentencia,Sentencia en el expediente 432/2025
+203,1,2023-11-11,demanda,Demanda en el expediente 26/2023
+203,2,2023-12-08,recurso,Recurso en el expediente 26/2023
+203,3,2023-12-19,recurso,Recurso en el expediente 26/2023
+203,4,2024-01-30,acuerdo,Acuerdo en el expediente 26/2023
+203,5,2024-10-05,recurso,Recurso en el expediente 26/2023
+204,1,2023-09-17,demanda,Demanda en el expediente 776/2023
+204,2,2024-02-28,promocion,Promocion en el expediente 776/2023
+204,3,2024-04-13,sentencia,Sentencia en el expediente 776/2023
+204,4,2024-08-27,promocion,Promocion en el expediente 776/2023
+204,5,2024-09-20,recurso,Recurso en el expediente 776/2023
+204,6,2024-10-05,acuerdo,
+204,7,2024-10-14,sentencia,Sentencia en el expediente 776/2023
+205,1,2023-12-12,demanda,Demanda en el expediente 339/2023
+205,2,2024-01-21,promocion,Promocion en el expediente 339/2023
+205,3,2024-02-21,contestacion,Contestacion en el expediente 339/2023
+205,4,2024-04-13,notificacion,
+205,5,2024-05-04,sentencia,
+205,6,2024-09-03,promocion,
+205,7,2024-09-03,contestacion,Contestacion en el expediente 339/2023
+205,8,2025-02-26,notificacion,Notificacion en el expediente 339/2023
+205,9,2025-03-21,promocion,Promocion en el expediente 339/2023
+206,1,2023-11-05,demanda,Demanda en el expediente 871/2023
+206,2,2023-11-20,audiencia,
+206,3,2023-11-23,recurso,Recurso en el expediente 871/2023
+206,4,2024-04-14,recurso,Recurso en el expediente 871/2023
+206,5,2024-04-25,recurso,Recurso en el expediente 871/2023
+206,6,2024-05-30,audiencia,Audiencia en el expediente 871/2023
+206,7,2024-10-07,recurso,Recurso en el expediente 871/2023
+206,8,2024-10-24,contestacion,
+207,1,2024-06-29,demanda,Demanda en el expediente 599/2024
+207,2,2024-10-08,recurso,Recurso en el expediente 599/2024
+207,3,2024-10-09,sentencia,Sentencia en el expediente 599/2024
+207,4,2024-12-05,recurso,Recurso en el expediente 599/2024
+207,5,2025-08-24,audiencia,
+207,6,2025-10-12,audiencia,
+208,1,2024-10-07,demanda,Demanda en el expediente 394/2024
+208,2,2024-10-17,notificacion,Notificacion en el expediente 394/2024
+208,3,2024-10-31,notificacion,Notificacion en el expediente 394/2024
+208,4,2025-05-09,notificacion,Notificacion en el expediente 394/2024
+208,5,2025-08-13,recurso,Recurso en el expediente 394/2024
+208,6,2025-12-06,audiencia,Audiencia en el expediente 394/2024
+208,7,2025-12-12,contestacion,Contestacion en el expediente 394/2024
+208,8,2025-12-19,acuerdo,
+208,9,2026-01-12,notificacion,Notificacion en el expediente 394/2024
+209,1,2024-12-20,demanda,
+209,2,2025-06-24,audiencia,
+209,3,2025-08-04,acuerdo,Acuerdo en el expediente 398/2024
+209,4,2025-08-31,acuerdo,Acuerdo en el expediente 398/2024
+209,5,2026-01-02,contestacion,
+209,6,2026-02-17,sentencia,Sentencia en el expediente 398/2024
+209,7,2026-02-23,promocion,Promocion en el expediente 398/2024
+210,1,2025-02-19,demanda,
+210,2,2025-02-28,contestacion,Contestacion en el expediente 283/2024
+210,3,2025-03-17,recurso,Recurso en el expediente 283/2024
+210,4,2025-04-05,contestacion,Contestacion en el expediente 283/2024
+210,5,2025-04-25,acuerdo,Acuerdo en el expediente 283/2024
+210,6,2025-06-21,promocion,Promocion en el expediente 283/2024
+210,7,2025-06-24,contestacion,Contestacion en el expediente 283/2024
+210,8,2025-08-28,contestacion,Contestacion en el expediente 283/2024
+211,1,2026-01-28,demanda,Demanda en el expediente 670/2025
+211,2,2026-02-19,promocion,
+211,3,2026-04-28,contestacion,Contestacion en el expediente 670/2025
+211,4,2026-05-08,sentencia,Sentencia en el expediente 670/2025
+211,5,2026-09-18,acuerdo,Acuerdo en el expediente 670/2025
+211,6,2026-10-06,promocion,
+212,1,2023-09-21,demanda,
+212,2,2023-10-28,promocion,Promocion en el expediente 262/2023
+212,3,2023-12-20,acuerdo,Acuerdo en el expediente 262/2023
+212,4,2024-04-30,contestacion,
+212,5,2024-09-24,acuerdo,
+213,1,2026-01-10,demanda,Demanda en el expediente 858/2025
+213,2,2026-01-11,audiencia,Audiencia en el expediente 858/2025
+213,3,2026-02-07,notificacion,Notificacion en el expediente 858/2025
+213,4,2026-03-05,notificacion,Notificacion en el expediente 858/2025
+213,5,2026-07-19,contestacion,Contestacion en el expediente 858/2025
+213,6,2026-12-01,promocion,Promocion en el expediente 858/2025
+214,1,2024-08-16,demanda,
+214,2,2024-09-04,acuerdo,
+214,3,2024-11-29,notificacion,Notificacion en el expediente 419/2024
+214,4,2025-02-20,promocion,Promocion en el expediente 419/2024
+214,5,2025-08-06,acuerdo,Acuerdo en el expediente 419/2024
+214,6,2025-10-19,notificacion,Notificacion en el expediente 419/2024
+214,7,2025-11-05,promocion,Promocion en el expediente 419/2024
+215,1,2024-01-30,demanda,
+215,2,2024-03-31,promocion,Promocion en el expediente 977/2023
+215,3,2024-04-09,notificacion,Notificacion en el expediente 977/2023
+216,1,2026-08-19,demanda,Demanda en el expediente 202/2026
+216,2,2026-09-01,notificacion,Notificacion en el expediente 202/2026
+216,3,2026-09-11,notificacion,Notificacion en el expediente 202/2026
+216,4,2026-10-10,promocion,
+216,5,2026-11-07,recurso,Recurso en el expediente 202/2026
+216,6,2026-11-29,contestacion,
+217,1,2026-09-04,demanda,Demanda en el expediente 411/2026
+217,2,2026-09-07,audiencia,Audiencia en el expediente 411/2026
+217,3,2026-09-12,recurso,Recurso en el expediente 411/2026
+218,1,2025-05-09,demanda,Demanda en el expediente 435/2025
+218,2,2025-06-01,promocion,Promocion en el expediente 435/2025
+218,3,2025-07-09,contestacion,Contestacion en el expediente 435/2025
+218,4,2025-11-30,contestacion,Contestacion en el expediente 435/2025
+218,5,2025-12-27,contestacion,Contestacion en el expediente 435/2025
+218,6,2026-03-04,audiencia,
+218,7,2026-03-09,audiencia,Audiencia en el expediente 435/2025
+218,8,2026-04-11,contestacion,Contestacion en el expediente 435/2025
+218,9,2026-05-15,acuerdo,Acuerdo en el expediente 435/2025
+219,1,2024-10-04,demanda,Demanda en el expediente 696/2024
+219,2,2024-10-12,audiencia,Audiencia en el expediente 696/2024
+219,3,2024-11-13,sentencia,Sentencia en el expediente 696/2024
+219,4,2025-05-15,acuerdo,
+219,5,2025-07-29,acuerdo,Acuerdo en el expediente 696/2024
+219,6,2025-08-11,acuerdo,Acuerdo en el expediente 696/2024
+220,1,2026-05-01,demanda,Demanda en el expediente 90/2026
+220,2,2026-06-07,acuerdo,Acuerdo en el expediente 90/2026
+220,3,2026-09-30,sentencia,Sentencia en el expediente 90/2026
+221,1,2026-11-20,demanda,Demanda en el expediente 426/2026
+221,2,2026-11-23,sentencia,Sentencia en el expediente 426/2026
+221,3,2026-11-26,contestacion,Contestacion en el expediente 426/2026
+221,4,2026-11-30,acuerdo,
+221,5,2026-12-07,sentencia,Sentencia en el expediente 426/2026
+221,6,2026-12-07,audiencia,Audiencia en el expediente 426/2026
+221,7,2026-12-09,recurso,Recurso en el expediente 426/2026
+222,1,2024-01-10,demanda,Demanda en el expediente 40/2023
+222,2,2024-02-01,promocion,
+222,3,2024-02-07,sentencia,Sentencia en el expediente 40/2023
+222,4,2024-11-18,notificacion,
+223,1,2026-05-12,demanda,Demanda en el expediente 876/2026
+223,2,2026-07-19,notificacion,
+223,3,2026-08-05,contestacion,Contestacion en el expediente 876/2026
+223,4,2026-10-23,sentencia,Sentencia en el expediente 876/2026
+223,5,2026-11-15,recurso,
+224,1,2026-01-10,demanda,Demanda en el expediente 753/2025
+224,2,2026-04-27,acuerdo,Acuerdo en el expediente 753/2025
+224,3,2026-07-21,acuerdo,Acuerdo en el expediente 753/2025
+224,4,2026-09-01,sentencia,Sentencia en el expediente 753/2025
+224,5,2026-09-15,acuerdo,Acuerdo en el expediente 753/2025
+224,6,2026-10-19,notificacion,Notificacion en el expediente 753/2025
+224,7,2026-10-31,contestacion,Contestacion en el expediente 753/2025
+225,1,2025-12-08,demanda,
+225,2,2026-01-21,acuerdo,Acuerdo en el expediente 869/2025
+225,3,2026-01-29,contestacion,Contestacion en el expediente 869/2025
+225,4,2026-02-27,recurso,Recurso en el expediente 869/2025
+225,5,2026-04-21,sentencia,Sentencia en el expediente 869/2025
+225,6,2026-05-13,acuerdo,Acuerdo en el expediente 869/2025
+225,7,2026-06-05,acuerdo,Acuerdo en el expediente 869/2025
+225,8,2026-06-21,audiencia,Audiencia en el expediente 869/2025
+226,1,2025-01-16,demanda,Demanda en el expediente 647/2024
+226,2,2025-01-20,recurso,Recurso en el expediente 647/2024
+226,3,2025-03-12,notificacion,Notificacion en el expediente 647/2024
+226,4,2025-06-09,audiencia,Audiencia en el expediente 647/2024
+226,5,2025-07-03,promocion,Promocion en el expediente 647/2024
+226,6,2025-11-01,recurso,Recurso en el expediente 647/2024
+226,7,2025-11-11,audiencia,Audiencia en el expediente 647/2024
+226,8,2025-12-13,promocion,Promocion en el expediente 647/2024
+227,1,2026-11-16,demanda,
+227,2,2026-11-17,recurso,Recurso en el expediente 392/2026
+227,3,2026-11-24,sentencia,Sentencia en el expediente 392/2026
+227,4,2026-11-24,notificacion,
+227,5,2026-12-02,acuerdo,Acuerdo en el expediente 392/2026
+227,6,2026-12-04,audiencia,Audiencia en el expediente 392/2026
+227,7,2026-12-11,recurso,
+228,1,2026-10-02,demanda,Demanda en el expediente 89/2026
+228,2,2026-10-28,acuerdo,
+228,3,2026-11-17,acuerdo,Acuerdo en el expediente 89/2026
+228,4,2026-12-08,sentencia,Sentencia en el expediente 89/2026
+229,1,2024-09-14,demanda,
+229,2,2024-09-29,contestacion,Contestacion en el expediente 266/2024
+229,3,2024-12-16,audiencia,Audiencia en el expediente 266/2024
+229,4,2025-05-05,notificacion,
+229,5,2025-06-09,recurso,Recurso en el expediente 266/2024
+230,1,2025-11-18,demanda,Demanda en el expediente 51/2025
+230,2,2026-04-23,acuerdo,Acuerdo en el expediente 51/2025
+230,3,2026-05-10,acuerdo,Acuerdo en el expediente 51/2025
+230,4,2026-05-15,acuerdo,Acuerdo en el expediente 51/2025
+230,5,2026-08-05,contestacion,
+230,6,2026-08-16,sentencia,Sentencia en el expediente 51/2025
+230,7,2026-11-06,promocion,Promocion en el expediente 51/2025
+231,1,2026-05-26,demanda,
+231,2,2026-05-28,notificacion,Notificacion en el expediente 854/2026
+231,3,2026-06-21,acuerdo,Acuerdo en el expediente 854/2026
+231,4,2026-08-21,promocion,Promocion en el expediente 854/2026
+231,5,2026-09-26,audiencia,Audiencia en el expediente 854/2026
+231,6,2026-10-04,notificacion,Notificacion en el expediente 854/2026
+231,7,2026-10-11,acuerdo,
+231,8,2026-10-15,acuerdo,Acuerdo en el expediente 854/2026
+231,9,2026-10-18,promocion,Promocion en el expediente 854/2026
+232,1,2025-12-29,demanda,Demanda en el expediente 406/2025
+232,2,2026-04-10,promocion,Promocion en el expediente 406/2025
+232,3,2026-04-27,sentencia,Sentencia en el expediente 406/2025
+232,4,2026-05-08,contestacion,Contestacion en el expediente 406/2025
+232,5,2026-06-15,promocion,Promocion en el expediente 406/2025
+232,6,2026-06-26,audiencia,Audiencia en el expediente 406/2025
+232,7,2026-08-04,audiencia,Audiencia en el expediente 406/2025
+232,8,2026-08-12,recurso,Recurso en el expediente 406/2025
+232,9,2026-08-18,promocion,Promocion en el expediente 406/2025
+233,1,2024-10-29,demanda,Demanda en el expediente 980/2024
+233,2,2025-01-16,recurso,Recurso en el expediente 980/2024
+233,3,2025-02-18,recurso,
+233,4,2025-02-28,audiencia,Audiencia en el expediente 980/2024
+233,5,2025-03-02,notificacion,Notificacion en el expediente 980/2024
+234,1,2023-11-29,demanda,
+234,2,2024-04-10,promocion,Promocion en el expediente 163/2023
+234,3,2024-04-22,sentencia,Sentencia en el expediente 163/2023
+234,4,2024-05-22,notificacion,Notificacion en el expediente 163/2023
+234,5,2024-11-22,promocion,Promocion en el expediente 163/2023
+235,1,2025-03-20,demanda,Demanda en el expediente 299/2024
+235,2,2025-07-19,recurso,Recurso en el expediente 299/2024
+235,3,2026-02-13,acuerdo,Acuerdo en el expediente 299/2024
+236,1,2025-05-21,demanda,Demanda en el expediente 898/2025
+236,2,2025-05-25,contestacion,Contestacion en el expediente 898/2025
+236,3,2025-07-20,notificacion,Notificacion en el expediente 898/2025
+236,4,2025-10-17,contestacion,Contestacion en el expediente 898/2025
+236,5,2025-10-24,notificacion,Notificacion en el expediente 898/2025
+236,6,2025-12-10,sentencia,Sentencia en el expediente 898/2025
+236,7,2025-12-18,notificacion,Notificacion en el expediente 898/2025
+236,8,2026-04-03,audiencia,
+236,9,2026-04-30,contestacion,Contestacion en el expediente 898/2025
+237,1,2026-07-25,demanda,Demanda en el expediente 774/2026
+237,2,2026-08-01,acuerdo,Acuerdo en el expediente 774/2026
+237,3,2026-09-06,recurso,
+237,4,2026-09-07,contestacion,Contestacion en el expediente 774/2026
+237,5,2026-09-13,notificacion,Notificacion en el expediente 774/2026
+237,6,2026-09-17,promocion,Promocion en el expediente 774/2026
+237,7,2026-10-06,promocion,Promocion en el expediente 774/2026
+237,8,2026-10-14,audiencia,Audiencia en el expediente 774/2026
+237,9,2026-12-07,sentencia,Sentencia en el expediente 774/2026
+238,1,2026-06-01,demanda,Demanda en el expediente 6/2026
+238,2,2026-06-01,notificacion,Notificacion en el expediente 6/2026
+238,3,2026-06-18,sentencia,
+238,4,2026-07-10,acuerdo,
+238,5,2026-07-28,recurso,Recurso en el expediente 6/2026
+238,6,2026-08-03,audiencia,
+238,7,2026-08-27,audiencia,
+238,8,2026-09-29,sentencia,Sentencia en el expediente 6/2026
+239,1,2026-01-13,demanda,Demanda en el expediente 535/2025
+239,2,2026-07-14,sentencia,Sentencia en el expediente 535/2025
+239,3,2026-10-22,notificacion,Notificacion en el expediente 535/2025
+239,4,2026-11-04,acuerdo,
+240,1,2024-02-19,demanda,Demanda en el expediente 688/2023
+240,2,2024-02-27,sentencia,
+240,3,2024-06-06,sentencia,Sentencia en el expediente 688/2023
+240,4,2024-08-12,audiencia,
+240,5,2024-09-07,acuerdo,Acuerdo en el expediente 688/2023
+240,6,2024-11-02,notificacion,Notificacion en el expediente 688/2023
+240,7,2024-12-06,audiencia,Audiencia en el expediente 688/2023
+241,1,2025-03-17,demanda,Demanda en el expediente 301/2025
+241,2,2025-04-13,recurso,Recurso en el expediente 301/2025
+241,3,2025-08-23,recurso,Recurso en el expediente 301/2025
+241,4,2025-12-04,sentencia,
+241,5,2025-12-16,notificacion,
+241,6,2026-02-21,contestacion,Contestacion en el expediente 301/2025
+241,7,2026-03-17,audiencia,Audiencia en el expediente 301/2025
+241,8,2026-06-09,contestacion,Contestacion en el expediente 301/2025
+242,1,2023-04-14,demanda,Demanda en el expediente 811/2023
+242,2,2023-05-18,contestacion,Contestacion en el expediente 811/2023
+242,3,2023-07-08,acuerdo,
+242,4,2023-09-12,promocion,Promocion en el expediente 811/2023
+242,5,2023-09-17,audiencia,Audiencia en el expediente 811/2023
+242,6,2023-12-29,recurso,Recurso en el expediente 811/2023
+242,7,2024-02-07,sentencia,Sentencia en el expediente 811/2023
+242,8,2024-04-28,acuerdo,Acuerdo en el expediente 811/2023
+243,1,2024-07-06,demanda,Demanda en el expediente 236/2024
+243,2,2024-09-22,sentencia,
+243,3,2024-12-13,audiencia,Audiencia en el expediente 236/2024
+243,4,2025-06-10,sentencia,Sentencia en el expediente 236/2024
+244,1,2026-02-08,demanda,Demanda en el expediente 976/2026
+244,2,2026-03-18,recurso,
+244,3,2026-05-04,audiencia,Audiencia en el expediente 976/2026
+244,4,2026-08-12,acuerdo,Acuerdo en el expediente 976/2026
+244,5,2026-12-04,recurso,Recurso en el expediente 976/2026
+245,1,2025-10-14,demanda,Demanda en el expediente 280/2025
+245,2,2026-03-15,sentencia,Sentencia en el expediente 280/2025
+245,3,2026-03-30,notificacion,Notificacion en el expediente 280/2025
+245,4,2026-04-02,audiencia,Audiencia en el expediente 280/2025
+245,5,2026-08-13,notificacion,Notificacion en el expediente 280/2025
+245,6,2026-09-02,notificacion,Notificacion en el expediente 280/2025
+246,1,2026-11-18,demanda,Demanda en el expediente 984/2026
+246,2,2026-11-20,audiencia,Audiencia en el expediente 984/2026
+246,3,2026-11-22,notificacion,Notificacion en el expediente 984/2026
+246,4,2026-11-28,acuerdo,Acuerdo en el expediente 984/2026
+246,5,2026-11-29,contestacion,Contestacion en el expediente 984/2026
+247,1,2026-05-12,demanda,Demanda en el expediente 59/2026
+247,2,2026-08-08,acuerdo,Acuerdo en el expediente 59/2026
+247,3,2026-08-15,sentencia,Sentencia en el expediente 59/2026
+247,4,2026-08-23,recurso,Recurso en el expediente 59/2026
+247,5,2026-10-14,contestacion,Contestacion en el expediente 59/2026
+247,6,2026-10-24,notificacion,
+247,7,2026-10-24,audiencia,Audiencia en el expediente 59/2026
+248,1,2026-08-18,demanda,
+248,2,2026-09-21,contestacion,Contestacion en el expediente 375/2026
+248,3,2026-09-25,sentencia,
+248,4,2026-10-21,notificacion,Notificacion en el expediente 375/2026
+248,5,2026-11-22,notificacion,Notificacion en el expediente 375/2026
+249,1,2025-01-24,demanda,Demanda en el expediente 31/2024
+249,2,2025-03-26,acuerdo,Acuerdo en el expediente 31/2024
+249,3,2025-04-24,acuerdo,
+249,4,2025-05-03,audiencia,Audiencia en el expediente 31/2024
+249,5,2025-11-21,audiencia,
+249,6,2026-01-12,acuerdo,Acuerdo en el expediente 31/2024
+249,7,2026-01-29,audiencia,Audiencia en el expediente 31/2024
+249,8,2026-02-08,recurso,Recurso en el expediente 31/2024
+249,9,2026-03-15,notificacion,Notificacion en el expediente 31/2024
+250,1,2024-04-06,demanda,Demanda en el expediente 607/2023
+250,2,2024-04-28,acuerdo,Acuerdo en el expediente 607/2023
+250,3,2024-06-02,acuerdo,Acuerdo en el expediente 607/2023
+250,4,2024-06-23,notificacion,Notificacion en el expediente 607/2023
+250,5,2024-09-17,promocion,Promocion en el expediente 607/2023
+250,6,2024-11-20,audiencia,
+251,1,2025-02-12,demanda,Demanda en el expediente 267/2024
+251,2,2025-04-11,promocion,Promocion en el expediente 267/2024
+251,3,2025-04-23,promocion,Promocion en el expediente 267/2024
+251,4,2025-07-31,promocion,Promocion en el expediente 267/2024
+251,5,2025-11-11,contestacion,Contestacion en el expediente 267/2024
+251,6,2025-12-01,promocion,Promocion en el expediente 267/2024
+252,1,2025-03-17,demanda,Demanda en el expediente 118/2025
+252,2,2025-08-14,acuerdo,Acuerdo en el expediente 118/2025
+252,3,2025-08-16,recurso,Recurso en el expediente 118/2025
+252,4,2025-10-08,contestacion,Contestacion en el expediente 118/2025
+252,5,2025-10-09,audiencia,Audiencia en el expediente 118/2025
+252,6,2026-01-29,recurso,Recurso en el expediente 118/2025
+252,7,2026-03-01,promocion,Promocion en el expediente 118/2025
+252,8,2026-04-15,recurso,Recurso en el expediente 118/2025
+252,9,2026-06-23,acuerdo,Acuerdo en el expediente 118/2025
+253,1,2025-05-11,demanda,Demanda en el expediente 473/2025
+253,2,2025-07-04,notificacion,Notificacion en el expediente 473/2025
+253,3,2025-09-09,audiencia,Audiencia en el expediente 473/2025
+254,1,2025-11-08,demanda,Demanda en el expediente 445/2025
+254,2,2025-11-15,acuerdo,Acuerdo en el expediente 445/2025
+254,3,2025-11-18,acuerdo,
+254,4,2026-02-10,contestacion,Contestacion en el expediente 445/2025
+254,5,2026-07-26,recurso,Recurso en el expediente 445/2025
+255,1,2023-08-03,demanda,Demanda en el expediente 678/2023
+255,2,2023-09-20,sentencia,
+255,3,2024-02-18,acuerdo,Acuerdo en el expediente 678/2023
+255,4,2024-02-28,recurso,Recurso en el expediente 678/2023
+255,5,2024-03-10,sentencia,Sentencia en el expediente 678/2023
+255,6,2024-04-23,recurso,Recurso en el expediente 678/2023
+255,7,2024-06-09,sentencia,
+256,1,2025-01-10,demanda,Demanda en el expediente 235/2024
+256,2,2025-02-28,notificacion,Notificacion en el expediente 235/2024
+256,3,2025-07-23,recurso,Recurso en el expediente 235/2024
+256,4,2026-01-03,notificacion,Notificacion en el expediente 235/2024
+257,1,2024-07-12,demanda,Demanda en el expediente 684/2024
+257,2,2024-09-25,sentencia,Sentencia en el expediente 684/2024
+257,3,2025-08-30,promocion,
+258,1,2023-11-04,demanda,
+258,2,2023-11-19,sentencia,Sentencia en el expediente 663/2023
+258,3,2024-07-25,acuerdo,Acuerdo en el expediente 663/2023
+258,4,2024-11-24,recurso,
+259,1,2023-08-31,demanda,Demanda en el expediente 822/2023
+259,2,2023-10-04,acuerdo,
+259,3,2024-02-12,promocion,Promocion en el expediente 822/2023
+259,4,2024-07-10,audiencia,Audiencia en el expediente 822/2023
+260,1,2024-05-02,demanda,Demanda en el expediente 927/2024
+260,2,2024-10-24,sentencia,Sentencia en el expediente 927/2024
+260,3,2025-01-22,sentencia,Sentencia en el expediente 927/2024
+260,4,2025-02-25,contestacion,Contestacion en el expediente 927/2024
+260,5,2025-04-08,promocion,Promocion en el expediente 927/2024
+260,6,2025-06-22,recurso,Recurso en el expediente 927/2024

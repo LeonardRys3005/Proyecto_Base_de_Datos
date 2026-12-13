@@ -1,0 +1,25 @@
+id_juzgado,nombre,alcaldia,domicilio
+1,Juzgado 1.º Civil,Coyoacán,Av. Insurgentes 959
+2,Juzgado 2.º Civil,Gustavo A. Madero,Av. Universidad 91
+3,Juzgado 3.º Civil,La Magdalena Contreras,Calle Sur 680
+4,Juzgado 4.º Civil,Tláhuac,Eje Central 821
+5,Juzgado 5.º Civil,Xochimilco,Calle Oaxaca 650
+6,Juzgado 6.º Civil,Benito Juárez,Calle Durango 418
+7,Juzgado 7.º Civil,Cuauhtémoc,Calle Durango 366
+8,Juzgado 8.º Civil,Iztapalapa,Av. Cuauhtémoc 193
+9,Juzgado 9.º Civil,Milpa Alta,Calle Puebla 305
+10,Juzgado 10.º Civil,Venustiano Carranza,Av. Cuauhtémoc 88
+11,Juzgado 11.º Civil,Azcapotzalco,Eje Central 319
+12,Juzgado 12.º Civil,Cuajimalpa de Morelos,Av. Insurgentes 270
+13,Juzgado 1.º Familiar,Gustavo A. Madero,Calle Puebla 445
+14,Juzgado 2.º Familiar,Milpa Alta,Calle Chihuahua 243
+15,Juzgado 3.º Familiar,Álvaro Obregón,Calle Durango 761
+16,Juzgado 4.º Familiar,Cuauhtémoc,Eje Central 872
+17,Juzgado 5.º Familiar,Miguel Hidalgo,Eje Central 974
+18,Juzgado 6.º Familiar,Xochimilco,Av. Reforma 417
+19,Juzgado 7.º Familiar,Cuajimalpa de Morelos,Av. Universidad 400
+20,Juzgado 8.º Familiar,La Magdalena Contreras,Calle Durango 897
+21,Juzgado 9.º Familiar,Venustiano Carranza,Av. Universidad 392
+22,Juzgado 10.º Familiar,Coyoacán,Eje Central 638
+23,Juzgado 11.º Familiar,Iztapalapa,Av. Insurgentes 798
+24,Juzgado 12.º Familiar,Tlalpan,Av. Reforma 891

@@ -1,0 +1,23 @@
+| Objeto | despacho_admin | despacho_app | despacho_consulta |
+|---|---|---|---|
+| v_agenda_audiencias | SIUD | S | S |
+| v_asunto_resumen | SIUD | S | S |
+| v_asuntos_activos | SIUD | S | S |
+| v_terminos_pendientes | SIUD | S | S |
+| abogado | SIUD | SIU | S |
+| actuacion | SIUD | SIU | - |
+| asunto | SIUD | SIU | - |
+| audiencia | SIUD | SIU | - |
+| bitacora_asunto | SIUD | S | - |
+| correo_parte | SIUD | SIU | - |
+| intervencion | SIUD | SIU | - |
+| juicio_civil | SIUD | SIU | - |
+| juicio_familiar | SIUD | SIU | - |
+| juzgado | SIUD | SIU | S |
+| parte | SIUD | SIU | - |
+| participacion | SIUD | SIU | - |
+| persona_fisica | SIUD | SIU | - |
+| persona_moral | SIUD | SIU | - |
+| rol | SIUD | SIU | S |
+| telefono_parte | SIUD | SIU | - |
+| termino | SIUD | SIU | - |

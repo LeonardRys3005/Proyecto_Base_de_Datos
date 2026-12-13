@@ -1,0 +1,62 @@
+== registrar_asunto: alta completa y atómica (cliente persona física)
+ p_id_asunto 
+-------------
+         263
+(1 row)
+
+ id_asunto_nuevo 
+-----------------
+             263
+(1 row)
+
+            tabla            | count 
+-----------------------------+-------
+ juicio_civil                |     1
+ intervencion (cliente)      |     1
+ participacion (Responsable) |     1
+(3 rows)
+
+== registrar_asunto: falla a la mitad (CURP inválida) y NO queda nada a medias
+psql:tests/04-procedimientos.sql:25: NOTICE:  RECHAZADO [23514] new row for relation "persona_fisica" violates check constraint "ck_persona_fisica_curp"
+ la_base_quedo_como_estaba 
+---------------------------
+ t
+(1 row)
+
+== registrar_asunto: validaciones de entrada
+psql:tests/04-procedimientos.sql:29: NOTICE:  RECHAZADO [22023] Materia inválida: penal (use civil o familiar)
+psql:tests/04-procedimientos.sql:30: NOTICE:  RECHAZADO [23503] No existe el abogado con cédula 0000000
+== registrar_actuacion: numera sola y crea el término
+ ultimo_antes 
+--------------
+            8
+(1 row)
+
+ no_actuacion |   fecha    |   tipo    | fecha_vencimiento 
+--------------+------------+-----------+-------------------
+            9 | 2026-12-10 | promocion | 2026-12-15
+(1 row)
+
+== registrar_actuacion: un asunto concluido no admite actuaciones
+psql:tests/04-procedimientos.sql:44: NOTICE:  RECHAZADO [23514] El asunto 2 está concluido y no admite actuaciones
+psql:tests/04-procedimientos.sql:45: NOTICE:  RECHAZADO [22023] Los días de término deben ser positivos (recibido -3)
+== cerrar_asunto: se niega si hay términos sin cumplir
+psql:tests/04-procedimientos.sql:49: NOTICE:  RECHAZADO [23514] El asunto 3 tiene 2 término(s) sin cumplir
+== cerrar_asunto: con todos los términos cumplidos sí cierra y queda en la bitácora
+ id_asunto |  estado   
+-----------+-----------
+         1 | concluido
+(1 row)
+
+ id_asunto | estado_anterior | estado_nuevo |    usuario     
+-----------+-----------------+--------------+----------------
+         1 | activo          | concluido    | despacho_admin
+(1 row)
+
+== SECURITY DEFINER: despacho_app no puede escribir directo en actuacion, pero sí por el procedimiento
+psql:tests/04-procedimientos.sql:64: NOTICE:  RECHAZADO [42501] permission denied for table actuacion
+              dato              | count 
+--------------------------------+-------
+ actuaciones del asunto 1 ahora |     9
+(1 row)
+

@@ -1,0 +1,16 @@
+juzgado             24 renglones
+abogado             40 renglones
+rol                  4 renglones
+parte              400 renglones
+persona_fisica     300 renglones
+persona_moral      100 renglones
+telefono_parte     413 renglones
+correo_parte       303 renglones
+asunto             260 renglones
+juicio_civil       150 renglones
+juicio_familiar    110 renglones
+intervencion       554 renglones
+participacion      518 renglones
+actuacion         1623 renglones
+termino            818 renglones
+audiencia          397 renglones

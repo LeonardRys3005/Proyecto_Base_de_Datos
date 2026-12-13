@@ -1,0 +1,43 @@
+psql:normalizacion/demo-descomposicion.sql:6: NOTICE:  schema "norm" does not exist, skipping
+== 1. La tabla plana (una fila por audiencia, con todo repetido)
+ renglones_en_la_plana 
+-----------------------
+                   397
+(1 row)
+
+== 2. Anomalía de actualización en la plana: cambiar la alcaldía de UN juzgado obliga a tocar muchos renglones
+    nombre_juzgado     | renglones_que_repiten_la_alcaldia 
+-----------------------+-----------------------------------
+ Juzgado 11.º Civil    |                                30
+ Juzgado 12.º Familiar |                                26
+ Juzgado 7.º Civil     |                                25
+(3 rows)
+
+== 3. Descomposición (algoritmo de síntesis a 3FN): una tabla por dependencia con su determinante como clave
+    tabla    | renglones 
+-------------+-----------
+ n_audiencia |       397
+ n_asunto    |       219
+ n_juzgado   |        24
+ n_abogado   |        40
+ n_rol       |         4
+(5 rows)
+
+== 4. Reunión sin pérdida: reconstruir la plana con las cinco tablas y compararla (ambas diferencias deben ser 0)
+ en_plana_y_no_en_reconstruida | en_reconstruida_y_no_en_plana | mismo_numero_de_renglones 
+-------------------------------+-------------------------------+---------------------------
+                             0 |                             0 | t
+(1 row)
+
+== 5. Anomalía resuelta: ahora cambiar la alcaldía de un juzgado toca UN renglón
+ renglones_con_nombre_de_juzgado_repetido_en_n_juzgado 
+-------------------------------------------------------
+                                                     0
+(1 row)
+
+== 6. La descomposición coincide con las tablas reales del esquema (sin diferencias)
+ juzgados_distintos | abogados_distintos 
+--------------------+--------------------
+                  0 |                  0
+(1 row)
+

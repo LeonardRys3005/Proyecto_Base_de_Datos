@@ -1,0 +1,62 @@
+# docker compose up --build
+#   1. db        PostgreSQL 16 (datos en el volumen pgdata)
+#   2. pruebas   recrea la base, la puebla, corre TODAS las pruebas y termina (falla si algo falla)
+#   3. web       la aplicación, solo si las pruebas pasaron  ->  http://localhost:8000
+#   4. ngrok     (opcional)  docker compose --profile publico up --build   -> URL pública HTTPS
+# Los valores por omisión son credenciales de PRUEBA (ver .env.example); cámbialas en .env.
+x-credenciales: &credenciales
+  PGHOST: db
+  PGPORT: "5432"
+  DB_NAME: ${DB_NAME:-despacho}
+  ADMIN_DB_USER: ${ADMIN_DB_USER:-despacho_admin}
+  ADMIN_DB_PASSWORD: ${ADMIN_DB_PASSWORD:-admin_prueba_cambiar}
+  APP_DB_USER: ${APP_DB_USER:-despacho_app}
+  APP_DB_PASSWORD: ${APP_DB_PASSWORD:-app_prueba_cambiar}
+  CONSULTA_DB_PASSWORD: ${CONSULTA_DB_PASSWORD:-consulta_prueba_cambiar}
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${ADMIN_DB_USER:-despacho_admin}
+      POSTGRES_PASSWORD: ${ADMIN_DB_PASSWORD:-admin_prueba_cambiar}
+      POSTGRES_DB: postgres
+    ports: ["${DB_PORT:-5434}:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  pruebas:
+    build: .
+    depends_on:
+      db: {condition: service_healthy}
+    environment: *credenciales
+    command: ["./tests/correr-todo.sh"]
+    volumes: ["./evidencias:/repo/evidencias", "./permisos:/repo/permisos"]
+
+  web:
+    build: .
+    depends_on:
+      pruebas: {condition: service_completed_successfully}
+    environment:
+      <<: *credenciales
+      WEB_USER: ${WEB_USER:-despacho}
+      WEB_PASSWORD: ${WEB_PASSWORD:-cambiar_esto}
+      SECRET_KEY: ${SECRET_KEY:-clave-de-prueba-cambiar}
+    ports: ["${APP_PORT:-8000}:8000"]
+    restart: unless-stopped
+
+  ngrok:
+    profiles: ["publico"]
+    image: ngrok/ngrok:latest
+    command: ["http", "web:8000"]
+    environment:
+      NGROK_AUTHTOKEN: ${NGROK_AUTHTOKEN:-}
+    ports: ["4040:4040"]   # panel de ngrok: http://localhost:4040 muestra la URL pública
+    depends_on: [web]
+
+volumes:
+  pgdata:

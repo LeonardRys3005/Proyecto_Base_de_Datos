@@ -1,0 +1,11 @@
+asunto            15 renglones
+juzgado            9 renglones
+abogado           17 renglones
+rol                4 renglones
+participacion     30 renglones
+audiencia         23 renglones
+parte             29 renglones
+intervencion      30 renglones
+juicio_civil       8 renglones
+juicio_familiar    7 renglones
+escrito /repo/relax/grupo.txt

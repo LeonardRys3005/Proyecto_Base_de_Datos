@@ -1,0 +1,81 @@
+== Escenario: bitácora de consultas al expediente electrónico (200,000 renglones)
+psql:tests/08-rendimiento.sql:7: NOTICE:  table "consulta_expediente" does not exist, skipping
+ renglones 
+-----------
+    200000
+(1 row)
+
+
+== Consulta: consultas de un abogado en marzo de 2025
+== SIN índice (solo la clave primaria, que no ayuda a esta búsqueda)
+                                                                                             QUERY PLAN                                                                                             
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate (actual rows=1 loops=1)
+   Buffers: shared hit=1473
+   InitPlan 1 (returns $0)
+     ->  Limit (actual rows=1 loops=1)
+           Buffers: shared hit=2
+           ->  Index Only Scan using pk_abogado on abogado (actual rows=1 loops=1)
+                 Heap Fetches: 1
+                 Buffers: shared hit=2
+   ->  Gather (actual rows=2 loops=1)
+         Workers Planned: 1
+         Params Evaluated: $0
+         Workers Launched: 1
+         Buffers: shared hit=1473
+         ->  Partial Aggregate (actual rows=1 loops=2)
+               Buffers: shared hit=1471
+               ->  Parallel Seq Scan on consulta_expediente (actual rows=100 loops=2)
+                     Filter: ((momento >= '2025-03-01 00:00:00'::timestamp without time zone) AND (momento < '2025-04-01 00:00:00'::timestamp without time zone) AND ((cedula)::text = ($0)::text))
+                     Rows Removed by Filter: 99900
+                     Buffers: shared hit=1471
+ Planning:
+   Buffers: shared hit=9
+ Planning Time: 0.544 ms
+ Execution Time: 58.347 ms
+(23 rows)
+
+
+== CON índice compuesto (cedula, momento)
+                                                                                            QUERY PLAN                                                                                            
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1 loops=1)
+   Buffers: shared hit=202 read=4
+   InitPlan 1 (returns $0)
+     ->  Limit (actual rows=1 loops=1)
+           Buffers: shared hit=2
+           ->  Index Only Scan using pk_abogado on abogado (actual rows=1 loops=1)
+                 Heap Fetches: 1
+                 Buffers: shared hit=2
+   ->  Bitmap Heap Scan on consulta_expediente (actual rows=200 loops=1)
+         Recheck Cond: (((cedula)::text = ($0)::text) AND (momento >= '2025-03-01 00:00:00'::timestamp without time zone) AND (momento < '2025-04-01 00:00:00'::timestamp without time zone))
+         Heap Blocks: exact=200
+         Buffers: shared hit=202 read=4
+         ->  Bitmap Index Scan on ix_consulta_cedula_momento (actual rows=200 loops=1)
+               Index Cond: (((cedula)::text = ($0)::text) AND (momento >= '2025-03-01 00:00:00'::timestamp without time zone) AND (momento < '2025-04-01 00:00:00'::timestamp without time zone))
+               Buffers: shared hit=2 read=4
+ Planning:
+   Buffers: shared hit=8 read=1
+ Planning Time: 0.469 ms
+ Execution Time: 0.407 ms
+(19 rows)
+
+
+== Un caso donde el índice NO se usa: consulta poco selectiva (casi todo el rango)
+                                         QUERY PLAN                                          
+---------------------------------------------------------------------------------------------
+ Finalize Aggregate (actual rows=1 loops=1)
+   Buffers: shared hit=1471
+   ->  Gather (actual rows=2 loops=1)
+         Workers Planned: 1
+         Workers Launched: 1
+         Buffers: shared hit=1471
+         ->  Partial Aggregate (actual rows=1 loops=2)
+               Buffers: shared hit=1471
+               ->  Parallel Seq Scan on consulta_expediente (actual rows=100000 loops=2)
+                     Filter: (momento >= '2024-01-01 00:00:00'::timestamp without time zone)
+                     Buffers: shared hit=1471
+ Planning Time: 0.071 ms
+ Execution Time: 25.032 ms
+(13 rows)
+

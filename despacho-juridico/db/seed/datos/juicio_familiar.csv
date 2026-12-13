@@ -1,0 +1,111 @@
+id_asunto,materia,tipo_tramite,hay_menores
+151,familiar,Guarda y custodia,t
+152,familiar,Divorcio incausado,f
+153,familiar,Reconocimiento de paternidad,t
+154,familiar,Pensión alimenticia,t
+155,familiar,Convivencia,t
+156,familiar,Juicio sucesorio,f
+157,familiar,Rectificación de acta,f
+158,familiar,Divorcio incausado,f
+159,familiar,Pensión alimenticia,t
+160,familiar,Convivencia,t
+161,familiar,Adopción,t
+162,familiar,Convivencia,t
+163,familiar,Convivencia,t
+164,familiar,Reconocimiento de paternidad,t
+165,familiar,Adopción,t
+166,familiar,Convivencia,t
+167,familiar,Convivencia,t
+168,familiar,Juicio sucesorio,f
+169,familiar,Guarda y custodia,t
+170,familiar,Convivencia,t
+171,familiar,Convivencia,t
+172,familiar,Divorcio incausado,f
+173,familiar,Pensión alimenticia,t
+174,familiar,Reconocimiento de paternidad,t
+175,familiar,Pensión alimenticia,t
+176,familiar,Adopción,t
+177,familiar,Divorcio incausado,f
+178,familiar,Reconocimiento de paternidad,t
+179,familiar,Juicio sucesorio,f
+180,familiar,Guarda y custodia,t
+181,familiar,Guarda y custodia,t
+182,familiar,Convivencia,t
+183,familiar,Guarda y custodia,t
+184,familiar,Guarda y custodia,t
+185,familiar,Reconocimiento de paternidad,t
+186,familiar,Pensión alimenticia,t
+187,familiar,Convivencia,t
+188,familiar,Pensión alimenticia,t
+189,familiar,Juicio sucesorio,t
+190,familiar,Guarda y custodia,t
+191,familiar,Divorcio incausado,f
+192,familiar,Juicio sucesorio,f
+193,familiar,Guarda y custodia,t
+194,familiar,Rectificación de acta,f
+195,familiar,Juicio sucesorio,f
+196,familiar,Adopción,t
+197,familiar,Convivencia,t
+198,familiar,Convivencia,t
+199,familiar,Convivencia,t
+200,familiar,Convivencia,t
+201,familiar,Juicio sucesorio,f
+202,familiar,Divorcio incausado,f
+203,familiar,Pensión alimenticia,t
+204,familiar,Juicio sucesorio,f
+205,familiar,Adopción,t
+206,familiar,Guarda y custodia,t
+207,familiar,Adopción,t
+208,familiar,Reconocimiento de paternidad,t
+209,familiar,Adopción,t
+210,familiar,Divorcio incausado,f
+211,familiar,Adopción,t
+212,familiar,Divorcio incausado,f
+213,familiar,Convivencia,t
+214,familiar,Guarda y custodia,t
+215,familiar,Adopción,t
+216,familiar,Guarda y custodia,t
+217,familiar,Guarda y custodia,t
+218,familiar,Juicio sucesorio,f
+219,familiar,Rectificación de acta,f
+220,familiar,Rectificación de acta,f
+221,familiar,Pensión alimenticia,t
+222,familiar,Guarda y custodia,t
+223,familiar,Adopción,t
+224,familiar,Adopción,t
+225,familiar,Reconocimiento de paternidad,t
+226,familiar,Convivencia,t
+227,familiar,Rectificación de acta,f
+228,familiar,Pensión alimenticia,t
+229,familiar,Divorcio incausado,f
+230,familiar,Adopción,t
+231,familiar,Convivencia,t
+232,familiar,Pensión alimenticia,t
+233,familiar,Adopción,t
+234,familiar,Adopción,t
+235,familiar,Convivencia,t
+236,familiar,Adopción,t
+237,familiar,Guarda y custodia,t
+238,familiar,Guarda y custodia,t
+239,familiar,Divorcio incausado,t
+240,familiar,Guarda y custodia,t
+241,familiar,Guarda y custodia,t
+242,familiar,Adopción,t
+243,familiar,Juicio sucesorio,f
+244,familiar,Convivencia,t
+245,familiar,Rectificación de acta,f
+246,familiar,Pensión alimenticia,t
+247,familiar,Guarda y custodia,t
+248,familiar,Juicio sucesorio,f
+249,familiar,Guarda y custodia,t
+250,familiar,Pensión alimenticia,t
+251,familiar,Adopción,t
+252,familiar,Reconocimiento de paternidad,t
+253,familiar,Rectificación de acta,f
+254,familiar,Rectificación de acta,f
+255,familiar,Guarda y custodia,t
+256,familiar,Rectificación de acta,f
+257,familiar,Reconocimiento de paternidad,t
+258,familiar,Juicio sucesorio,f
+259,familiar,Reconocimiento de paternidad,t
+260,familiar,Guarda y custodia,t

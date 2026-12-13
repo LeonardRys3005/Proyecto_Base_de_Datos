@@ -1,0 +1,1 @@
+20000 renglones: INSERT uno por uno = 4.22 s | COPY = 0.015 s | COPY es 283x más rápido

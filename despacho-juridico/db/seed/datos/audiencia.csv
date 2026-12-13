@@ -1,0 +1,398 @@
+id_audiencia,id_asunto,cedula,id_rol,fecha,hora,sala,resultado
+1,1,2037559,1,2027-01-18,11:30,Sala E,
+2,2,2037559,1,2027-03-30,09:00,Sala C,
+3,3,2037559,1,2025-07-25,14:30,Sala E,Se admiten pruebas
+4,3,9810505,2,2026-10-05,14:30,Sala C,Se difiere por falta de notificación
+5,3,4227340,3,2025-04-01,15:00,Sala A,Se admiten pruebas
+6,4,4589115,3,2027-02-03,15:30,Sala F,
+7,4,2037559,1,2027-02-08,16:00,Sala A,
+8,8,2037559,1,2026-10-01,13:00,Sala D,Se concede término para alegatos
+9,8,2037559,1,2025-03-14,16:30,Sala B,Se admiten pruebas
+10,8,2037559,1,2026-01-06,15:30,Sala D,Se difiere por falta de notificación
+11,9,3340590,1,2027-02-09,13:30,Sala C,
+12,9,6082890,4,2026-05-21,14:30,Sala B,Se admiten pruebas
+13,9,6082890,4,2027-01-18,09:30,Sala B,
+14,10,1473553,1,2024-12-02,15:30,Sala C,Se desahogó la audiencia
+15,11,8736300,1,2026-08-18,10:30,Sala E,Se cita para sentencia
+16,11,8736300,1,2027-03-22,15:00,Sala B,
+17,12,8736300,3,2026-05-22,13:30,Sala B,Se admiten pruebas
+18,12,4050000,1,2024-09-12,11:30,Sala F,Se difiere por falta de notificación
+19,13,3340590,1,2024-03-18,12:00,Sala A,Se difiere por falta de notificación
+20,14,5032038,1,2025-05-26,09:00,Sala B,Se difiere por falta de notificación
+21,15,6543340,1,2026-03-12,16:30,Sala B,Se desahogó la audiencia
+22,15,6543340,1,2024-12-04,16:30,Sala F,Se desahogó la audiencia
+23,15,6543340,1,2026-08-17,10:30,Sala A,Se difiere por falta de notificación
+24,16,4783890,1,2026-09-07,13:30,Sala B,Se concede término para alegatos
+25,18,1211614,1,2026-11-23,12:30,Sala D,Se desahogó la audiencia
+26,19,6082890,3,2025-09-18,13:00,Sala D,Se cita para sentencia
+27,20,8736300,1,2024-05-23,09:00,Sala B,Se cita para sentencia
+28,20,8798195,3,2026-01-16,16:30,Sala A,Se difiere por falta de notificación
+29,20,8736300,1,2025-04-29,11:00,Sala A,Se difiere por falta de notificación
+30,21,3269396,2,2026-08-04,14:30,Sala E,Se admiten pruebas
+31,21,9092790,1,2027-03-23,10:30,Sala B,
+32,22,9810505,1,2026-08-27,12:30,Sala D,Se admiten pruebas
+33,22,9810505,1,2026-09-28,11:30,Sala A,Se admiten pruebas
+34,22,9810505,1,2026-07-24,12:00,Sala A,Se desahogó la audiencia
+35,23,5577727,1,2025-05-26,12:00,Sala A,Se cita para sentencia
+36,23,6653323,2,2026-06-17,11:30,Sala D,Se admiten pruebas
+37,25,6972317,1,2027-02-08,09:00,Sala A,
+38,26,2144325,2,2027-01-21,16:30,Sala A,
+39,28,4050000,1,2026-10-05,15:00,Sala F,Se desahogó la audiencia
+40,29,5577727,2,2026-03-17,12:30,Sala A,Se desahogó la audiencia
+41,29,5577727,2,2026-10-08,14:00,Sala B,Se desahogó la audiencia
+42,30,2407934,1,2026-09-14,09:00,Sala D,Se admiten pruebas
+43,31,4856056,1,2027-03-17,09:30,Sala F,
+44,31,4856056,1,2025-12-24,12:30,Sala E,Se desahogó la audiencia
+45,31,4856056,1,2026-01-19,14:00,Sala B,Se desahogó la audiencia
+46,32,5013317,2,2025-07-31,10:30,Sala B,Se cita para sentencia
+47,32,9743065,2,2026-02-02,14:00,Sala E,Se difiere por falta de notificación
+48,33,5359605,2,2025-10-23,15:00,Sala F,Se admiten pruebas
+49,34,2698364,1,2025-05-19,14:00,Sala B,Se concede término para alegatos
+50,34,2698364,1,2023-08-07,14:30,Sala A,Se difiere por falta de notificación
+51,35,9435347,1,2026-05-18,13:00,Sala B,Se desahogó la audiencia
+52,35,5359605,3,2026-10-01,13:30,Sala B,Se cita para sentencia
+53,36,8002936,1,2026-08-17,12:00,Sala B,Se difiere por falta de notificación
+54,36,2576055,2,2026-08-05,09:30,Sala A,Se admiten pruebas
+55,37,5013317,1,2025-09-08,10:30,Sala A,Se cita para sentencia
+56,39,1211614,1,2026-10-27,10:30,Sala B,Se admiten pruebas
+57,41,6543340,1,2026-08-27,09:00,Sala D,Se admiten pruebas
+58,41,6543340,1,2026-12-31,13:00,Sala C,
+59,41,6543340,1,2027-01-15,12:30,Sala B,
+60,42,2407934,1,2026-11-10,15:00,Sala D,Se desahogó la audiencia
+61,42,2407934,1,2026-09-21,15:30,Sala D,Se desahogó la audiencia
+62,42,2407934,1,2027-03-08,10:00,Sala B,
+63,43,3269396,1,2025-09-22,14:30,Sala A,Se admiten pruebas
+64,45,6543340,1,2025-05-28,09:30,Sala C,Se desahogó la audiencia
+65,45,6543340,1,2025-11-03,15:00,Sala D,Se admiten pruebas
+66,46,5552267,1,2027-03-12,09:30,Sala D,
+67,46,5552267,1,2026-10-29,15:00,Sala C,Se desahogó la audiencia
+68,47,9810505,2,2024-06-20,12:30,Sala E,Se desahogó la audiencia
+69,48,5032038,1,2026-06-15,11:30,Sala F,Se desahogó la audiencia
+70,48,5032038,1,2026-10-07,14:00,Sala E,Se desahogó la audiencia
+71,48,5032038,1,2026-03-06,09:00,Sala D,Se difiere por falta de notificación
+72,49,1475855,4,2025-12-17,16:00,Sala E,Se cita para sentencia
+73,49,6972317,1,2025-04-03,15:30,Sala D,Se concede término para alegatos
+74,50,4227340,2,2025-11-06,14:30,Sala C,Se cita para sentencia
+75,51,2576055,1,2026-08-14,09:30,Sala F,Se cita para sentencia
+76,51,1473553,3,2026-03-11,09:30,Sala C,Se concede término para alegatos
+77,51,5013317,3,2027-02-03,15:00,Sala A,
+78,52,5323651,1,2023-08-28,14:00,Sala F,Se desahogó la audiencia
+79,52,2407934,3,2025-04-21,14:00,Sala B,Se admiten pruebas
+80,52,5323651,1,2025-05-12,09:00,Sala B,Se difiere por falta de notificación
+81,53,9743065,2,2027-02-09,14:30,Sala D,
+82,54,8002936,1,2026-02-27,09:30,Sala E,Se difiere por falta de notificación
+83,56,9609336,1,2025-11-10,12:30,Sala D,Se cita para sentencia
+84,57,5275912,3,2026-10-19,15:30,Sala B,Se desahogó la audiencia
+85,57,2037559,4,2026-06-08,12:30,Sala E,Se cita para sentencia
+86,58,9743065,4,2026-02-13,11:00,Sala C,Se concede término para alegatos
+87,59,5032038,4,2025-03-24,16:00,Sala B,Se admiten pruebas
+88,59,5032038,4,2025-02-03,15:30,Sala E,Se admiten pruebas
+89,61,1475855,1,2026-09-09,11:00,Sala A,Se difiere por falta de notificación
+90,61,1475855,1,2024-11-25,10:30,Sala F,Se concede término para alegatos
+91,61,2407934,2,2024-11-21,09:00,Sala C,Se difiere por falta de notificación
+92,63,4227340,2,2024-05-13,11:00,Sala C,Se desahogó la audiencia
+93,64,4589115,1,2026-02-02,16:30,Sala F,Se admiten pruebas
+94,64,4589115,1,2026-09-08,09:00,Sala C,Se concede término para alegatos
+95,64,6082890,2,2026-01-19,13:00,Sala F,Se difiere por falta de notificación
+96,66,6972317,1,2024-07-18,10:30,Sala C,Se cita para sentencia
+97,66,6972317,1,2025-09-16,12:00,Sala F,Se cita para sentencia
+98,66,2407934,2,2025-02-03,12:00,Sala E,Se difiere por falta de notificación
+99,67,8002936,1,2026-09-29,10:00,Sala D,Se cita para sentencia
+100,68,4050000,1,2027-02-02,09:30,Sala B,
+101,68,4050000,1,2026-11-02,09:30,Sala A,Se concede término para alegatos
+102,69,1211614,3,2025-08-19,13:00,Sala C,Se admiten pruebas
+103,70,1255606,1,2026-09-24,16:00,Sala F,Se difiere por falta de notificación
+104,70,1255606,1,2026-09-17,14:30,Sala E,Se concede término para alegatos
+105,71,2576055,1,2026-02-10,15:00,Sala A,Se concede término para alegatos
+106,72,9810505,1,2026-12-30,11:30,Sala D,
+107,72,5359605,3,2025-11-03,15:00,Sala D,Se concede término para alegatos
+108,72,9810505,1,2026-03-30,12:30,Sala B,Se desahogó la audiencia
+109,73,2037559,3,2026-06-17,16:00,Sala B,Se admiten pruebas
+110,73,2037559,3,2025-11-10,16:30,Sala A,Se admiten pruebas
+111,73,5032038,1,2025-08-15,09:00,Sala C,Se desahogó la audiencia
+112,74,5275912,1,2025-05-01,16:30,Sala D,Se difiere por falta de notificación
+113,75,6082890,1,2024-10-14,10:30,Sala E,Se concede término para alegatos
+114,75,6082890,1,2025-03-14,09:30,Sala E,Se difiere por falta de notificación
+115,76,2523311,1,2026-08-14,10:30,Sala B,Se admiten pruebas
+116,78,2698364,1,2026-03-05,13:30,Sala D,Se cita para sentencia
+117,79,5323651,1,2027-02-08,14:00,Sala B,
+118,80,1475855,2,2026-12-14,09:00,Sala C,
+119,81,1211614,4,2027-02-22,10:00,Sala E,
+120,81,5323651,1,2026-09-04,09:30,Sala E,Se desahogó la audiencia
+121,83,9092790,3,2026-11-25,14:00,Sala E,Se desahogó la audiencia
+122,83,1475855,1,2026-05-01,16:30,Sala E,Se cita para sentencia
+123,84,2698364,1,2025-08-18,15:30,Sala A,Se admiten pruebas
+124,84,2698364,1,2027-01-11,11:00,Sala A,
+125,85,3527861,1,2026-06-02,16:00,Sala E,Se admiten pruebas
+126,85,3527861,1,2027-03-09,15:00,Sala D,
+127,85,3527861,1,2025-07-28,15:30,Sala F,Se concede término para alegatos
+128,86,4050000,3,2025-12-25,13:30,Sala C,Se desahogó la audiencia
+129,87,5032038,1,2024-09-02,14:00,Sala C,Se concede término para alegatos
+130,88,5032038,1,2026-01-05,10:30,Sala A,Se concede término para alegatos
+131,88,8798195,3,2026-11-16,10:00,Sala A,Se difiere por falta de notificación
+132,89,2407934,1,2026-08-03,11:30,Sala A,Se concede término para alegatos
+133,89,5552267,4,2026-10-12,13:30,Sala B,Se admiten pruebas
+134,90,9435347,2,2025-05-12,12:30,Sala D,Se desahogó la audiencia
+135,90,9435347,2,2024-10-24,14:00,Sala B,Se concede término para alegatos
+136,91,6082890,1,2026-12-14,16:30,Sala B,
+137,92,5359605,3,2026-07-21,13:00,Sala A,Se difiere por falta de notificación
+138,92,2576055,2,2026-05-20,14:30,Sala E,Se concede término para alegatos
+139,93,5552267,4,2027-03-22,09:30,Sala A,
+140,93,5552267,4,2026-09-08,12:00,Sala B,Se desahogó la audiencia
+141,94,1473553,3,2023-11-14,14:30,Sala C,Se concede término para alegatos
+142,95,2576055,1,2025-01-27,14:00,Sala F,Se concede término para alegatos
+143,95,2576055,1,2027-01-18,10:30,Sala B,
+144,96,9435347,1,2026-03-18,11:00,Sala B,Se concede término para alegatos
+145,96,9904538,2,2025-09-29,11:30,Sala C,Se concede término para alegatos
+146,97,9810505,3,2026-06-09,13:30,Sala F,Se desahogó la audiencia
+147,97,9810505,3,2026-03-03,14:30,Sala C,Se admiten pruebas
+148,99,1211614,4,2026-10-09,12:00,Sala A,Se difiere por falta de notificación
+149,99,5275912,3,2026-02-19,09:30,Sala C,Se desahogó la audiencia
+150,100,8002936,1,2027-02-10,10:00,Sala C,
+151,100,5323651,2,2024-05-09,12:30,Sala A,Se difiere por falta de notificación
+152,101,9743065,1,2026-12-21,11:00,Sala A,
+153,103,3269396,1,2024-02-01,16:30,Sala F,Se concede término para alegatos
+154,103,3269396,1,2026-05-18,15:00,Sala A,Se difiere por falta de notificación
+155,104,2698364,1,2026-12-03,09:30,Sala D,Se admiten pruebas
+156,105,9435347,1,2026-05-18,11:30,Sala B,Se cita para sentencia
+157,107,4783890,2,2026-12-21,16:30,Sala F,
+158,107,5577727,1,2026-10-05,12:00,Sala C,Se desahogó la audiencia
+159,109,3340590,1,2025-08-29,12:30,Sala A,Se difiere por falta de notificación
+160,110,2523311,1,2024-12-23,16:00,Sala F,Se desahogó la audiencia
+161,110,5013317,3,2026-05-25,14:00,Sala D,Se desahogó la audiencia
+162,110,2523311,1,2025-12-26,14:30,Sala D,Se desahogó la audiencia
+163,111,2037559,1,2026-10-08,09:00,Sala A,Se admiten pruebas
+164,111,2037559,1,2026-05-20,14:00,Sala C,Se admiten pruebas
+165,111,2037559,1,2026-08-12,15:00,Sala D,Se concede término para alegatos
+166,113,5275912,2,2025-10-20,13:00,Sala C,Se cita para sentencia
+167,113,5359605,1,2026-10-12,13:00,Sala B,Se concede término para alegatos
+168,114,1475855,1,2025-09-29,15:30,Sala B,Se desahogó la audiencia
+169,114,2698364,2,2025-01-02,10:00,Sala D,Se concede término para alegatos
+170,116,7472619,1,2026-04-13,15:00,Sala E,Se admiten pruebas
+171,116,4050000,2,2027-01-12,13:00,Sala E,
+172,117,9092790,1,2024-03-25,16:30,Sala E,Se concede término para alegatos
+173,117,1255606,3,2025-02-20,09:30,Sala A,Se desahogó la audiencia
+174,117,9435347,2,2024-02-29,10:30,Sala E,Se desahogó la audiencia
+175,118,4050000,1,2026-05-04,15:00,Sala E,Se difiere por falta de notificación
+176,118,4050000,1,2026-06-04,12:30,Sala E,Se cita para sentencia
+177,118,4050000,1,2026-06-10,14:30,Sala E,Se desahogó la audiencia
+178,119,2576055,1,2026-12-04,13:30,Sala E,Se admiten pruebas
+179,120,3448218,2,2024-11-19,09:30,Sala B,Se admiten pruebas
+180,120,6653323,1,2023-11-07,09:30,Sala A,Se desahogó la audiencia
+181,121,1473553,2,2026-10-23,13:30,Sala E,Se difiere por falta de notificación
+182,122,6653323,1,2024-06-25,11:00,Sala E,Se difiere por falta de notificación
+183,122,5359605,2,2025-03-13,12:30,Sala F,Se difiere por falta de notificación
+184,123,9743065,1,2024-08-14,15:00,Sala D,Se desahogó la audiencia
+185,124,1473553,1,2026-10-14,13:00,Sala B,Se difiere por falta de notificación
+186,126,4050000,1,2026-02-23,14:30,Sala C,Se concede término para alegatos
+187,127,5013317,1,2025-12-05,15:30,Sala D,Se admiten pruebas
+188,129,5359605,1,2027-02-08,12:30,Sala B,
+189,132,9810505,1,2026-02-09,12:30,Sala F,Se admiten pruebas
+190,132,9810505,1,2027-01-04,14:30,Sala B,
+191,133,2037559,4,2026-04-15,15:00,Sala B,Se desahogó la audiencia
+192,136,2407934,3,2027-03-23,14:30,Sala A,
+193,137,4589115,2,2026-11-12,15:00,Sala E,Se admiten pruebas
+194,137,4589115,2,2026-04-29,16:00,Sala D,Se desahogó la audiencia
+195,138,5013317,2,2026-01-06,15:00,Sala F,Se admiten pruebas
+196,139,2144325,2,2024-04-29,15:30,Sala B,Se cita para sentencia
+197,139,4856056,1,2026-02-09,13:00,Sala C,Se cita para sentencia
+198,140,1473553,1,2027-01-04,10:30,Sala B,
+199,140,1473553,1,2026-01-26,12:00,Sala D,Se difiere por falta de notificación
+200,141,5275912,1,2025-05-26,16:00,Sala D,Se cita para sentencia
+201,141,8002936,3,2026-01-21,14:00,Sala A,Se cita para sentencia
+202,141,3340590,2,2026-01-22,11:00,Sala E,Se difiere por falta de notificación
+203,142,1211614,1,2026-07-08,10:30,Sala C,Se admiten pruebas
+204,142,1211614,1,2025-08-26,12:00,Sala A,Se concede término para alegatos
+205,143,9810505,1,2026-09-25,12:00,Sala E,Se concede término para alegatos
+206,143,5275912,2,2027-02-09,09:30,Sala D,
+207,144,9743065,1,2027-01-20,16:30,Sala C,
+208,144,9743065,1,2027-01-06,15:00,Sala F,
+209,145,9092790,3,2025-01-23,14:30,Sala F,Se desahogó la audiencia
+210,145,9092790,3,2024-12-03,15:30,Sala C,Se admiten pruebas
+211,146,2576055,1,2026-07-14,09:00,Sala A,Se concede término para alegatos
+212,148,6543340,1,2026-05-11,14:00,Sala A,Se admiten pruebas
+213,148,1211614,4,2026-11-24,11:00,Sala A,Se desahogó la audiencia
+214,149,2523311,1,2026-12-16,10:00,Sala C,
+215,150,2523311,1,2027-03-19,10:00,Sala A,
+216,151,9743065,1,2025-11-24,16:30,Sala E,Se cita para sentencia
+217,152,3527861,1,2025-08-25,11:30,Sala B,Se concede término para alegatos
+218,152,3527861,1,2026-11-26,12:00,Sala C,Se cita para sentencia
+219,153,9435347,3,2026-11-30,11:30,Sala E,Se admiten pruebas
+220,153,9435347,3,2025-09-15,15:30,Sala C,Se difiere por falta de notificación
+221,154,7472619,1,2025-06-04,10:30,Sala B,Se difiere por falta de notificación
+222,154,1211614,3,2026-07-03,14:00,Sala C,Se concede término para alegatos
+223,155,9904538,2,2024-12-09,12:30,Sala B,Se desahogó la audiencia
+224,155,9904538,2,2026-08-03,15:30,Sala E,Se desahogó la audiencia
+225,156,2698364,1,2025-06-26,11:00,Sala C,Se admiten pruebas
+226,156,2698364,1,2025-06-13,11:30,Sala C,Se cita para sentencia
+227,157,8798195,2,2026-09-23,12:30,Sala F,Se concede término para alegatos
+228,157,3527861,1,2024-02-08,13:00,Sala F,Se desahogó la audiencia
+229,158,6082890,1,2026-03-18,16:00,Sala B,Se admiten pruebas
+230,158,6082890,1,2026-09-14,15:30,Sala D,Se concede término para alegatos
+231,159,1473553,2,2026-12-09,09:30,Sala A,Se admiten pruebas
+232,163,2037559,1,2027-02-05,14:30,Sala B,
+233,163,2037559,1,2026-10-26,10:00,Sala C,Se admiten pruebas
+234,164,3340590,1,2026-12-23,12:30,Sala D,
+235,164,3340590,1,2026-11-10,15:00,Sala B,Se difiere por falta de notificación
+236,165,5275912,1,2027-01-11,13:00,Sala C,
+237,165,5275912,1,2026-10-05,12:30,Sala B,Se admiten pruebas
+238,166,1211614,2,2026-02-23,11:00,Sala B,Se desahogó la audiencia
+239,166,2144325,2,2024-06-14,12:00,Sala B,Se cita para sentencia
+240,167,2037559,2,2026-10-26,12:00,Sala F,Se difiere por falta de notificación
+241,167,5013317,1,2026-04-29,16:00,Sala F,Se concede término para alegatos
+242,168,1211614,1,2024-10-07,11:30,Sala B,Se cita para sentencia
+243,169,5013317,4,2024-07-05,11:30,Sala D,Se difiere por falta de notificación
+244,170,9743065,2,2024-05-27,13:00,Sala D,Se difiere por falta de notificación
+245,170,9743065,2,2025-04-22,12:30,Sala B,Se admiten pruebas
+246,171,1473553,1,2027-03-01,13:00,Sala B,
+247,172,4227340,1,2027-03-08,13:00,Sala B,
+248,173,6972317,1,2026-10-01,15:00,Sala F,Se concede término para alegatos
+249,173,6972317,1,2027-02-08,12:00,Sala C,
+250,174,4589115,1,2024-04-08,10:00,Sala C,Se desahogó la audiencia
+251,174,4589115,1,2025-05-26,13:30,Sala D,Se cita para sentencia
+252,175,1475855,1,2026-01-06,15:30,Sala C,Se desahogó la audiencia
+253,176,4856056,2,2025-06-16,10:00,Sala C,Se concede término para alegatos
+254,177,9743065,1,2025-03-10,09:00,Sala A,Se admiten pruebas
+255,177,9743065,1,2024-02-05,11:30,Sala E,Se admiten pruebas
+256,178,8002936,2,2023-04-10,15:00,Sala F,Se difiere por falta de notificación
+257,179,2698364,1,2027-03-25,12:30,Sala C,
+258,179,2698364,1,2027-03-26,13:30,Sala A,
+259,179,2698364,1,2026-11-02,09:30,Sala F,Se difiere por falta de notificación
+260,180,2407934,1,2026-08-07,13:30,Sala B,Se concede término para alegatos
+261,180,2144325,2,2026-07-13,09:30,Sala B,Se desahogó la audiencia
+262,181,9092790,2,2026-03-17,15:00,Sala A,Se concede término para alegatos
+263,182,9743065,1,2026-05-25,15:00,Sala F,Se cita para sentencia
+264,183,2144325,1,2026-08-06,12:00,Sala A,Se difiere por falta de notificación
+265,183,2144325,1,2026-10-20,14:30,Sala F,Se concede término para alegatos
+266,183,2144325,1,2024-08-29,09:00,Sala C,Se desahogó la audiencia
+267,184,9904538,2,2026-04-28,13:30,Sala B,Se desahogó la audiencia
+268,184,8002936,3,2024-01-22,16:00,Sala F,Se desahogó la audiencia
+269,185,9810505,1,2024-08-26,09:00,Sala F,Se cita para sentencia
+270,185,9810505,1,2023-11-06,09:00,Sala A,Se difiere por falta de notificación
+271,185,9810505,1,2024-02-27,16:30,Sala F,Se admiten pruebas
+272,186,4856056,1,2026-09-03,09:30,Sala F,Se cita para sentencia
+273,186,4856056,1,2026-11-03,10:30,Sala D,Se desahogó la audiencia
+274,186,4856056,1,2026-07-27,15:30,Sala D,Se cita para sentencia
+275,187,5323651,1,2027-01-15,10:30,Sala E,
+276,189,2698364,1,2026-03-25,09:00,Sala B,Se difiere por falta de notificación
+277,189,2698364,1,2027-03-15,12:00,Sala D,
+278,190,8798195,1,2026-12-22,12:00,Sala A,
+279,190,8798195,1,2026-09-14,13:30,Sala B,Se difiere por falta de notificación
+280,191,5577727,4,2025-12-29,10:30,Sala D,Se desahogó la audiencia
+281,192,5577727,1,2026-06-25,10:00,Sala B,Se desahogó la audiencia
+282,192,2037559,4,2027-03-24,14:30,Sala A,
+283,194,6082890,1,2027-03-29,12:00,Sala C,
+284,194,6082890,1,2027-02-17,15:30,Sala C,
+285,194,6082890,1,2026-08-24,09:30,Sala B,Se desahogó la audiencia
+286,195,1475855,1,2023-05-08,13:00,Sala A,Se cita para sentencia
+287,195,1475855,1,2024-08-19,13:30,Sala E,Se concede término para alegatos
+288,195,1475855,1,2027-01-18,11:00,Sala D,
+289,196,3269396,2,2024-09-23,12:30,Sala F,Se difiere por falta de notificación
+290,197,6653323,4,2026-11-05,09:30,Sala A,Se difiere por falta de notificación
+291,197,8002936,1,2027-02-25,09:30,Sala C,
+292,198,9435347,1,2027-03-05,12:30,Sala B,
+293,199,4589115,2,2027-03-02,15:30,Sala F,
+294,199,2407934,4,2027-03-25,09:30,Sala C,
+295,200,9904538,1,2026-10-06,10:30,Sala B,Se admiten pruebas
+296,201,8002936,4,2026-07-03,12:30,Sala D,Se cita para sentencia
+297,201,9743065,1,2023-10-24,10:00,Sala E,Se admiten pruebas
+298,202,8798195,2,2027-02-08,13:00,Sala F,
+299,202,5577727,1,2025-08-18,15:30,Sala B,Se cita para sentencia
+300,202,8798195,2,2026-02-26,11:00,Sala C,Se desahogó la audiencia
+301,203,2576055,4,2023-12-21,16:30,Sala F,Se concede término para alegatos
+302,203,3448218,1,2025-02-11,14:00,Sala E,Se difiere por falta de notificación
+303,204,1473553,1,2026-04-06,11:30,Sala A,Se admiten pruebas
+304,205,1255606,2,2025-12-22,12:00,Sala C,Se difiere por falta de notificación
+305,206,4050000,1,2026-06-22,16:30,Sala E,Se desahogó la audiencia
+306,207,2144325,1,2025-12-22,12:00,Sala B,Se cita para sentencia
+307,208,2407934,2,2025-09-02,11:00,Sala A,Se admiten pruebas
+308,208,2698364,1,2026-12-28,13:00,Sala A,
+309,208,2698364,1,2025-03-10,11:30,Sala B,Se concede término para alegatos
+310,209,6972317,3,2026-12-14,16:30,Sala F,
+311,210,4589115,1,2026-11-16,15:00,Sala D,Se difiere por falta de notificación
+312,210,4589115,1,2025-01-20,16:00,Sala F,Se admiten pruebas
+313,210,8736300,4,2027-01-05,09:30,Sala E,
+314,211,5323651,2,2026-07-29,10:30,Sala D,Se cita para sentencia
+315,211,5323651,2,2026-10-28,14:30,Sala C,Se cita para sentencia
+316,211,4227340,1,2026-10-15,09:30,Sala D,Se admiten pruebas
+317,212,2144325,1,2024-01-15,15:30,Sala A,Se concede término para alegatos
+318,212,2144325,1,2025-02-24,09:00,Sala C,Se cita para sentencia
+319,213,9810505,1,2026-11-13,09:30,Sala E,Se desahogó la audiencia
+320,213,9810505,1,2026-11-18,11:30,Sala A,Se concede término para alegatos
+321,214,4589115,1,2026-01-26,16:00,Sala A,Se cita para sentencia
+322,215,5577727,1,2026-08-14,16:00,Sala F,Se cita para sentencia
+323,215,6653323,3,2025-07-15,13:00,Sala B,Se difiere por falta de notificación
+324,217,9904538,4,2026-11-27,11:00,Sala B,Se cita para sentencia
+325,217,9904538,4,2026-10-29,10:30,Sala F,Se difiere por falta de notificación
+326,217,9904538,4,2027-02-25,11:00,Sala E,
+327,218,4856056,1,2025-08-18,16:30,Sala F,Se cita para sentencia
+328,218,4856056,1,2026-07-24,14:30,Sala C,Se difiere por falta de notificación
+329,218,4856056,1,2026-10-07,15:30,Sala D,Se admiten pruebas
+330,219,5032038,4,2024-10-01,14:30,Sala E,Se cita para sentencia
+331,219,5032038,4,2026-10-09,13:30,Sala B,Se difiere por falta de notificación
+332,219,9810505,1,2026-02-09,11:00,Sala C,Se difiere por falta de notificación
+333,220,4783890,2,2027-01-26,15:00,Sala B,
+334,221,6972317,1,2026-12-21,13:00,Sala A,
+335,221,6972317,1,2027-01-06,09:30,Sala A,
+336,222,4856056,1,2025-11-06,15:30,Sala C,Se concede término para alegatos
+337,222,4856056,1,2024-01-26,10:30,Sala C,Se admiten pruebas
+338,223,6653323,2,2026-11-02,15:00,Sala E,Se desahogó la audiencia
+339,223,6082890,1,2026-06-08,10:30,Sala F,Se concede término para alegatos
+340,224,6653323,1,2025-11-10,10:30,Sala A,Se admiten pruebas
+341,224,6653323,1,2026-09-04,15:30,Sala B,Se admiten pruebas
+342,224,6653323,1,2026-04-13,14:00,Sala F,Se desahogó la audiencia
+343,225,2523311,1,2026-02-23,14:00,Sala D,Se admiten pruebas
+344,225,6543340,3,2026-02-23,09:30,Sala C,Se difiere por falta de notificación
+345,225,6543340,3,2027-01-04,16:30,Sala C,
+346,226,3527861,1,2025-10-09,15:00,Sala E,Se admiten pruebas
+347,226,3527861,1,2025-09-02,13:30,Sala D,Se difiere por falta de notificación
+348,227,5032038,4,2027-02-05,09:30,Sala A,
+349,227,5032038,4,2027-03-01,15:30,Sala C,
+350,227,4589115,1,2026-12-14,16:30,Sala C,
+351,228,1211614,1,2026-11-25,09:30,Sala B,Se desahogó la audiencia
+352,228,1211614,1,2026-10-14,14:00,Sala F,Se desahogó la audiencia
+353,230,6972317,1,2026-11-02,09:30,Sala C,Se desahogó la audiencia
+354,232,2698364,4,2026-01-26,10:00,Sala A,Se difiere por falta de notificación
+355,233,1473553,1,2024-10-14,11:30,Sala D,Se desahogó la audiencia
+356,233,1473553,1,2024-11-29,11:00,Sala F,Se desahogó la audiencia
+357,233,1473553,1,2025-10-27,12:00,Sala F,Se admiten pruebas
+358,234,2407934,1,2025-04-03,09:30,Sala E,Se concede término para alegatos
+359,235,3527861,4,2025-06-30,12:30,Sala C,Se admiten pruebas
+360,236,2576055,1,2026-03-18,10:30,Sala C,Se desahogó la audiencia
+361,236,2576055,1,2025-07-02,13:30,Sala B,Se desahogó la audiencia
+362,237,5359605,1,2026-11-30,14:30,Sala B,Se concede término para alegatos
+363,237,5359605,1,2027-02-25,12:30,Sala B,
+364,238,5275912,1,2026-11-16,11:00,Sala E,Se desahogó la audiencia
+365,239,5359605,3,2026-10-12,14:30,Sala A,Se desahogó la audiencia
+366,239,5359605,3,2026-03-16,16:30,Sala B,Se difiere por falta de notificación
+367,239,5359605,3,2026-01-12,15:30,Sala F,Se admiten pruebas
+368,240,9092790,1,2026-12-29,13:00,Sala B,
+369,240,8798195,2,2025-12-16,16:00,Sala A,Se concede término para alegatos
+370,240,9092790,1,2026-11-27,16:30,Sala C,Se concede término para alegatos
+371,243,5577727,1,2026-12-24,12:00,Sala A,
+372,243,5577727,1,2025-02-04,10:30,Sala A,Se concede término para alegatos
+373,244,5013317,1,2026-03-31,14:30,Sala B,Se desahogó la audiencia
+374,244,5013317,1,2027-02-15,12:00,Sala A,
+375,245,4227340,1,2025-10-21,09:30,Sala D,Se cita para sentencia
+376,246,5013317,2,2027-03-22,09:30,Sala B,
+377,246,7472619,1,2026-12-25,12:00,Sala E,
+378,247,5323651,1,2027-02-22,16:00,Sala E,
+379,248,2698364,4,2026-12-28,16:30,Sala A,
+380,249,9609336,2,2025-03-17,11:00,Sala A,Se admiten pruebas
+381,249,3269396,1,2026-03-02,13:30,Sala F,Se concede término para alegatos
+382,249,3269396,1,2026-03-30,09:30,Sala E,Se admiten pruebas
+383,251,3527861,3,2027-01-01,13:00,Sala F,
+384,251,3527861,3,2026-02-04,10:00,Sala E,Se desahogó la audiencia
+385,252,8736300,1,2025-05-12,09:00,Sala D,Se desahogó la audiencia
+386,253,9904538,1,2026-03-03,09:00,Sala D,Se concede término para alegatos
+387,253,9904538,1,2025-08-04,12:30,Sala F,Se concede término para alegatos
+388,254,3448218,1,2026-04-16,14:30,Sala F,Se difiere por falta de notificación
+389,254,9810505,2,2026-12-30,13:30,Sala B,
+390,256,9609336,2,2025-06-05,15:30,Sala A,Se desahogó la audiencia
+391,257,4783890,3,2026-09-07,11:00,Sala D,Se difiere por falta de notificación
+392,257,4783890,3,2026-03-16,13:30,Sala F,Se difiere por falta de notificación
+393,258,7472619,1,2025-02-04,11:00,Sala B,Se cita para sentencia
+394,258,7472619,1,2024-05-06,16:30,Sala A,Se admiten pruebas
+395,259,9435347,1,2024-06-19,11:00,Sala E,Se desahogó la audiencia
+396,259,9435347,1,2024-01-08,13:30,Sala E,Se concede término para alegatos
+397,259,9435347,1,2027-03-01,10:30,Sala F,

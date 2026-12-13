@@ -1,0 +1,19 @@
+--- tabla | leidas | insertadas | ya_existian
+juzgado | 24 | 0 | 24
+abogado | 40 | 0 | 40
+rol | 4 | 0 | 4
+parte | 400 | 0 | 400
+persona_fisica | 300 | 0 | 300
+persona_moral | 100 | 0 | 100
+telefono_parte | 413 | 0 | 413
+correo_parte | 303 | 0 | 303
+asunto | 260 | 0 | 260
+juicio_civil | 150 | 0 | 150
+juicio_familiar | 110 | 0 | 110
+intervencion | 554 | 0 | 554
+participacion | 518 | 0 | 518
+actuacion | 1623 | 0 | 1623
+termino | 818 | 0 | 818
+audiencia | 397 | 0 | 397
+--- carga terminada
+--- poblar.sh terminó en 0.34 s

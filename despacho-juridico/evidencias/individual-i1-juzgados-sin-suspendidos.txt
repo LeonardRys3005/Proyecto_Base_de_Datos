@@ -1,0 +1,9 @@
+ id_juzgado |        nombre        |        alcaldia        
+------------+----------------------+------------------------
+          2 | Juzgado 2.º Civil    | Gustavo A. Madero
+          3 | Juzgado 3.º Civil    | La Magdalena Contreras
+         16 | Juzgado 4.º Familiar | Cuauhtémoc
+         17 | Juzgado 5.º Familiar | Miguel Hidalgo
+         21 | Juzgado 9.º Familiar | Venustiano Carranza
+(5 rows)
+

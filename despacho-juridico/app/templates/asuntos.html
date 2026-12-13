@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block titulo %}Asuntos{% endblock %}
+{% block cuerpo %}<h1>Asuntos</h1>
+<form class="fila" method="get" action="{{ url_for('asuntos') }}">
+<label>Buscar expediente o juzgado<input name="q" value="{{ q }}"></label>
+<label>Estado<select name="estado"><option value="">Todos</option>{% for e in ['activo','suspendido','concluido','archivado'] %}<option {{ 'selected' if e == estado }}>{{ e }}</option>{% endfor %}</select></label>
+<label>Materia<select name="materia"><option value="">Todas</option>{% for m in ['civil','familiar'] %}<option {{ 'selected' if m == materia }}>{{ m }}</option>{% endfor %}</select></label>
+<button>Filtrar</button></form>
+<p class="mut">{{ total }} asunto(s).</p>
+<table><thead><tr><th>Expediente</th><th>Juzgado</th><th>Materia</th><th>Estado</th><th>Inicio</th><th class="num">Actuaciones</th></tr></thead><tbody>
+{% for a in filas %}<tr><td><a href="{{ url_for('asunto', id_asunto=a.id_asunto) }}">{{ a.num_expediente }}</a></td><td>{{ a.juzgado }}</td><td>{{ a.materia }}</td>
+<td><span class="{{ a.estado }}">{{ a.estado }}</span></td><td>{{ a.fecha_inicio }}</td><td class="num">{{ a.total_actuaciones }}</td></tr>{% endfor %}</tbody></table>
+<div class="pag">{% if pagina > 1 %}<a href="{{ url_for('asuntos', q=q, estado=estado, materia=materia, p=pagina-1) }}">← Anterior</a>{% endif %}
+<span class="mut">Página {{ pagina }} de {{ paginas }}</span>
+{% if pagina < paginas %}<a href="{{ url_for('asuntos', q=q, estado=estado, materia=materia, p=pagina+1) }}">Siguiente →</a>{% endif %}</div>{% endblock %}

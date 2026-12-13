@@ -1,0 +1,401 @@
+id_parte,tipo_persona,nombre_razon_social,calle_numero,colonia,codigo_postal
+1,fisica,María Moreno Reyes,Calle Chihuahua 66,Doctores,06720
+2,fisica,Rosa Martínez Morales,Calle Puebla 230,Santa María la Ribera,06400
+3,fisica,Héctor Robles Rodríguez,Calle Durango 359,Lindavista,07300
+4,fisica,Alejandro Robles Vázquez,Eje Central 374,Juárez,06600
+5,fisica,Daniela Morales Vega,Av. Universidad 44,Lindavista,07300
+6,fisica,Luis Ramírez Vega,Calle Oaxaca 364,Narvarte Poniente,03020
+7,fisica,Miguel Vega Sánchez,Calle Durango 91,Centro,06000
+8,fisica,Ana Rivera Ortega,Calle Oaxaca 331,Condesa,06140
+9,fisica,Sofía Salazar Salazar,,,
+10,fisica,Rosa Rodríguez Gutiérrez,Av. Insurgentes 283,San Ángel,01000
+11,fisica,Arturo Medina Aguilar,Calle Oaxaca 305,Juárez,06600
+12,fisica,Javier Reyes Castillo,Calle Sur 73,Tlalpan Centro,14000
+13,fisica,Iván Salazar Salazar,,,
+14,fisica,Verónica Gómez Robles,Calle Durango 222,Tlalpan Centro,14000
+15,fisica,Teresa Martínez Reyes,Calle Sur 156,Del Valle Centro,03100
+16,fisica,Mónica Gutiérrez Martínez,Av. Insurgentes 267,Santa María la Ribera,06400
+17,fisica,Mónica González García,Av. Insurgentes 279,Centro,06000
+18,fisica,Paola Reyes Ortega,Calle Puebla 340,Anáhuac,11320
+19,fisica,Sofía Torres Ramírez,Av. Reforma 199,Centro,06000
+20,fisica,Mónica Reyes Gómez,,,
+21,fisica,Luis González Sánchez,Av. Cuauhtémoc 277,Coyoacán Centro,04000
+22,fisica,Fernando Morales Ruiz,Av. Reforma 5,Tlalpan Centro,14000
+23,fisica,Sergio Gutiérrez López,Av. Reforma 242,San Ángel,01000
+24,fisica,Verónica Mendoza Gutiérrez,Eje Central 140,Narvarte Poniente,03020
+25,fisica,Sergio Rivera Chávez,Av. Cuauhtémoc 192,Lindavista,07300
+26,fisica,Daniela López Gómez,Calle Oaxaca 61,Condesa,06140
+27,fisica,María Morales González,Av. Reforma 95,Narvarte Poniente,03020
+28,fisica,Luis Vázquez Moreno,Eje Central 164,Juárez,06600
+29,fisica,Rosa Aguilar López,Av. Universidad 148,Polanco,11560
+30,fisica,Daniela Sánchez Salazar,Calle Chihuahua 63,Narvarte Poniente,03020
+31,fisica,Sofía Medina Jiménez,Calle Sur 289,Juárez,06600
+32,fisica,Ricardo Rodríguez Ruiz,Calle Sur 154,Tlalpan Centro,14000
+33,fisica,Jorge Gutiérrez Vega,Av. Insurgentes 353,Narvarte Poniente,03020
+34,fisica,Ricardo Torres Salazar,Eje Central 73,Polanco,11560
+35,fisica,Lucía León Rivera,Calle Chihuahua 202,Tlalpan Centro,14000
+36,fisica,Miguel Torres Romero,Av. Cuauhtémoc 213,Santa María la Ribera,06400
+37,fisica,Sofía Romero Moreno,Calle Sur 375,Santa María la Ribera,06400
+38,fisica,Mónica Pérez Sánchez,Calle Sur 197,Coyoacán Centro,04000
+39,fisica,Verónica Hernández Rivera,Av. Reforma 16,Doctores,06720
+40,fisica,Óscar Rodríguez Álvarez,Av. Cuauhtémoc 277,Coyoacán Centro,04000
+41,fisica,Mónica Jiménez Álvarez,Calle Oaxaca 214,Condesa,06140
+42,fisica,José Moreno Salas,Calle Puebla 264,Condesa,06140
+43,fisica,Rosa Reyes Rodríguez,Calle Chihuahua 129,Centro,06000
+44,fisica,Sofía Salazar Ortega,Calle Durango 125,Narvarte Poniente,03020
+45,fisica,Verónica Torres Romero,Av. Universidad 99,Condesa,06140
+46,fisica,Óscar Rodríguez Reyes,Av. Reforma 372,Centro,06000
+47,fisica,Roberto Reyes Álvarez,Av. Cuauhtémoc 218,Juárez,06600
+48,fisica,Raúl Aguilar Rodríguez,Eje Central 211,Anáhuac,11320
+49,fisica,Verónica Vega García,Calle Durango 354,Coyoacán Centro,04000
+50,fisica,Carmen Ruiz Rodríguez,Av. Insurgentes 121,Centro,06000
+51,fisica,Óscar Castillo Morales,Av. Insurgentes 240,Roma Norte,06700
+52,fisica,Miguel Díaz García,Av. Reforma 308,Santa María la Ribera,06400
+53,fisica,Alejandro Cruz Vega,Av. Universidad 349,Narvarte Poniente,03020
+54,fisica,María López Gómez,Calle Puebla 172,Narvarte Poniente,03020
+55,fisica,Héctor Ortega Vázquez,Calle Durango 277,Tlalpan Centro,14000
+56,fisica,Héctor Mendoza Ruiz,,,
+57,fisica,Carmen Gómez Álvarez,Calle Puebla 229,Santa María la Ribera,06400
+58,fisica,Óscar Romero Ramírez,Eje Central 351,Lindavista,07300
+59,fisica,Luis Morales León,Calle Durango 367,Tlalpan Centro,14000
+60,fisica,Mónica Medina Flores,Av. Cuauhtémoc 346,Del Valle Centro,03100
+61,fisica,Arturo Hernández Vázquez,Av. Universidad 332,Narvarte Poniente,03020
+62,fisica,Paola Martínez Gómez,Av. Insurgentes 141,San Ángel,01000
+63,fisica,Roberto Morales Pérez,Av. Reforma 130,Lindavista,07300
+64,fisica,Raúl Gómez Gómez,Av. Reforma 297,Lindavista,07300
+65,fisica,Sergio Robles Robles,Calle Sur 388,Coyoacán Centro,04000
+66,fisica,Miguel Ortega Salas,Calle Chihuahua 74,Polanco,11560
+67,fisica,Ricardo Rodríguez Castillo,,,
+68,fisica,Arturo Ortega López,Calle Puebla 124,Roma Norte,06700
+69,fisica,Javier Ortiz Ramírez,Eje Central 88,San Ángel,01000
+70,fisica,Paola Torres Gutiérrez,Av. Insurgentes 370,Coyoacán Centro,04000
+71,fisica,Laura Ortiz Cruz,Av. Cuauhtémoc 88,Condesa,06140
+72,fisica,Verónica Rivera Chávez,Av. Insurgentes 13,Juárez,06600
+73,fisica,Héctor Rodríguez Vázquez,Calle Chihuahua 22,Coyoacán Centro,04000
+74,fisica,Teresa Ortega Medina,Av. Insurgentes 181,Centro,06000
+75,fisica,Óscar Vázquez Torres,Calle Oaxaca 42,Tlalpan Centro,14000
+76,fisica,Laura López Flores,Av. Reforma 118,Roma Norte,06700
+77,fisica,Carmen Morales Sánchez,Av. Reforma 39,Lindavista,07300
+78,fisica,Sofía Rodríguez Sánchez,Calle Oaxaca 40,San Ángel,01000
+79,fisica,Fernando Romero Moreno,Av. Cuauhtémoc 360,Roma Norte,06700
+80,fisica,Arturo Torres Salazar,Calle Puebla 329,Coyoacán Centro,04000
+81,fisica,Jorge Robles Moreno,Av. Reforma 317,Juárez,06600
+82,fisica,Roberto Cruz Romero,Av. Universidad 55,Lindavista,07300
+83,fisica,Rosa Gutiérrez Medina,Calle Durango 283,Lindavista,07300
+84,fisica,Javier Ramírez Chávez,Calle Puebla 79,Centro,06000
+85,fisica,Raúl Salas Chávez,Calle Chihuahua 294,Tlalpan Centro,14000
+86,fisica,Verónica Vega Martínez,Calle Sur 134,Centro,06000
+87,fisica,Héctor Jiménez Cruz,Calle Sur 267,Doctores,06720
+88,fisica,Javier Cruz García,Calle Puebla 174,San Ángel,01000
+89,fisica,Ana Medina Flores,Calle Sur 61,Condesa,06140
+90,fisica,Mónica López Álvarez,,,
+91,fisica,Lucía Sánchez Ruiz,Av. Universidad 185,Polanco,11560
+92,fisica,Paola Romero Gutiérrez,Eje Central 168,Tlalpan Centro,14000
+93,fisica,Patricia García Pérez,,,
+94,fisica,Miguel Ramírez Morales,Av. Insurgentes 193,San Ángel,01000
+95,fisica,Luis Hernández Medina,Calle Chihuahua 32,Santa María la Ribera,06400
+96,fisica,Jorge Medina Salazar,Calle Oaxaca 200,Del Valle Centro,03100
+97,fisica,Miguel Martínez Ortega,Av. Universidad 11,Anáhuac,11320
+98,fisica,Teresa Ramírez Salas,Av. Insurgentes 236,Anáhuac,11320
+99,fisica,Alejandro Torres Robles,,,
+100,fisica,Héctor Flores Cruz,Calle Durango 274,Condesa,06140
+101,fisica,Daniela Gómez García,Av. Cuauhtémoc 243,Tlalpan Centro,14000
+102,fisica,Ana López López,Av. Cuauhtémoc 227,Narvarte Poniente,03020
+103,fisica,Luis Mendoza Martínez,Calle Puebla 68,Juárez,06600
+104,fisica,Verónica Jiménez Ortega,,,
+105,fisica,Laura León Vega,Calle Durango 284,San Ángel,01000
+106,fisica,Ricardo Castillo López,Av. Cuauhtémoc 233,Santa María la Ribera,06400
+107,fisica,Javier Moreno Moreno,Av. Cuauhtémoc 186,Roma Norte,06700
+108,fisica,Teresa Álvarez Castillo,Calle Durango 36,Juárez,06600
+109,fisica,Raúl Salazar León,Calle Oaxaca 55,San Ángel,01000
+110,fisica,Sergio Torres Jiménez,Calle Sur 50,Roma Norte,06700
+111,fisica,Patricia León Castillo,Av. Cuauhtémoc 122,Del Valle Centro,03100
+112,fisica,Sergio Vázquez Morales,Calle Durango 258,Tlalpan Centro,14000
+113,fisica,Jorge Álvarez Moreno,Av. Reforma 27,Condesa,06140
+114,fisica,José Flores Sánchez,,,
+115,fisica,Mónica Hernández Salazar,Av. Cuauhtémoc 117,Polanco,11560
+116,fisica,Verónica Gutiérrez Chávez,Av. Reforma 66,Tlalpan Centro,14000
+117,fisica,Luis Cruz Ramírez,Calle Sur 175,Polanco,11560
+118,fisica,Gabriela Aguilar Álvarez,Calle Oaxaca 60,Tlalpan Centro,14000
+119,fisica,Fernando Torres Salas,Calle Puebla 374,Anáhuac,11320
+120,fisica,Óscar Reyes Aguilar,Calle Durango 190,Juárez,06600
+121,fisica,Arturo Gutiérrez Ortiz,Av. Cuauhtémoc 380,Doctores,06720
+122,fisica,Paola Flores Pérez,Calle Chihuahua 166,San Ángel,01000
+123,fisica,Iván Gutiérrez Cruz,Av. Reforma 93,Roma Norte,06700
+124,fisica,Paola Salas Vázquez,Av. Universidad 215,Del Valle Centro,03100
+125,fisica,Raúl Ortiz Chávez,Eje Central 28,Del Valle Centro,03100
+126,fisica,Miguel Medina Pérez,Eje Central 87,San Ángel,01000
+127,fisica,Sergio Ramírez López,Av. Cuauhtémoc 193,Coyoacán Centro,04000
+128,fisica,Carmen Gutiérrez López,Calle Puebla 286,Juárez,06600
+129,fisica,Arturo Reyes González,Eje Central 17,Tlalpan Centro,14000
+130,fisica,Héctor López Aguilar,,,
+131,fisica,Teresa Pérez Salas,,,
+132,fisica,Paola Salas Ortega,Calle Durango 366,Anáhuac,11320
+133,fisica,Sofía López Álvarez,Calle Oaxaca 181,Centro,06000
+134,fisica,Roberto Medina Salazar,Calle Durango 35,Narvarte Poniente,03020
+135,fisica,Daniela López Medina,Calle Chihuahua 270,Narvarte Poniente,03020
+136,fisica,Luis Ramírez Reyes,Calle Puebla 43,Doctores,06720
+137,fisica,Sofía Chávez Vázquez,Calle Durango 273,Juárez,06600
+138,fisica,Teresa Robles Rivera,Av. Universidad 255,San Ángel,01000
+139,fisica,Patricia Mendoza Medina,Calle Oaxaca 224,San Ángel,01000
+140,fisica,Mónica Moreno Chávez,Av. Insurgentes 254,Roma Norte,06700
+141,fisica,Lucía Robles Salazar,Av. Universidad 203,Coyoacán Centro,04000
+142,fisica,Javier Flores Flores,Av. Universidad 230,Polanco,11560
+143,fisica,Lucía Reyes Álvarez,Av. Insurgentes 80,Polanco,11560
+144,fisica,Jorge Romero Morales,Eje Central 54,Lindavista,07300
+145,fisica,Alejandro Gutiérrez Martínez,Av. Universidad 135,Juárez,06600
+146,fisica,Óscar Pérez Sánchez,Calle Durango 271,Narvarte Poniente,03020
+147,fisica,Patricia González Castillo,Calle Chihuahua 209,Polanco,11560
+148,fisica,José Martínez Díaz,Av. Cuauhtémoc 267,Condesa,06140
+149,fisica,Roberto Sánchez Chávez,Calle Oaxaca 152,Centro,06000
+150,fisica,Daniela Castillo Reyes,Av. Reforma 332,Juárez,06600
+151,fisica,Héctor Mendoza García,Eje Central 176,Doctores,06720
+152,fisica,Gabriela Morales García,Calle Puebla 242,Narvarte Poniente,03020
+153,fisica,Roberto Hernández Álvarez,Calle Puebla 104,Del Valle Centro,03100
+154,fisica,Miguel Flores Medina,Av. Cuauhtémoc 16,Del Valle Centro,03100
+155,fisica,Gabriela Rodríguez Vázquez,Av. Reforma 386,Juárez,06600
+156,fisica,Alejandro Rodríguez Aguilar,Av. Insurgentes 3,Doctores,06720
+157,fisica,Fernando Romero Gutiérrez,Calle Oaxaca 367,San Ángel,01000
+158,fisica,Roberto Chávez Mendoza,Calle Chihuahua 44,Condesa,06140
+159,fisica,Verónica Vázquez Cruz,Calle Puebla 246,Polanco,11560
+160,fisica,Alejandro García Reyes,Eje Central 137,San Ángel,01000
+161,fisica,Fernando Ortiz Torres,Av. Universidad 18,Juárez,06600
+162,fisica,Teresa Cruz González,Av. Insurgentes 119,Condesa,06140
+163,fisica,Sofía Cruz Rodríguez,Av. Reforma 75,Del Valle Centro,03100
+164,fisica,José Flores Rodríguez,Av. Cuauhtémoc 240,Del Valle Centro,03100
+165,fisica,Elena Pérez Gómez,Calle Sur 18,Roma Norte,06700
+166,fisica,Elena Sánchez Rivera,Eje Central 11,Condesa,06140
+167,fisica,Jorge Gutiérrez Aguilar,Calle Chihuahua 292,Condesa,06140
+168,fisica,Iván Reyes Ruiz,Av. Cuauhtémoc 253,Centro,06000
+169,fisica,Ricardo Álvarez Pérez,Calle Sur 276,Coyoacán Centro,04000
+170,fisica,Lucía Vázquez Salazar,Av. Insurgentes 250,Condesa,06140
+171,fisica,Iván Flores Reyes,Calle Puebla 157,Tlalpan Centro,14000
+172,fisica,Rosa García Ortega,Calle Sur 356,Santa María la Ribera,06400
+173,fisica,Miguel León López,Calle Chihuahua 180,Condesa,06140
+174,fisica,Daniela Medina Vázquez,Calle Puebla 254,Doctores,06720
+175,fisica,Rosa Jiménez Torres,Calle Puebla 364,Narvarte Poniente,03020
+176,fisica,Alejandro Chávez Morales,Calle Durango 199,Juárez,06600
+177,fisica,Verónica González Álvarez,Calle Puebla 284,Narvarte Poniente,03020
+178,fisica,Raúl Romero Reyes,Calle Durango 78,Juárez,06600
+179,fisica,Sofía Sánchez Castillo,Calle Sur 302,Condesa,06140
+180,fisica,Fernando Robles Moreno,,,
+181,fisica,Paola Robles Ruiz,Av. Cuauhtémoc 68,Doctores,06720
+182,fisica,Mónica Rodríguez Chávez,Calle Chihuahua 379,Anáhuac,11320
+183,fisica,Gabriela Hernández Salas,Av. Cuauhtémoc 41,Narvarte Poniente,03020
+184,fisica,Paola Sánchez Aguilar,Calle Durango 55,Lindavista,07300
+185,fisica,Paola Castillo Ortega,Eje Central 379,Roma Norte,06700
+186,fisica,Rosa Díaz Vázquez,Calle Durango 99,Condesa,06140
+187,fisica,Roberto León Romero,Av. Reforma 393,Anáhuac,11320
+188,fisica,Sergio Rodríguez Vega,Calle Durango 371,Juárez,06600
+189,fisica,Carmen Díaz Ruiz,Eje Central 103,Coyoacán Centro,04000
+190,fisica,Jorge Romero Medina,Av. Universidad 213,Anáhuac,11320
+191,fisica,Raúl Robles Flores,Av. Universidad 99,Lindavista,07300
+192,fisica,Jorge Díaz Romero,Av. Reforma 94,Roma Norte,06700
+193,fisica,María Rivera Torres,Av. Cuauhtémoc 204,Doctores,06720
+194,fisica,Ana Pérez Ortega,,,
+195,fisica,Rosa Chávez Sánchez,,,
+196,fisica,Teresa Romero Mendoza,Av. Reforma 380,Doctores,06720
+197,fisica,Verónica Moreno Ramírez,Av. Reforma 200,Coyoacán Centro,04000
+198,fisica,Teresa Aguilar Ramírez,Av. Cuauhtémoc 29,Roma Norte,06700
+199,fisica,Alejandro Vázquez Martínez,Calle Chihuahua 127,Narvarte Poniente,03020
+200,fisica,José Álvarez Torres,Eje Central 384,Doctores,06720
+201,fisica,Paola Jiménez Ramírez,Av. Universidad 109,Doctores,06720
+202,fisica,Daniela Rivera Álvarez,Av. Cuauhtémoc 13,Santa María la Ribera,06400
+203,fisica,Luis Cruz Pérez,Av. Insurgentes 125,Tlalpan Centro,14000
+204,fisica,Ricardo Martínez Jiménez,Av. Cuauhtémoc 115,Condesa,06140
+205,fisica,Arturo Gutiérrez Flores,Av. Insurgentes 388,Santa María la Ribera,06400
+206,fisica,Iván Chávez Robles,Calle Chihuahua 17,Coyoacán Centro,04000
+207,fisica,Roberto Robles Salazar,Av. Cuauhtémoc 166,Polanco,11560
+208,fisica,Javier Jiménez Ortiz,Av. Reforma 141,Lindavista,07300
+209,fisica,Raúl Ruiz Ruiz,Calle Puebla 305,Coyoacán Centro,04000
+210,fisica,Héctor Vega González,Eje Central 24,San Ángel,01000
+211,fisica,Sergio Martínez López,Calle Chihuahua 380,San Ángel,01000
+212,fisica,Óscar Reyes Díaz,Calle Puebla 260,Coyoacán Centro,04000
+213,fisica,Raúl Aguilar Jiménez,Av. Insurgentes 276,Centro,06000
+214,fisica,Ricardo Jiménez Jiménez,,,
+215,fisica,Lucía Díaz Castillo,Eje Central 121,Doctores,06720
+216,fisica,Teresa Rodríguez Ortiz,Calle Chihuahua 269,Del Valle Centro,03100
+217,fisica,Roberto Vázquez Morales,Calle Oaxaca 67,Polanco,11560
+218,fisica,Carmen Díaz Aguilar,Calle Oaxaca 277,San Ángel,01000
+219,fisica,Laura Salazar Mendoza,Calle Chihuahua 271,Coyoacán Centro,04000
+220,fisica,Rosa Gutiérrez Rodríguez,Calle Chihuahua 36,Coyoacán Centro,04000
+221,fisica,Verónica Salazar Pérez,Calle Puebla 205,Anáhuac,11320
+222,fisica,Mónica Vázquez Salazar,Calle Sur 291,Lindavista,07300
+223,fisica,Elena Ruiz Cruz,Calle Durango 55,Doctores,06720
+224,fisica,Roberto González Ortega,Av. Cuauhtémoc 338,Anáhuac,11320
+225,fisica,Ana Salazar Morales,,,
+226,fisica,Miguel Rodríguez Ortiz,Calle Sur 366,Centro,06000
+227,fisica,Patricia Castillo León,Av. Reforma 42,Lindavista,07300
+228,fisica,Óscar Robles Sánchez,Av. Universidad 213,Anáhuac,11320
+229,fisica,Roberto Salazar Salas,,,
+230,fisica,Arturo Salazar Morales,Calle Durango 20,Lindavista,07300
+231,fisica,Sergio Pérez Díaz,Av. Universidad 95,Narvarte Poniente,03020
+232,fisica,Daniela Moreno Romero,Av. Universidad 58,Anáhuac,11320
+233,fisica,Sergio León Aguilar,Av. Cuauhtémoc 342,Roma Norte,06700
+234,fisica,Laura Hernández Ramírez,Av. Universidad 227,Roma Norte,06700
+235,fisica,Jorge Morales Sánchez,,,
+236,fisica,José Aguilar Morales,Calle Chihuahua 315,Santa María la Ribera,06400
+237,fisica,Carmen Ortega Flores,Calle Sur 20,Narvarte Poniente,03020
+238,fisica,Daniela González López,Av. Cuauhtémoc 68,San Ángel,01000
+239,fisica,Jorge Chávez Torres,Eje Central 323,Del Valle Centro,03100
+240,fisica,Ricardo Díaz Morales,Av. Cuauhtémoc 236,Santa María la Ribera,06400
+241,fisica,Mónica Gómez González,Calle Durango 75,Doctores,06720
+242,fisica,Elena Moreno Romero,Calle Durango 62,Coyoacán Centro,04000
+243,fisica,Teresa Ramírez Castillo,Av. Reforma 116,Roma Norte,06700
+244,fisica,María Jiménez Torres,Av. Cuauhtémoc 126,Juárez,06600
+245,fisica,Carmen Vázquez Torres,Av. Reforma 140,Coyoacán Centro,04000
+246,fisica,Miguel Aguilar Ramírez,Av. Insurgentes 43,Roma Norte,06700
+247,fisica,Daniela Torres Reyes,,,
+248,fisica,Óscar Ortega López,,,
+249,fisica,Gabriela Cruz Moreno,Calle Chihuahua 112,Roma Norte,06700
+250,fisica,Fernando Morales Salazar,Av. Insurgentes 353,Juárez,06600
+251,fisica,Teresa Castillo Hernández,Eje Central 196,Lindavista,07300
+252,fisica,Daniela Robles Salazar,Calle Chihuahua 399,Santa María la Ribera,06400
+253,fisica,Ana Mendoza López,Eje Central 4,Santa María la Ribera,06400
+254,fisica,Teresa Díaz Reyes,Calle Sur 68,Roma Norte,06700
+255,fisica,Jorge Gutiérrez Vázquez,Eje Central 15,Doctores,06720
+256,fisica,Mónica Gutiérrez León,Calle Durango 268,Santa María la Ribera,06400
+257,fisica,Carmen Moreno Ortiz,Av. Cuauhtémoc 393,Narvarte Poniente,03020
+258,fisica,Paola Pérez Romero,Eje Central 9,Roma Norte,06700
+259,fisica,Patricia Ruiz Martínez,,,
+260,fisica,Javier Sánchez González,Eje Central 78,Polanco,11560
+261,fisica,Teresa Medina Ruiz,Av. Universidad 146,Coyoacán Centro,04000
+262,fisica,Ricardo Flores Chávez,Calle Durango 273,San Ángel,01000
+263,fisica,Miguel Ramírez Gutiérrez,Av. Universidad 214,Santa María la Ribera,06400
+264,fisica,Óscar Jiménez Reyes,Calle Oaxaca 338,Roma Norte,06700
+265,fisica,Javier Rodríguez Chávez,Eje Central 282,Santa María la Ribera,06400
+266,fisica,Héctor Rivera Ruiz,Eje Central 189,Santa María la Ribera,06400
+267,fisica,Elena Robles Aguilar,Av. Insurgentes 343,Condesa,06140
+268,fisica,Rosa Medina López,Calle Chihuahua 256,San Ángel,01000
+269,fisica,Alejandro Chávez Díaz,Calle Chihuahua 239,Roma Norte,06700
+270,fisica,Rosa Martínez López,Eje Central 342,Roma Norte,06700
+271,fisica,Carmen Torres Aguilar,Calle Oaxaca 44,Del Valle Centro,03100
+272,fisica,Mónica Robles Flores,,,
+273,fisica,Ricardo Ortega Ortega,,,
+274,fisica,José López Morales,Calle Oaxaca 2,Anáhuac,11320
+275,fisica,Patricia Ramírez Robles,Av. Universidad 47,Polanco,11560
+276,fisica,Gabriela Pérez Morales,Av. Cuauhtémoc 374,Del Valle Centro,03100
+277,fisica,Patricia Morales Vega,Av. Universidad 400,Del Valle Centro,03100
+278,fisica,Teresa Aguilar Rodríguez,Av. Universidad 82,Del Valle Centro,03100
+279,fisica,Gabriela Salazar Ruiz,Calle Puebla 371,Doctores,06720
+280,fisica,Arturo Salazar Reyes,Calle Chihuahua 75,Condesa,06140
+281,fisica,Mónica Ortega Rivera,Eje Central 264,Centro,06000
+282,fisica,Patricia Rodríguez Ramírez,Calle Sur 173,Narvarte Poniente,03020
+283,fisica,Gabriela Morales Jiménez,Av. Insurgentes 16,Santa María la Ribera,06400
+284,fisica,Iván Flores Díaz,Av. Cuauhtémoc 46,Doctores,06720
+285,fisica,Rosa Flores Robles,Calle Chihuahua 298,Doctores,06720
+286,fisica,Verónica Ramírez Salazar,Calle Puebla 114,Tlalpan Centro,14000
+287,fisica,Héctor Aguilar Ortiz,Calle Sur 188,Anáhuac,11320
+288,fisica,Verónica Jiménez Moreno,Eje Central 26,Polanco,11560
+289,fisica,Roberto Moreno Castillo,Av. Insurgentes 250,Santa María la Ribera,06400
+290,fisica,Miguel Castillo Morales,Calle Sur 332,San Ángel,01000
+291,fisica,Héctor Rodríguez Gutiérrez,,,
+292,fisica,Iván Rodríguez Ortiz,Eje Central 72,Coyoacán Centro,04000
+293,fisica,Gabriela Aguilar Ramírez,Eje Central 96,Narvarte Poniente,03020
+294,fisica,Patricia Ortega Hernández,Av. Universidad 30,Narvarte Poniente,03020
+295,fisica,Jorge López Ruiz,Av. Reforma 95,Lindavista,07300
+296,fisica,Paola Ruiz Rodríguez,Av. Universidad 17,Narvarte Poniente,03020
+297,fisica,Arturo Medina Ruiz,Av. Universidad 158,Coyoacán Centro,04000
+298,fisica,Raúl Sánchez Rodríguez,Calle Sur 193,Del Valle Centro,03100
+299,fisica,Alejandro Rivera Salas,Av. Universidad 135,Polanco,11560
+300,fisica,Javier Pérez Chávez,Calle Durango 86,Lindavista,07300
+301,moral,Inmobiliaria Tenochtitlan 301 S. de R.L.,Av. Reforma 177,San Ángel,01000
+302,moral,Constructora Mexicana 302 S.A. de C.V.,Calle Oaxaca 396,Juárez,06600
+303,moral,Grupo Insurgentes 303 S.C.,Av. Reforma 384,Centro,06000
+304,moral,Servicios Tenochtitlan 304 S.A.P.I. de C.V.,Av. Insurgentes 231,Polanco,11560
+305,moral,Constructora Chapultepec 305 S.A. de C.V.,Av. Insurgentes 162,San Ángel,01000
+306,moral,Constructora Metropolitana 306 S.C.,Calle Sur 255,Santa María la Ribera,06400
+307,moral,Inmobiliaria Chapultepec 307 S. de R.L.,Calle Durango 257,Polanco,11560
+308,moral,Servicios del Centro 308 S.A.P.I. de C.V.,Av. Universidad 130,Centro,06000
+309,moral,Textiles Reforma 309 S.A. de C.V.,Calle Puebla 168,Centro,06000
+310,moral,Consultoría Aztlán 310 S. de R.L.,Calle Sur 220,Santa María la Ribera,06400
+311,moral,Consultoría Mexicana 311 S.C.,Eje Central 390,Roma Norte,06700
+312,moral,Transportes Insurgentes 312 S.A. de C.V.,Calle Oaxaca 48,Juárez,06600
+313,moral,Servicios Tenochtitlan 313 S.A. de C.V.,Calle Oaxaca 86,Anáhuac,11320
+314,moral,Consultoría Chapultepec 314 S. de R.L.,Calle Puebla 29,Santa María la Ribera,06400
+315,moral,Alimentos Chapultepec 315 S. de R.L.,Av. Reforma 254,Santa María la Ribera,06400
+316,moral,Comercializadora Reforma 316 S.A.P.I. de C.V.,Av. Reforma 291,Lindavista,07300
+317,moral,Constructora Metropolitana 317 S. de R.L.,Eje Central 6,Doctores,06720
+318,moral,Servicios Tenochtitlan 318 S.C.,Av. Cuauhtémoc 205,Santa María la Ribera,06400
+319,moral,Alimentos del Centro 319 S.A. de C.V.,Calle Sur 232,Roma Norte,06700
+320,moral,Alimentos Anáhuac 320 S.C.,Calle Sur 334,Centro,06000
+321,moral,Consultoría Reforma 321 S.C.,Calle Durango 327,Anáhuac,11320
+322,moral,Comercializadora del Centro 322 S.A.P.I. de C.V.,Calle Puebla 140,Doctores,06720
+323,moral,Distribuidora Aztlán 323 S. de R.L.,Calle Durango 170,Juárez,06600
+324,moral,Alimentos Tenochtitlan 324 S. de R.L.,Calle Sur 23,Lindavista,07300
+325,moral,Constructora Reforma 325 S.A.P.I. de C.V.,Av. Reforma 142,Del Valle Centro,03100
+326,moral,Distribuidora Chapultepec 326 S.A. de C.V.,Calle Sur 153,Tlalpan Centro,14000
+327,moral,Distribuidora del Valle 327 S.A. de C.V.,Av. Universidad 375,Anáhuac,11320
+328,moral,Consultoría Mexicana 328 S. de R.L.,Calle Puebla 332,San Ángel,01000
+329,moral,Alimentos Chapultepec 329 S. de R.L.,Calle Puebla 391,San Ángel,01000
+330,moral,Comercializadora del Centro 330 S.C.,Av. Reforma 133,Santa María la Ribera,06400
+331,moral,Inmobiliaria Metropolitana 331 S. de R.L.,Av. Cuauhtémoc 339,Santa María la Ribera,06400
+332,moral,Consultoría del Centro 332 S.A.P.I. de C.V.,Eje Central 18,Anáhuac,11320
+333,moral,Inmobiliaria del Valle 333 S. de R.L.,,,
+334,moral,Textiles Aztlán 334 S.C.,Calle Chihuahua 15,Juárez,06600
+335,moral,Constructora Mexicana 335 S.C.,Eje Central 13,Narvarte Poniente,03020
+336,moral,Distribuidora Cuauhtémoc 336 S.A.P.I. de C.V.,Calle Sur 269,Condesa,06140
+337,moral,Distribuidora Polanco 337 S.A.P.I. de C.V.,Av. Insurgentes 40,Narvarte Poniente,03020
+338,moral,Comercializadora Anáhuac 338 S.A. de C.V.,Av. Cuauhtémoc 377,Santa María la Ribera,06400
+339,moral,Transportes Reforma 339 S.A. de C.V.,,,
+340,moral,Transportes Polanco 340 S.C.,Calle Puebla 382,Doctores,06720
+341,moral,Grupo Polanco 341 S. de R.L.,Av. Cuauhtémoc 258,Condesa,06140
+342,moral,Consultoría del Centro 342 S.C.,Calle Puebla 365,Juárez,06600
+343,moral,Inmobiliaria Cuauhtémoc 343 S.C.,Calle Durango 118,Condesa,06140
+344,moral,Transportes Tenochtitlan 344 S. de R.L.,Av. Insurgentes 124,Juárez,06600
+345,moral,Constructora Chapultepec 345 S. de R.L.,Calle Sur 55,San Ángel,01000
+346,moral,Comercializadora del Valle 346 S.A.P.I. de C.V.,Av. Insurgentes 285,Condesa,06140
+347,moral,Alimentos del Valle 347 S. de R.L.,Calle Sur 133,Juárez,06600
+348,moral,Servicios Chapultepec 348 S. de R.L.,Calle Chihuahua 392,Narvarte Poniente,03020
+349,moral,Distribuidora del Valle 349 S.A.P.I. de C.V.,Av. Reforma 15,Lindavista,07300
+350,moral,Constructora Metropolitana 350 S.A. de C.V.,Calle Durango 358,San Ángel,01000
+351,moral,Inmobiliaria Tenochtitlan 351 S.A. de C.V.,Calle Puebla 156,Anáhuac,11320
+352,moral,Servicios Reforma 352 S.A.P.I. de C.V.,Av. Insurgentes 217,Anáhuac,11320
+353,moral,Distribuidora Aztlán 353 S.C.,Av. Reforma 312,Del Valle Centro,03100
+354,moral,Transportes del Centro 354 S. de R.L.,,,
+355,moral,Distribuidora Reforma 355 S.C.,Eje Central 99,Doctores,06720
+356,moral,Constructora Mexicana 356 S.C.,Av. Cuauhtémoc 22,Anáhuac,11320
+357,moral,Servicios Insurgentes 357 S.C.,Calle Oaxaca 120,Centro,06000
+358,moral,Comercializadora del Centro 358 S. de R.L.,Av. Insurgentes 84,San Ángel,01000
+359,moral,Alimentos Tenochtitlan 359 S. de R.L.,Eje Central 93,Del Valle Centro,03100
+360,moral,Transportes Mexicana 360 S. de R.L.,Av. Reforma 343,Roma Norte,06700
+361,moral,Consultoría Polanco 361 S.A.P.I. de C.V.,Eje Central 10,Roma Norte,06700
+362,moral,Constructora Reforma 362 S.A. de C.V.,Av. Cuauhtémoc 321,Polanco,11560
+363,moral,Servicios Tenochtitlan 363 S. de R.L.,Eje Central 5,Lindavista,07300
+364,moral,Textiles Insurgentes 364 S.C.,Calle Oaxaca 393,Anáhuac,11320
+365,moral,Grupo del Valle 365 S.C.,Calle Sur 204,Condesa,06140
+366,moral,Constructora Reforma 366 S. de R.L.,Av. Cuauhtémoc 4,Narvarte Poniente,03020
+367,moral,Servicios Metropolitana 367 S.A. de C.V.,Calle Oaxaca 398,Del Valle Centro,03100
+368,moral,Consultoría Reforma 368 S.A.P.I. de C.V.,Av. Universidad 33,Lindavista,07300
+369,moral,Distribuidora Metropolitana 369 S.A. de C.V.,,,
+370,moral,Grupo Metropolitana 370 S. de R.L.,Av. Insurgentes 86,Coyoacán Centro,04000
+371,moral,Constructora Insurgentes 371 S.A.P.I. de C.V.,Calle Sur 235,Santa María la Ribera,06400
+372,moral,Textiles del Centro 372 S.C.,Av. Insurgentes 161,Juárez,06600
+373,moral,Constructora Aztlán 373 S. de R.L.,Calle Puebla 389,San Ángel,01000
+374,moral,Consultoría Anáhuac 374 S.A.P.I. de C.V.,Av. Universidad 127,Del Valle Centro,03100
+375,moral,Textiles Anáhuac 375 S.A. de C.V.,Av. Reforma 205,Condesa,06140
+376,moral,Comercializadora Polanco 376 S.A.P.I. de C.V.,Av. Cuauhtémoc 68,Lindavista,07300
+377,moral,Alimentos del Valle 377 S.A.P.I. de C.V.,Eje Central 45,Del Valle Centro,03100
+378,moral,Transportes del Centro 378 S.A.P.I. de C.V.,Calle Oaxaca 341,Roma Norte,06700
+379,moral,Distribuidora Tenochtitlan 379 S.A.P.I. de C.V.,,,
+380,moral,Transportes Polanco 380 S.C.,Av. Reforma 240,Coyoacán Centro,04000
+381,moral,Inmobiliaria Insurgentes 381 S.A. de C.V.,Calle Oaxaca 364,Doctores,06720
+382,moral,Consultoría del Centro 382 S.A.P.I. de C.V.,Av. Universidad 166,Anáhuac,11320
+383,moral,Inmobiliaria Insurgentes 383 S.A. de C.V.,Av. Reforma 197,Centro,06000
+384,moral,Constructora Mexicana 384 S.C.,Calle Sur 90,Coyoacán Centro,04000
+385,moral,Textiles Mexicana 385 S.A. de C.V.,Av. Universidad 290,Tlalpan Centro,14000
+386,moral,Constructora Mexicana 386 S.A. de C.V.,Calle Oaxaca 288,Juárez,06600
+387,moral,Comercializadora Tenochtitlan 387 S.A.P.I. de C.V.,Calle Puebla 178,Condesa,06140
+388,moral,Comercializadora Reforma 388 S.A.P.I. de C.V.,Calle Durango 316,Roma Norte,06700
+389,moral,Constructora Reforma 389 S.A. de C.V.,Av. Reforma 112,Del Valle Centro,03100
+390,moral,Textiles del Centro 390 S.C.,Calle Durango 141,Anáhuac,11320
+391,moral,Distribuidora Aztlán 391 S.C.,,,
+392,moral,Comercializadora del Valle 392 S. de R.L.,Calle Oaxaca 227,Doctores,06720
+393,moral,Servicios Reforma 393 S.A. de C.V.,Calle Oaxaca 18,Lindavista,07300
+394,moral,Alimentos Chapultepec 394 S.C.,Calle Puebla 297,Centro,06000
+395,moral,Transportes Insurgentes 395 S.A.P.I. de C.V.,Av. Reforma 308,Anáhuac,11320
+396,moral,Consultoría Polanco 396 S.A.P.I. de C.V.,Calle Sur 50,Narvarte Poniente,03020
+397,moral,Transportes del Valle 397 S.A.P.I. de C.V.,Av. Reforma 380,Centro,06000
+398,moral,Inmobiliaria Aztlán 398 S.A.P.I. de C.V.,Av. Cuauhtémoc 381,Tlalpan Centro,14000
+399,moral,Grupo Polanco 399 S.C.,Av. Reforma 274,Anáhuac,11320
+400,moral,Constructora Cuauhtémoc 400 S.A. de C.V.,Calle Puebla 267,Centro,06000

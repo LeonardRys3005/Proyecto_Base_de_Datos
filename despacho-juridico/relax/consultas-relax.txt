@@ -1,0 +1,41 @@
+-- Consultas para RelaX. Cargar antes relax/grupo.txt (Group Editor -> Use Group).
+-- Una por una en la pestaña Relational Algebra. Si RelaX rechaza una forma (división, rho), consulta la ayuda del editor.
+
+-- 1. Selección y proyección: ¿Qué expedientes civiles activos hay y cuándo se iniciaron?
+pi num_expediente, fecha_inicio ( sigma estado = 'activo' and materia = 'civil' ( asunto ) )
+
+-- 2. Selección y proyección: ¿Cómo se llaman las personas morales que intervienen en estos asuntos?
+pi nombre_razon_social ( sigma tipo_persona = 'moral' ( parte ) )
+
+-- 3. Selección y proyección: ¿Qué acciones civiles reclaman más de 300,000 pesos?
+pi tipo_accion, monto_reclamado ( sigma monto_reclamado > 300000 ( juicio_civil ) )
+
+-- 4. Unión: ¿Qué asuntos están suspendidos o concluidos?
+pi id_asunto ( sigma estado = 'suspendido' ( asunto ) ) union pi id_asunto ( sigma estado = 'concluido' ( asunto ) )
+
+-- 5. Diferencia: ¿Qué asuntos no tienen ninguna audiencia?
+pi id_asunto ( asunto ) - pi id_asunto ( audiencia )
+
+-- 6. Intersección: ¿Qué abogados tienen audiencias y además han actuado como Apoyo (rol 2)?
+pi cedula ( audiencia ) intersect pi cedula ( sigma id_rol = 2 ( participacion ) )
+
+-- 7. Producto cartesiano: ¿Cuántas combinaciones juzgado-rol existen? (por qué casi nunca se usa solo)
+pi nombre_juzgado, nombre_rol ( juzgado cross join rol )
+
+-- 8. Reunión natural: ¿En qué juzgado y alcaldía se tramita cada asunto?
+pi num_expediente, nombre_juzgado, alcaldia ( asunto join juzgado )
+
+-- 9. Reunión theta: ¿Qué pares de asuntos del mismo juzgado existen, con el primero iniciado antes que el segundo?
+pi a1.num_expediente, a2.num_expediente ( rho a1 ( asunto ) join a1.id_juzgado = a2.id_juzgado and a1.fecha_inicio < a2.fecha_inicio rho a2 ( asunto ) )
+
+-- 10. Reunión externa: ¿Qué asuntos tienen audiencia y cuáles no (con valor nulo)?
+pi id_asunto, num_expediente, id_audiencia ( asunto left outer join audiencia )
+
+-- 11. Agrupación y agregación: ¿Cuántos asuntos hay por materia?
+gamma materia; count(id_asunto)->asuntos ( asunto )
+
+-- 12. Agrupación y agregación: ¿Cuántas audiencias tiene cada abogado?
+gamma cedula; count(id_audiencia)->audiencias ( audiencia )
+
+-- 13. División: ¿Qué abogados participan en todos los asuntos del juzgado 12?
+pi cedula, id_asunto ( participacion ) / pi id_asunto ( sigma id_juzgado = 12 ( asunto ) )

@@ -1,0 +1,14 @@
+Comparación PostgreSQL vs SQLite (mismos CSV)
+tablas cargadas: juzgado=24, abogado=40, rol=4, parte=400, persona_fisica=300, persona_moral=100, telefono_parte=413, correo_parte=303, asunto=260, juicio_civil=150, juicio_familiar=110, intervencion=554, participacion=518, actuacion=1623, termino=818, audiencia=397
+
+IGUAL  10-group-by: 8 filas en PostgreSQL, 8 en SQLite | cambios: ninguno
+IGUAL  14-join-cinco-tablas: 5 filas en PostgreSQL, 5 en SQLite | cambios: DATE '...' -> cadena ISO; DATE -> TEXT; hora como TEXT 'HH:MM'
+IGUAL  20-except: 98 filas en PostgreSQL, 98 en SQLite | cambios: DATE '...' -> cadena ISO
+IGUAL  25-division: 1 filas en PostgreSQL, 1 en SQLite | cambios: ninguno
+IGUAL  28-ventana-acumulado: 11 filas en PostgreSQL, 11 en SQLite | cambios: date_trunc('month', x) -> date(x, 'start of month'); ::date eliminado
+RECHAZA disparador: audiencia en sábado: No se programan audiencias en fin de semana
+RECHAZA FK: actuación de un asunto inexistente: FOREIGN KEY constraint failed
+RECHAZA CHECK: CURP mal formada: CHECK constraint failed: curp IS NULL OR (length(curp) = 18
+         AND substr(curp,1,4) NOT GLOB '*[^A-Z]*' AND substr(curp,5,6) NOT GLOB '*[^0-9]*'
+         AND substr(curp,11,1) IN ('H','M') AND substr(curp,12,5) NOT GLOB '*[^A-Z]*'
+         AND substr(curp,17,1) NOT GLOB '*[^A-Z0-9]*' AND substr(curp,18,1) NOT GLOB '*[^0-9]*')

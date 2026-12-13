@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block titulo %}Inicio{% endblock %}
+{% block cuerpo %}<h1>Panel del despacho</h1>
+<p class="mut">Datos sintéticos con fecha de corte {{ hoy.strftime('%d/%m/%Y') }}.</p>
+<div class="grid">
+<section class="card"><h2>Asuntos por estado</h2><table><tbody>
+{% for e in estados %}<tr><td><span class="{{ e.estado }}">{{ e.estado }}</span></td><td class="num">{{ e.n }}</td></tr>{% endfor %}
+</tbody></table><p><a href="{{ url_for('asuntos') }}">Ver todos</a></p></section>
+<section class="card"><h2>Próximas audiencias</h2><table><thead><tr><th>Fecha</th><th>Hora</th><th>Expediente</th><th>Abogado</th></tr></thead><tbody>
+{% for a in audiencias %}<tr><td>{{ a.fecha }}</td><td>{{ a.hora.strftime('%H:%M') }}</td><td>{{ a.num_expediente }}</td><td>{{ a.abogado }}</td></tr>
+{% else %}<tr><td colspan="4" class="mut">Sin audiencias próximas.</td></tr>{% endfor %}</tbody></table></section>
+<section class="card"><h2>Términos urgentes (7 días)</h2><table><thead><tr><th>Vence</th><th>Expediente</th><th>Juzgado</th></tr></thead><tbody>
+{% for t in terminos %}<tr><td class="urgente">{{ t.fecha_vencimiento }}</td><td>{{ t.num_expediente }}</td><td>{{ t.juzgado }}</td></tr>
+{% else %}<tr><td colspan="3" class="mut">Ninguno.</td></tr>{% endfor %}</tbody></table></section>
+</div>{% endblock %}

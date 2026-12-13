@@ -1,0 +1,39 @@
+ id_parte |   nombre_razon_social    
+----------+--------------------------
+      176 | Alejandro Chávez Morales
+      194 | Ana Pérez Ortega
+        8 | Ana Rivera Ortega
+      218 | Carmen Díaz Aguilar
+      189 | Carmen Díaz Ruiz
+      238 | Daniela González López
+      242 | Elena Moreno Romero
+      250 | Fernando Morales Salazar
+      130 | Héctor López Aguilar
+      168 | Iván Reyes Ruiz
+      208 | Javier Jiménez Ortiz
+      300 | Javier Pérez Chávez
+      239 | Jorge Chávez Torres
+       96 | Jorge Medina Salazar
+      234 | Laura Hernández Ramírez
+      103 | Luis Mendoza Martínez
+      136 | Luis Ramírez Reyes
+       54 | María López Gómez
+       52 | Miguel Díaz García
+      173 | Miguel León López
+       94 | Miguel Ramírez Morales
+       17 | Mónica González García
+       38 | Mónica Pérez Sánchez
+      185 | Paola Castillo Ortega
+       92 | Paola Romero Gutiérrez
+      259 | Patricia Ruiz Martínez
+      213 | Raúl Aguilar Jiménez
+      240 | Ricardo Díaz Morales
+      211 | Sergio Martínez López
+       78 | Sofía Rodríguez Sánchez
+      162 | Teresa Cruz González
+       15 | Teresa Martínez Reyes
+      120 | Óscar Reyes Aguilar
+      212 | Óscar Reyes Díaz
+       75 | Óscar Vázquez Torres
+(35 rows)
+

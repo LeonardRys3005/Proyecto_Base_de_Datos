@@ -1,0 +1,30 @@
+== Borrando y creando la base despacho
+DROP DATABASE
+CREATE DATABASE
+== Migración 001-esquema.sql
+== Migración 002-dominios.sql
+== Migración 003-reglas-disparadores.sql
+== Migración 004-procedimientos.sql
+== Migración 005-vistas.sql
+== Migración 006-roles-y-permisos.sql
+== Poblando
+--- tabla | leidas | insertadas | ya_existian
+juzgado | 24 | 24 | 0
+abogado | 40 | 40 | 0
+rol | 4 | 4 | 0
+parte | 400 | 400 | 0
+persona_fisica | 300 | 300 | 0
+persona_moral | 100 | 100 | 0
+telefono_parte | 413 | 413 | 0
+correo_parte | 303 | 303 | 0
+asunto | 260 | 260 | 0
+juicio_civil | 150 | 150 | 0
+juicio_familiar | 110 | 110 | 0
+intervencion | 554 | 554 | 0
+participacion | 518 | 518 | 0
+actuacion | 1623 | 1623 | 0
+termino | 818 | 818 | 0
+audiencia | 397 | 397 | 0
+--- carga terminada
+--- poblar.sh terminó en 0.66 s
+== Base despacho lista

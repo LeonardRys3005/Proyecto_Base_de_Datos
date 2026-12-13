@@ -1,0 +1,82 @@
+== ON DELETE CASCADE: borrar el asunto 5 borra todo lo que cuelga de él
+ momento | asunto | intervencion | participacion | actuacion | termino | audiencia 
+---------+--------+--------------+---------------+-----------+---------+-----------
+ antes   |      1 |            2 |             2 |         6 |       3 |         0
+(1 row)
+
+ momento | asunto | intervencion | participacion | actuacion | termino | audiencia 
+---------+--------+--------------+---------------+-----------+---------+-----------
+ despues |      0 |            0 |             0 |         0 |       0 |         0
+(1 row)
+
+== ON DELETE RESTRICT: no se puede borrar un juzgado con asuntos
+ asuntos_del_juzgado_1 
+-----------------------
+                    10
+(1 row)
+
+psql:tests/02-referencial.sql:27: NOTICE:  RECHAZADO [23503] update or delete on table "juzgado" violates foreign key constraint "fk_asunto_juzgado" on table "asunto"
+== ON DELETE RESTRICT: no se puede borrar un abogado que participa en asuntos
+psql:tests/02-referencial.sql:30: NOTICE:  RECHAZADO [23503] update or delete on table "abogado" violates foreign key constraint "fk_participacion_abogado" on table "participacion"
+== ON DELETE RESTRICT: no se puede borrar una parte que interviene en un asunto
+psql:tests/02-referencial.sql:33: NOTICE:  RECHAZADO [23503] update or delete on table "parte" violates foreign key constraint "fk_intervencion_parte" on table "intervencion"
+== ON DELETE NO ACTION: no se puede quitar la participación de quien tiene audiencias
+psql:tests/02-referencial.sql:36: NOTICE:  RECHAZADO [23503] update or delete on table "participacion" violates foreign key constraint "fk_audiencia_participacion" on table "audiencia"
+== ON UPDATE CASCADE: cambiar la clave del juzgado 2 arrastra a sus asuntos
+ momento | asuntos_en_2 | asuntos_en_1000 
+---------+--------------+-----------------
+ antes   |            9 |               0
+(1 row)
+
+ momento | asuntos_en_2 | asuntos_en_1000 
+---------+--------------+-----------------
+ despues |            0 |               9
+(1 row)
+
+== INSERT con clave foránea inexistente
+psql:tests/02-referencial.sql:48: NOTICE:  RECHAZADO [23503] insert or update on table "actuacion" violates foreign key constraint "fk_actuacion_asunto"
+== Orden de carga: una hija antes que su padre se rechaza (por eso poblar.sql carga primero juzgado, abogado, rol, parte...)
+psql:tests/02-referencial.sql:51: NOTICE:  RECHAZADO [23503] insert or update on table "audiencia" violates foreign key constraint "fk_audiencia_asunto"
+== Comprobaciones que deben salir en CERO: claves foráneas huérfanas (una por restricción)
+psql:tests/02-referencial.sql:70: NOTICE:  fk_actuacion_asunto                -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_asunto_juzgado                  -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_audiencia_asunto                -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_audiencia_participacion         -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_correo_parte_parte              -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_intervencion_asunto             -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_intervencion_parte              -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_juicio_civil_asunto             -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_juicio_familiar_asunto          -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_participacion_abogado           -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_participacion_asunto            -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_participacion_rol               -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_persona_fisica_parte            -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_persona_moral_parte             -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_telefono_parte_parte            -> 0 huérfanos
+psql:tests/02-referencial.sql:70: NOTICE:  fk_termino_actuacion               -> 0 huérfanos
+== Duplicados en columnas únicas (debe salir vacío)
+ curp | count 
+------+-------
+(0 rows)
+
+ rfc | count 
+-----+-------
+(0 rows)
+
+ cedula | fecha | hora | count 
+--------+-------+------+-------
+(0 rows)
+
+ id_juzgado | num_expediente | count 
+------------+----------------+-------
+(0 rows)
+
+== Nulos en columnas que no los admiten (debe salir vacío)
+        problema         | count 
+-------------------------+-------
+ asunto sin juzgado      |     0
+ audiencia sin abogado   |     0
+ actuacion sin fecha     |     0
+ termino sin vencimiento |     0
+(4 rows)
+

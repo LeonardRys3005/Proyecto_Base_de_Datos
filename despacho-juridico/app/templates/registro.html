@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block titulo %}Registrar asunto{% endblock %}
+{% block cuerpo %}<h1>Registrar asunto</h1>
+<p class="mut">Da de alta, en una sola transacción, el asunto, su juicio, el cliente y el abogado responsable. Si algo falla, no se guarda nada.</p>
+<form method="post" class="card"><input type="hidden" name="csrf" value="{{ csrf }}">
+<div class="cols2">
+<label>Juzgado<select name="id_juzgado" required>{% for j in juzgados %}<option value="{{ j.id_juzgado }}" {{ 'selected' if f.get('id_juzgado') == j.id_juzgado|string }}>{{ j.nombre }}</option>{% endfor %}</select></label>
+<label>Número de expediente<input name="num_expediente" placeholder="123/2026" value="{{ f.get('num_expediente','') }}" required maxlength="30"></label>
+<label>Materia<select name="materia"><option value="civil" {{ 'selected' if f.get('materia') == 'civil' }}>civil</option><option value="familiar" {{ 'selected' if f.get('materia') == 'familiar' }}>familiar</option></select></label>
+<label>Tipo de acción (civil) o trámite (familiar)<input name="tipo" value="{{ f.get('tipo','') }}" required maxlength="60"></label>
+<label>Monto reclamado (solo civil)<input name="monto" type="number" step="0.01" min="0.01" value="{{ f.get('monto','') }}"></label>
+<label>Hay menores (solo familiar)<input name="hay_menores" type="checkbox"></label>
+<label>Cliente (nombre o razón social)<input name="cliente" value="{{ f.get('cliente','') }}" required maxlength="150"></label>
+<label>Tipo de persona<select name="tipo_persona"><option value="fisica" {{ 'selected' if f.get('tipo_persona') == 'fisica' }}>física</option><option value="moral" {{ 'selected' if f.get('tipo_persona') == 'moral' }}>moral</option></select></label>
+<label>CURP (física) o RFC (moral)<input name="identificador" value="{{ f.get('identificador','') }}" required maxlength="18"></label>
+<label>Representante legal (moral)<input name="representante" value="{{ f.get('representante','') }}" maxlength="150"></label>
+<label>Rol procesal del cliente<select name="rol_procesal"><option>actor</option><option>demandado</option><option>tercero</option></select></label>
+<label>Teléfono (10 dígitos)<input name="telefono" pattern="[0-9]{10}" value="{{ f.get('telefono','') }}"></label>
+<label>Abogado responsable<select name="cedula" required>{% for a in abogados %}<option value="{{ a.cedula }}">{{ a.nombre }} ({{ a.cedula }})</option>{% endfor %}</select></label>
+</div><p><button>Registrar</button></p></form>{% endblock %}

@@ -1,0 +1,14 @@
+OK   04-between 
+OK   05-in 
+OK   06-is-null 
+OK   08-agregadas 
+OK   10-group-by total 
+OK   11-having 
+OK   15-left-join 
+OK   20-except 
+OK   19-intersect 
+OK   21-subconsulta-where (hasta 15) 
+OK   22-subconsulta-in 
+OK   24-exists 
+OK   25-division 
+OK   30-case 

@@ -1,0 +1,27 @@
+== Caso 1. NOT NULL: un abogado sin nombre
+psql:tests/01-dominios.sql:8: NOTICE:  RECHAZADO [23502] null value in column "nombre" of relation "abogado" violates not-null constraint
+== Caso 2. DEFAULT: un asunto sin estado ni fecha toma estado activo y la fecha de hoy
+ id_asunto | estado | fecha_es_hoy 
+-----------+--------+--------------
+       261 | activo | t
+(1 row)
+
+== Caso 3. UNIQUE simple: cédula repetida
+psql:tests/01-dominios.sql:18: NOTICE:  RECHAZADO [23505] duplicate key value violates unique constraint "pk_abogado"
+== Caso 4. UNIQUE compuesta: mismo expediente en el mismo juzgado
+psql:tests/01-dominios.sql:21: NOTICE:  RECHAZADO [23505] duplicate key value violates unique constraint "uq_asunto_expediente"
+== Caso 5. CHECK de rango: monto reclamado igual a cero
+psql:tests/01-dominios.sql:24: NOTICE:  RECHAZADO [23514] new row for relation "juicio_civil" violates check constraint "ck_juicio_civil_monto"
+== Caso 6. CHECK de formato: CURP mal formada
+psql:tests/01-dominios.sql:27: NOTICE:  RECHAZADO [23514] new row for relation "persona_fisica" violates check constraint "ck_persona_fisica_curp"
+== Caso 7. CHECK de lista de valores: estado inexistente
+psql:tests/01-dominios.sql:30: NOTICE:  RECHAZADO [23514] new row for relation "asunto" violates check constraint "ck_asunto_estado"
+== Caso 8. CHECK entre columnas: domicilio con calle pero sin colonia ni CP
+psql:tests/01-dominios.sql:33: NOTICE:  RECHAZADO [23514] new row for relation "parte" violates check constraint "ck_parte_domicilio_completo"
+== Caso 9. CHECK de hora: audiencia a las 23:00
+psql:tests/01-dominios.sql:36: NOTICE:  RECHAZADO [23514] new row for relation "audiencia" violates check constraint "ck_audiencia_hora"
+== Caso 10. CHECK de formato: correo sin arroba
+psql:tests/01-dominios.sql:39: NOTICE:  RECHAZADO [23514] new row for relation "correo_parte" violates check constraint "ck_correo_parte"
+== Caso 11. CHECK de lista: tipo de actuación fuera del catálogo
+psql:tests/01-dominios.sql:42: NOTICE:  RECHAZADO [23514] new row for relation "actuacion" violates check constraint "ck_actuacion_tipo"
+== Todos los casos fueron rechazados como se esperaba

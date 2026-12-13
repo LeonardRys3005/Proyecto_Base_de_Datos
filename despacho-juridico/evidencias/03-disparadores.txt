@@ -1,0 +1,50 @@
+== Disparador 1 (BEFORE): un término no puede vencer antes que su actuación
+psql:tests/03-disparadores.sql:8: NOTICE:  RECHAZADO [23514] El término vence el 2023-04-01 y la actuación que lo origina es del 2023-04-02
+   Y un término que vence el mismo día o después sí se acepta:
+ id_asunto | no_termino | fecha_vencimiento 
+-----------+------------+-------------------
+         1 |         99 | 2023-04-07
+(1 row)
+
+== Disparador 2 (BEFORE): no se programan audiencias en sábado ni domingo
+psql:tests/03-disparadores.sql:17: NOTICE:  RECHAZADO [23514] No se programan audiencias en fin de semana (2027-01-02)
+   El lunes siguiente sí se acepta:
+ id_audiencia |   fecha    |  dia   
+--------------+------------+--------
+          400 | 2027-01-04 | Monday
+(1 row)
+
+== Disparador 3 (AFTER): cada cambio de estado queda en la bitácora
+ renglones_en_bitacora_antes 
+-----------------------------
+                           0
+(1 row)
+
+ id_asunto | estado_anterior | estado_nuevo |    usuario     
+-----------+-----------------+--------------+----------------
+         1 | activo          | suspendido   | despacho_admin
+         1 | suspendido      | activo       | despacho_admin
+(2 rows)
+
+== Disparador 4 (AFTER): total_actuaciones se mantiene solo
+ antes 
+-------
+     8
+(1 row)
+
+ despues_de_insertar 
+---------------------
+                   9
+(1 row)
+
+ despues_de_borrar 
+-------------------
+                 8
+(1 row)
+
+   Consistencia global (renglones donde el derivado difiere del conteo real; debe ser 0):
+ desajustes 
+------------
+          0
+(1 row)
+

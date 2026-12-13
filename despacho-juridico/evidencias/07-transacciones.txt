@@ -1,0 +1,75 @@
+== 2.4.1 INSERT ... SELECT: crear los términos de seguimiento de actuaciones tipo sentencia que aún no tienen término
+ terminos_antes 
+----------------
+            818
+(1 row)
+
+ terminos_despues 
+------------------
+              907
+(1 row)
+
+== 2.4.1 Inserción que resuelve "el renglón ya existe": ON CONFLICT DO UPDATE (upsert de un abogado)
+ cedula  |     nombre     |   especialidad    
+---------+----------------+-------------------
+ 1234567 | Abogado Upsert | Derecho mercantil
+(1 row)
+
+== 2.4.2 UPDATE que depende de otra tabla: los asuntos activos iniciados antes de marzo de 2023 y sin actuaciones desde 2025 pasan a suspendido
+   estado   | count 
+------------+-------
+ activo     |   145
+ suspendido |    25
+(2 rows)
+
+   estado   | count 
+------------+-------
+ activo     |   140
+ suspendido |    30
+(2 rows)
+
+== 2.4.2 UPDATE con CASE: clasificar la prioridad de los términos pendientes en una columna temporal
+ prioridad | count 
+-----------+-------
+ cerrado   |   657
+ vencido   |   213
+ urgente   |    19
+ normal    |    18
+(4 rows)
+
+== 2.4.3 DELETE con subconsulta: borrar términos cumplidos de asuntos archivados
+ antes 
+-------
+   907
+(1 row)
+
+ despues 
+---------
+     848
+(1 row)
+
+== 2.4.3 Borrado lógico vs. borrado real: un asunto "eliminado" se archiva y conserva su historia
+ id_asunto |  estado   | actuaciones_que_se_conservan 
+-----------+-----------+------------------------------
+         2 | archivado |                            4
+(1 row)
+
+   (Un DELETE real habría arrastrado en cascada sus actuaciones, términos, audiencias, participaciones e intervenciones.)
+== 2.4.4 Transacción de varias tablas con SAVEPOINT, reversión parcial y confirmación
+ actuacion_500_existe 
+----------------------
+                    0
+(1 row)
+
+ id_asunto |   estado   | apoyo_agregado | renglones_bitacora 
+-----------+------------+----------------+--------------------
+         1 | suspendido |              1 |                  1
+(1 row)
+
+== 2.4.5 Transacción que falla a la mitad: se queda como estaba
+psql:tests/07-transacciones.sql:79: ERROR:  No se programan audiencias en fin de semana (2027-01-02)
+ el_asunto_conserva_su_estado | audiencias_intactas 
+------------------------------+---------------------
+ t                            | t
+(1 row)
+

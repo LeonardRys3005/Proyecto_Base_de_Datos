@@ -1,0 +1,19 @@
+ num_expediente |        juzgado        | total_actuaciones | promedio_juzgado 
+----------------+-----------------------+-------------------+------------------
+ 102/2023       | Juzgado 9.º Civil     |                 9 |             6.67
+ 118/2025       | Juzgado 11.º Familiar |                 9 |             6.15
+ 184/2026       | Juzgado 4.º Civil     |                 9 |             5.92
+ 213/2026       | Juzgado 10.º Civil    |                 9 |             5.95
+ 31/2024        | Juzgado 5.º Familiar  |                 9 |             7.45
+ 325/2024       | Juzgado 6.º Familiar  |                 9 |             6.71
+ 339/2023       | Juzgado 5.º Familiar  |                 9 |             7.45
+ 344/2026       | Juzgado 3.º Civil     |                 9 |             6.54
+ 357/2024       | Juzgado 7.º Civil     |                 9 |             5.93
+ 394/2024       | Juzgado 5.º Familiar  |                 9 |             7.45
+ 394/2025       | Juzgado 7.º Civil     |                 9 |             5.93
+ 406/2025       | Juzgado 12.º Familiar |                 9 |             6.14
+ 413/2026       | Juzgado 7.º Civil     |                 9 |             5.93
+ 432/2023       | Juzgado 3.º Civil     |                 9 |             6.54
+ 432/2025       | Juzgado 2.º Familiar  |                 9 |             6.00
+(15 rows)
+

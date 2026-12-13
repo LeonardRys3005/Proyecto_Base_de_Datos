@@ -1,0 +1,10 @@
+401 sin credenciales (esperado 401)
+200 /
+200 /asuntos?estado=activo&q=2026
+200 /asuntos/1
+404 /asuntos/99999
+200 /registro
+registro: 200 True
+registro inválido: True
+sin csrf: 400
+App: todo como se esperaba

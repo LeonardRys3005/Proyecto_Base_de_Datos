@@ -1,0 +1,214 @@
+group: Despacho juridico (muestra)
+description[[ Muestra de la base del despacho (asuntos 1 a 8 y 151 a 157) con integridad referencial. Generado por relax/exportar_grupo.py. ]]
+
+asunto = {
+id_asunto:number, id_juzgado:number, num_expediente:string, fecha_inicio:string, estado:string, materia:string
+1, 12, '846/2023', '2023-03-21', 'activo', 'civil'
+2, 12, '822/2023', '2023-03-01', 'concluido', 'civil'
+3, 12, '981/2024', '2024-08-07', 'activo', 'civil'
+4, 12, '765/2024', '2024-12-14', 'activo', 'civil'
+5, 12, '259/2024', '2024-06-01', 'suspendido', 'civil'
+6, 8, '361/2025', '2025-08-16', 'concluido', 'civil'
+7, 8, '700/2025', '2025-02-09', 'activo', 'civil'
+8, 11, '44/2023', '2023-12-24', 'activo', 'civil'
+151, 18, '325/2024', '2024-12-09', 'suspendido', 'familiar'
+152, 23, '780/2025', '2025-05-15', 'suspendido', 'familiar'
+153, 24, '808/2024', '2024-08-23', 'suspendido', 'familiar'
+154, 14, '193/2024', '2024-04-09', 'suspendido', 'familiar'
+155, 14, '64/2023', '2023-09-22', 'activo', 'familiar'
+156, 20, '628/2025', '2025-03-18', 'activo', 'familiar'
+157, 19, '572/2023', '2023-09-02', 'activo', 'familiar'
+}
+
+juzgado = {
+id_juzgado:number, nombre_juzgado:string, alcaldia:string
+8, 'Juzgado 8.º Civil', 'Iztapalapa'
+11, 'Juzgado 11.º Civil', 'Azcapotzalco'
+12, 'Juzgado 12.º Civil', 'Cuajimalpa de Morelos'
+14, 'Juzgado 2.º Familiar', 'Milpa Alta'
+18, 'Juzgado 6.º Familiar', 'Xochimilco'
+19, 'Juzgado 7.º Familiar', 'Cuajimalpa de Morelos'
+20, 'Juzgado 8.º Familiar', 'La Magdalena Contreras'
+23, 'Juzgado 11.º Familiar', 'Iztapalapa'
+24, 'Juzgado 12.º Familiar', 'Tlalpan'
+}
+
+abogado = {
+cedula:string, nombre_abogado:string, especialidad:string
+'2037559', 'Elena Salazar Torres', 'Derecho civil'
+'9810505', 'José Díaz Álvarez', 'Derecho familiar'
+'7472619', 'Verónica Pérez Gómez', 'Derecho mercantil'
+'9435347', 'Alejandro González Vega', 'ND'
+'1473553', 'Verónica Sánchez Ramírez', 'Derecho mercantil'
+'4589115', 'Fernando Jiménez Rodríguez', 'Derecho civil'
+'9743065', 'Óscar Hernández Morales', 'Derecho civil'
+'8798195', 'Carmen Gutiérrez Flores', 'Derecho familiar'
+'3527861', 'Sofía Ruiz Vázquez', 'Derecho mercantil'
+'4227340', 'Teresa Rodríguez Rodríguez', 'Derecho civil'
+'4783890', 'Patricia Álvarez Pérez', 'Derecho familiar'
+'1211614', 'Sofía Vázquez Ruiz', 'Derecho procesal'
+'2407934', 'Héctor Álvarez Torres', 'Derecho civil'
+'9904538', 'Verónica Mendoza Morales', 'Derecho mercantil'
+'8002936', 'Sofía Ramírez Martínez', 'ND'
+'5013317', 'María Aguilar Morales', 'Derecho procesal'
+'2698364', 'Jorge Salazar Cruz', 'ND'
+}
+
+rol = {
+id_rol:number, nombre_rol:string
+1, 'Responsable'
+2, 'Apoyo'
+3, 'Pasante'
+4, 'Consultor'
+}
+
+participacion = {
+id_asunto:number, cedula:string, id_rol:number
+1, '2037559', 1
+1, '9810505', 4
+1, '4589115', 2
+2, '2037559', 1
+2, '9810505', 3
+2, '2407934', 2
+3, '2037559', 1
+3, '9810505', 2
+3, '4227340', 3
+4, '2037559', 1
+4, '9810505', 4
+4, '4589115', 3
+5, '2037559', 1
+5, '1473553', 3
+6, '3527861', 1
+7, '4783890', 1
+7, '2037559', 4
+8, '2037559', 1
+151, '9743065', 1
+152, '3527861', 1
+152, '9904538', 4
+153, '8002936', 1
+153, '9435347', 3
+154, '7472619', 1
+154, '1211614', 3
+155, '5013317', 1
+155, '9904538', 2
+156, '2698364', 1
+157, '3527861', 1
+157, '8798195', 2
+}
+
+audiencia = {
+id_audiencia:number, id_asunto:number, cedula:string, id_rol:number, fecha:string, hora:string, sala:string
+1, 1, '2037559', 1, '2027-01-18', '11:30', 'Sala E'
+2, 2, '2037559', 1, '2027-03-30', '09:00', 'Sala C'
+3, 3, '2037559', 1, '2025-07-25', '14:30', 'Sala E'
+4, 3, '9810505', 2, '2026-10-05', '14:30', 'Sala C'
+5, 3, '4227340', 3, '2025-04-01', '15:00', 'Sala A'
+6, 4, '4589115', 3, '2027-02-03', '15:30', 'Sala F'
+7, 4, '2037559', 1, '2027-02-08', '16:00', 'Sala A'
+8, 8, '2037559', 1, '2026-10-01', '13:00', 'Sala D'
+9, 8, '2037559', 1, '2025-03-14', '16:30', 'Sala B'
+10, 8, '2037559', 1, '2026-01-06', '15:30', 'Sala D'
+216, 151, '9743065', 1, '2025-11-24', '16:30', 'Sala E'
+217, 152, '3527861', 1, '2025-08-25', '11:30', 'Sala B'
+218, 152, '3527861', 1, '2026-11-26', '12:00', 'Sala C'
+219, 153, '9435347', 3, '2026-11-30', '11:30', 'Sala E'
+220, 153, '9435347', 3, '2025-09-15', '15:30', 'Sala C'
+221, 154, '7472619', 1, '2025-06-04', '10:30', 'Sala B'
+222, 154, '1211614', 3, '2026-07-03', '14:00', 'Sala C'
+223, 155, '9904538', 2, '2024-12-09', '12:30', 'Sala B'
+224, 155, '9904538', 2, '2026-08-03', '15:30', 'Sala E'
+225, 156, '2698364', 1, '2025-06-26', '11:00', 'Sala C'
+226, 156, '2698364', 1, '2025-06-13', '11:30', 'Sala C'
+227, 157, '8798195', 2, '2026-09-23', '12:30', 'Sala F'
+228, 157, '3527861', 1, '2024-02-08', '13:00', 'Sala F'
+}
+
+parte = {
+id_parte:number, tipo_persona:string, nombre_razon_social:string
+189, 'fisica', 'Carmen Díaz Ruiz'
+229, 'fisica', 'Roberto Salazar Salas'
+224, 'fisica', 'Roberto González Ortega'
+70, 'fisica', 'Paola Torres Gutiérrez'
+162, 'fisica', 'Teresa Cruz González'
+202, 'fisica', 'Daniela Rivera Álvarez'
+338, 'moral', 'Comercializadora Anáhuac 338 S.A. de C.V.'
+222, 'fisica', 'Mónica Vázquez Salazar'
+216, 'fisica', 'Teresa Rodríguez Ortiz'
+381, 'moral', 'Inmobiliaria Insurgentes 381 S.A. de C.V.'
+183, 'fisica', 'Gabriela Hernández Salas'
+107, 'fisica', 'Javier Moreno Moreno'
+144, 'fisica', 'Jorge Romero Morales'
+208, 'fisica', 'Javier Jiménez Ortiz'
+281, 'fisica', 'Mónica Ortega Rivera'
+191, 'fisica', 'Raúl Robles Flores'
+252, 'fisica', 'Daniela Robles Salazar'
+285, 'fisica', 'Rosa Flores Robles'
+234, 'fisica', 'Laura Hernández Ramírez'
+47, 'fisica', 'Roberto Reyes Álvarez'
+198, 'fisica', 'Teresa Aguilar Ramírez'
+17, 'fisica', 'Mónica González García'
+212, 'fisica', 'Óscar Reyes Díaz'
+290, 'fisica', 'Miguel Castillo Morales'
+265, 'fisica', 'Javier Rodríguez Chávez'
+124, 'fisica', 'Paola Salas Vázquez'
+75, 'fisica', 'Óscar Vázquez Torres'
+143, 'fisica', 'Lucía Reyes Álvarez'
+390, 'moral', 'Textiles del Centro 390 S.C.'
+}
+
+intervencion = {
+id_asunto:number, id_parte:number, rol_procesal:string, es_cliente:string
+1, 144, 'actor', 'si'
+1, 281, 'demandado', 'no'
+2, 107, 'actor', 'si'
+2, 183, 'demandado', 'no'
+3, 381, 'actor', 'no'
+3, 189, 'demandado', 'si'
+4, 124, 'actor', 'no'
+4, 75, 'demandado', 'si'
+5, 47, 'actor', 'si'
+5, 224, 'demandado', 'no'
+6, 290, 'actor', 'si'
+6, 390, 'demandado', 'no'
+7, 338, 'actor', 'no'
+7, 212, 'demandado', 'si'
+8, 252, 'actor', 'no'
+8, 208, 'demandado', 'si'
+151, 17, 'actor', 'si'
+151, 198, 'demandado', 'no'
+152, 202, 'actor', 'si'
+152, 143, 'demandado', 'no'
+153, 265, 'actor', 'no'
+153, 234, 'demandado', 'si'
+154, 191, 'actor', 'no'
+154, 216, 'demandado', 'si'
+155, 162, 'actor', 'si'
+155, 229, 'demandado', 'no'
+156, 222, 'actor', 'si'
+156, 265, 'demandado', 'no'
+157, 70, 'actor', 'si'
+157, 285, 'demandado', 'no'
+}
+
+juicio_civil = {
+id_asunto:number, tipo_accion:string, monto_reclamado:number
+1, 'Nulidad de contrato', 61877.73
+2, 'Nulidad de contrato', 225091.15
+3, 'Otorgamiento y firma de escritura', 462608.69
+4, 'Nulidad de contrato', 11946.11
+5, 'Usucapión', 119103.25
+6, 'Cumplimiento de contrato', 78181.32
+7, 'Cumplimiento de contrato', 384296.09
+8, 'Cumplimiento de contrato', 26065.54
+}
+
+juicio_familiar = {
+id_asunto:number, tipo_tramite:string, hay_menores:string
+151, 'Guarda y custodia', 'si'
+152, 'Divorcio incausado', 'no'
+153, 'Reconocimiento de paternidad', 'si'
+154, 'Pensión alimenticia', 'si'
+155, 'Convivencia', 'si'
+156, 'Juicio sucesorio', 'no'
+157, 'Rectificación de acta', 'no'
+}

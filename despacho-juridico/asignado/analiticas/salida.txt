@@ -1,0 +1,48 @@
+##### despacho-juridico/asignado/analiticas/a1-ranking-alcaldias.sql
+ bimestre |       alcaldia        |  consumo   | posicion 
+----------+-----------------------+------------+----------
+        1 | CUAUHTEMOC            | 5809982.26 |        1
+        1 | MIGUEL HIDALGO        | 4468830.27 |        2
+        1 | BENITO JUAREZ         | 4416820.03 |        3
+        1 | GUSTAVO A. MADERO     | 4173356.44 |        4
+        1 | ALVARO OBREGON        | 2927463.79 |        5
+        1 | AZCAPOTZALCO          | 2737378.47 |        6
+        1 | IZTAPALAPA            | 2693827.49 |        7
+        1 | COYOACAN              | 2362166.70 |        8
+        1 | VENUSTIANO CARRANZA   | 2320755.94 |        9
+        1 | IZTACALCO             | 1998851.88 |       10
+        1 | TLALPAN               | 1526954.35 |       11
+        1 | CUAJIMALPA DE MORELOS |  893760.97 |       12
+(12 rows)
+
+##### despacho-juridico/asignado/analiticas/a2-variacion-bimestral.sql
+    alcaldia    | bimestre |  consumo   | variacion_pct 
+----------------+----------+------------+---------------
+ ALVARO OBREGON |        1 | 2927463.79 |              
+ ALVARO OBREGON |        2 | 3382510.95 |          15.5
+ ALVARO OBREGON |        3 | 3298570.46 |          -2.5
+ AZCAPOTZALCO   |        1 | 2737378.47 |              
+ AZCAPOTZALCO   |        2 | 3145963.98 |          14.9
+ AZCAPOTZALCO   |        3 | 3086224.87 |          -1.9
+ BENITO JUAREZ  |        1 | 4416820.03 |              
+ BENITO JUAREZ  |        2 | 4645272.84 |           5.2
+ BENITO JUAREZ  |        3 | 4718025.77 |           1.6
+ COYOACAN       |        1 | 2362166.70 |              
+ COYOACAN       |        2 | 2679713.92 |          13.4
+ COYOACAN       |        3 | 2646027.67 |          -1.3
+(12 rows)
+
+##### despacho-juridico/asignado/analiticas/a3-top-colonias.sql
+    alcaldia    | lugar |            colonia            |  consumo   | pct_alcaldia 
+----------------+-------+-------------------------------+------------+--------------
+ CUAUHTEMOC     |     1 | JUAREZ                        | 1046448.30 |          5.7
+ CUAUHTEMOC     |     2 | CENTRO IV                     |  855370.09 |          4.6
+ CUAUHTEMOC     |     3 | DOCTORES IV                   |  761460.58 |          4.1
+ MIGUEL HIDALGO |     1 | LOMAS DE CHAPULTEPEC          |  838645.61 |          5.8
+ MIGUEL HIDALGO |     2 | GRANADA                       |  687067.58 |          4.7
+ MIGUEL HIDALGO |     3 | CHAPULTEPEC POLANCO (POLANCO) |  627269.61 |          4.3
+ BENITO JUAREZ  |     1 | NAPOLES                       |  710590.24 |          5.2
+ BENITO JUAREZ  |     2 | SAN PEDRO DE LOS  PINOS       |  523306.12 |          3.8
+ BENITO JUAREZ  |     3 | STA CRUZ ATOYAC               |  454631.07 |          3.3
+(9 rows)
+
