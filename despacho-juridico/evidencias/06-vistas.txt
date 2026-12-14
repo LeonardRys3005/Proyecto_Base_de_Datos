@@ -2,9 +2,9 @@
    fecha    |   hora   |       juzgado        | num_expediente |          abogado           |     rol     
 ------------+----------+----------------------+----------------+----------------------------+-------------
  2026-12-14 | 09:00:00 | Juzgado 3.º Civil    | 344/2026       | Ana Aguilar Castillo       | Apoyo
- 2026-12-14 | 16:30:00 | Juzgado 6.º Civil    | 771/2026       | Verónica Robles Pérez      | Responsable
- 2026-12-14 | 16:30:00 | Juzgado 8.º Familiar | 392/2026       | Fernando Jiménez Rodríguez | Responsable
  2026-12-14 | 16:30:00 | Juzgado 7.º Familiar | 398/2024       | Miguel Ortega Álvarez      | Pasante
+ 2026-12-14 | 16:30:00 | Juzgado 8.º Familiar | 392/2026       | Fernando Jiménez Rodríguez | Responsable
+ 2026-12-14 | 16:30:00 | Juzgado 6.º Civil    | 771/2026       | Verónica Robles Pérez      | Responsable
  2026-12-16 | 10:00:00 | Juzgado 7.º Civil    | 964/2026       | Ricardo Vega Medina        | Responsable
 (5 rows)
 

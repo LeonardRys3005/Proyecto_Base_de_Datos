@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="815" viewBox="0 0 1140 815" font-family="Arial, Helvetica, sans-serif">
+<title>Modelo entidad-relación (Chen) del despacho civil y familiar</title>
+<style>.ln{stroke:#5F5E5A;stroke-width:1.2;fill:none}.ent{fill:#EEEDFE;stroke:#534AB7;stroke-width:1.4}.rel{fill:#E6F1FB;stroke:#185FA5;stroke-width:1.4}.att{fill:#F1EFE8;stroke:#5F5E5A;stroke-width:1.2}text{fill:#2C2C2A;font-size:12px;text-anchor:middle;dominant-baseline:central}.et{font-size:14px;font-weight:bold;fill:#3C3489}.rt{fill:#0C447C}.k{text-decoration:underline}.card{font-size:14px;font-weight:bold}</style>
+<rect width="1140" height="815" fill="#ffffff"/>
+<g id="lineas">
+<line class="ln" x1="550.0" y1="113.0" x2="550.0" y2="163.0"/>
+<line class="ln" x1="550.0" y1="282.0" x2="550.0" y2="217.0"/>
+<line class="ln" x1="170.0" y1="300.0" x2="232.0" y2="300.0"/>
+<line class="ln" x1="495.0" y1="300.0" x2="348.0" y2="300.0"/>
+<line class="ln" x1="605.0" y1="300.0" x2="742.0" y2="300.0"/>
+<line class="ln" x1="950.0" y1="300.0" x2="858.0" y2="300.0"/>
+<line class="ln" x1="550.0" y1="318.0" x2="550.0" y2="383.0"/>
+<line class="ln" x1="550.0" y1="502.0" x2="550.0" y2="437.0"/>
+<line class="ln" x1="550.0" y1="538.0" x2="550.0" y2="593.0"/>
+<line class="ln" x1="550.0" y1="702.0" x2="550.0" y2="647.0"/>
+<line class="ln" x1="567.2" y1="318.0" x2="763.2" y2="522.5"/>
+<line class="ln" x1="950.0" y1="540.0" x2="828.0" y2="540.0"/>
+<line class="ln" x1="1000.0" y1="318.0" x2="1000.0" y2="393.0"/>
+<line class="ln" x1="1000.0" y1="522.0" x2="1000.0" y2="447.0"/>
+<line class="ln" x1="434.4" y1="68.0" x2="500.0" y2="83.3"/>
+<line class="ln" x1="434.9" y1="106.5" x2="500.0" y2="100.0"/>
+<line class="ln" x1="662.0" y1="95.0" x2="600.0" y2="95.0"/>
+<line class="ln" x1="422.6" y1="227.8" x2="518.2" y2="282.0"/>
+<line class="ln" x1="427.5" y1="264.4" x2="495.0" y2="284.0"/>
+<line class="ln" x1="680.4" y1="226.1" x2="581.8" y2="282.0"/>
+<line class="ln" x1="671.5" y1="263.6" x2="605.0" y2="283.5"/>
+<line class="ln" x1="86.5" y1="228.8" x2="111.5" y2="282.0"/>
+<line class="ln" x1="168.3" y1="245.2" x2="135.9" y2="282.0"/>
+<line class="ln" x1="83.3" y1="373.4" x2="111.0" y2="318.0"/>
+<line class="ln" x1="158.7" y1="403.3" x2="126.8" y2="318.0"/>
+<line class="ln" x1="290.0" y1="381.0" x2="290.0" y2="327.0"/>
+<line class="ln" x1="945.3" y1="228.5" x2="986.2" y2="282.0"/>
+<line class="ln" x1="1042.0" y1="228.6" x2="1010.6" y2="282.0"/>
+<line class="ln" x1="1000.0" y1="154.0" x2="1000.0" y2="282.0"/>
+<line class="ln" x1="800.0" y1="229.0" x2="800.0" y2="273.0"/>
+<line class="ln" x1="435.4" y1="489.4" x2="500.0" y2="506.7"/>
+<line class="ln" x1="439.9" y1="523.9" x2="500.0" y2="521.8"/>
+<line class="ln" x1="443.2" y1="561.1" x2="503.2" y2="538.0"/>
+<line class="ln" x1="437.3" y1="697.5" x2="500.0" y2="710.0"/>
+<line class="ln" x1="442.7" y1="739.2" x2="500.0" y2="728.9"/>
+<line class="ln" x1="648.0" y1="720.0" x2="600.0" y2="720.0"/>
+<line class="ln" x1="913.4" y1="626.6" x2="982.0" y2="558.0"/>
+<line class="ln" x1="991.3" y1="631.0" x2="998.3" y2="558.0"/>
+<line class="ln" x1="1052.0" y1="626.6" x2="1010.8" y2="558.0"/>
+<line class="ln" x1="1069.0" y1="540.0" x2="1050.0" y2="540.0"/>
+</g><g id="entidades">
+<rect class="ent" x="500.0" y="77.0" width="100" height="36"/><text class="et" x="550" y="95">Juzgado</text>
+<rect class="ent" x="495.0" y="282.0" width="110" height="36"/><text class="et" x="550" y="300">Asunto</text>
+<rect class="ent" x="70.0" y="282.0" width="100" height="36"/><text class="et" x="120" y="300">Parte</text>
+<rect class="ent" x="950.0" y="282.0" width="100" height="36"/><text class="et" x="1000" y="300">Abogado</text>
+<rect class="ent" x="500.0" y="502.0" width="100" height="36"/><text class="et" x="550" y="520">Actuación</text>
+<rect class="ent" x="500.0" y="702.0" width="100" height="36"/><text class="et" x="550" y="720">Término</text>
+<rect class="ent" x="950.0" y="522.0" width="100" height="36"/><text class="et" x="1000" y="540">Audiencia</text>
+</g><g id="relaciones">
+<polygon class="rel" points="498,190 550,163 602,190 550,217"/><text class="rt" x="550" y="190">conoce</text>
+<polygon class="rel" points="232,300 290,273 348,300 290,327"/><text class="rt" x="290" y="300">interviene</text>
+<polygon class="rel" points="742,300 800,273 858,300 800,327"/><text class="rt" x="800" y="300">participa</text>
+<polygon class="rel" points="502,410 550,383 598,410 550,437"/><text class="rt" x="550" y="410">tiene</text>
+<polygon class="rel" points="502,620 550,593 598,620 550,647"/><text class="rt" x="550" y="620">genera</text>
+<polygon class="rel" points="732,540 780,513 828,540 780,567"/><text class="rt" x="780" y="540">programa</text>
+<polygon class="rel" points="952,420 1000,393 1048,420 1000,447"/><text class="rt" x="1000" y="420">asiste</text>
+</g><g id="atributos">
+<ellipse class="att" cx="400" cy="60" rx="42" ry="14"/>
+<text class="k" x="400" y="60">Id juzgado</text>
+<ellipse class="att" cx="400" cy="110" rx="36" ry="14"/>
+<text x="400" y="110">Nombre</text>
+<ellipse class="att" cx="700" cy="95" rx="38" ry="14"/>
+<text x="700" y="95">Alcaldía</text>
+<ellipse class="att" cx="400" cy="215" rx="56" ry="14"/>
+<text class="k" x="400" y="215">Núm. expediente</text>
+<ellipse class="att" cx="395" cy="255" rx="44" ry="14"/>
+<text x="395" y="255">Fecha inicio</text>
+<ellipse class="att" cx="700" cy="215" rx="32" ry="14"/>
+<text x="700" y="215">Estado</text>
+<ellipse class="att" cx="700" cy="255" rx="36" ry="14"/>
+<text x="700" y="255">Materia</text>
+<ellipse class="att" cx="80" cy="215" rx="38" ry="14"/>
+<text class="k" x="80" y="215">Id parte</text>
+<ellipse class="att" cx="180" cy="232" rx="36" ry="14"/>
+<text x="180" y="232">Nombre</text>
+<ellipse class="att" cx="75" cy="390" rx="39" ry="17"/>
+<ellipse class="att" cx="75" cy="390" rx="36" ry="14"/>
+<text x="75" y="390">Teléfono</text>
+<ellipse class="att" cx="165" cy="420" rx="35" ry="17"/>
+<ellipse class="att" cx="165" cy="420" rx="32" ry="14"/>
+<text x="165" y="420">Correo</text>
+<ellipse class="att" cx="290" cy="395" rx="44" ry="14"/>
+<text x="290" y="395">Rol procesal</text>
+<ellipse class="att" cx="935" cy="215" rx="38" ry="14"/>
+<text class="k" x="935" y="215">Cédula</text>
+<ellipse class="att" cx="1050" cy="215" rx="36" ry="14"/>
+<text x="1050" y="215">Nombre</text>
+<ellipse class="att" cx="1000" cy="140" rx="54" ry="14"/>
+<text x="1000" y="140">Especialidad</text>
+<ellipse class="att" cx="800" cy="215" rx="28" ry="14"/>
+<text x="800" y="215">Rol</text>
+<ellipse class="att" cx="400" cy="480" rx="48" ry="14"/>
+<text class="k" x="400" y="480">Id actuación</text>
+<ellipse class="att" cx="410" cy="525" rx="30" ry="14"/>
+<text x="410" y="525">Fecha</text>
+<ellipse class="att" cx="420" cy="570" rx="30" ry="14"/>
+<text x="420" y="570">Tipo</text>
+<ellipse class="att" cx="400" cy="690" rx="44" ry="14"/>
+<text class="k" x="400" y="690">Id término</text>
+<ellipse class="att" cx="410" cy="745" rx="36" ry="14"/>
+<text x="410" y="745">Cumplido</text>
+<ellipse class="att" cx="710" cy="720" rx="62" ry="14"/>
+<text x="710" y="720">Fecha vencimiento</text>
+<ellipse class="att" cx="900" cy="640" rx="48" ry="14"/>
+<text class="k" x="900" y="640">Id audiencia</text>
+<ellipse class="att" cx="990" cy="645" rx="30" ry="14"/>
+<text x="990" y="645">Fecha</text>
+<ellipse class="att" cx="1060" cy="640" rx="28" ry="14"/>
+<text x="1060" y="640">Hora</text>
+<ellipse class="att" cx="1095" cy="540" rx="26" ry="14"/>
+<text x="1095" y="540">Sala</text>
+</g><g id="cardinalidades">
+<text class="card" x="562.0" y="130.0">1</text>
+<text class="card" x="538.0" y="265.0">N</text>
+<text class="card" x="187.0" y="288.0">N</text>
+<text class="card" x="478.0" y="312.0">M</text>
+<text class="card" x="622.0" y="288.0">N</text>
+<text class="card" x="933.0" y="312.0">M</text>
+<text class="card" x="562.0" y="335.0">1</text>
+<text class="card" x="538.0" y="485.0">N</text>
+<text class="card" x="562.0" y="555.0">1</text>
+<text class="card" x="538.0" y="685.0">N</text>
+<text class="card" x="587.7" y="322.0">1</text>
+<text class="card" x="933.0" y="552.0">N</text>
+<text class="card" x="1012.0" y="335.0">1</text>
+<text class="card" x="988.0" y="505.0">N</text>
+</g>
+<text x="570.0" y="801">Rectángulo: entidad · Rombo: relación · Óvalo: atributo (subrayado = llave) · Óvalo doble: atributo multivaluado</text>
+</svg>

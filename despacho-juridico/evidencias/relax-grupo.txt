@@ -8,4 +8,4 @@ parte             29 renglones
 intervencion      30 renglones
 juicio_civil       8 renglones
 juicio_familiar    7 renglones
-escrito /repo/relax/grupo.txt
+escrito /home/claude/despacho-juridico/relax/grupo.txt

@@ -16,4 +16,4 @@ actuacion | 1623 | 0 | 1623
 termino | 818 | 0 | 818
 audiencia | 397 | 0 | 397
 --- carga terminada
---- poblar.sh terminó en 0.40 s
+--- poblar.sh terminó en 0.09 s

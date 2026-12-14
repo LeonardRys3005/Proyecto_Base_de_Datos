@@ -1,6 +1,6 @@
 # Law-firm case management database (PostgreSQL) — Bases de Datos, ESCOM-IPN
 
-[![CI](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/actions/workflows/ci.yml/badge.svg)](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/actions/workflows/ci.yml)
+[![CI](https://github.com/TU_USUARIO/TU_REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/TU_USUARIO/TU_REPO/actions/workflows/ci.yml)
 
 ## Run it (one command)
 

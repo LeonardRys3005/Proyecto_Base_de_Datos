@@ -1,0 +1,116 @@
+erDiagram
+  PARTE ||--o| PERSONA_FISICA : "persona_fisica_parte"
+  PARTE ||--o| PERSONA_MORAL : "persona_moral_parte"
+  JUZGADO ||..o{ ASUNTO : "asunto_juzgado"
+  PARTE ||--o{ TELEFONO_PARTE : "telefono_parte_parte"
+  PARTE ||--o{ CORREO_PARTE : "correo_parte_parte"
+  ASUNTO ||--o| JUICIO_FAMILIAR : "juicio_familiar_asunto"
+  ASUNTO ||--o| JUICIO_CIVIL : "juicio_civil_asunto"
+  ROL ||--o{ PARTICIPACION : "participacion_rol"
+  ASUNTO ||--o{ PARTICIPACION : "participacion_asunto"
+  ABOGADO ||--o{ PARTICIPACION : "participacion_abogado"
+  ASUNTO ||--o{ INTERVENCION : "intervencion_asunto"
+  PARTE ||--o{ INTERVENCION : "intervencion_parte"
+  ASUNTO ||--o{ ACTUACION : "actuacion_asunto"
+  ACTUACION ||--o{ TERMINO : "termino_actuacion"
+  ASUNTO ||..o{ AUDIENCIA : "audiencia_asunto"
+  PARTICIPACION ||..o{ AUDIENCIA : "audiencia_participacion"
+
+  ABOGADO {
+    string cedula PK
+    string nombre
+    string especialidad
+  }
+  ACTUACION {
+    int id_asunto PK, FK
+    int no_actuacion PK
+    date fecha
+    string tipo
+    string descripcion
+  }
+  ASUNTO {
+    int id_asunto PK
+    int id_juzgado FK
+    string num_expediente
+    date fecha_inicio
+    string estado
+    string materia
+  }
+  AUDIENCIA {
+    int id_audiencia PK
+    int id_asunto FK
+    string cedula FK
+    int id_rol FK
+    date fecha
+    time hora
+    string sala
+    string resultado
+  }
+  CORREO_PARTE {
+    int id_parte PK, FK
+    string correo PK
+  }
+  INTERVENCION {
+    int id_asunto PK, FK
+    int id_parte PK, FK
+    string rol_procesal
+    boolean es_cliente
+  }
+  JUICIO_CIVIL {
+    int id_asunto PK, FK
+    string materia FK
+    string tipo_accion
+    decimal monto_reclamado
+  }
+  JUICIO_FAMILIAR {
+    int id_asunto PK, FK
+    string materia FK
+    string tipo_tramite
+    boolean hay_menores
+  }
+  JUZGADO {
+    int id_juzgado PK
+    string nombre
+    string alcaldia
+    string domicilio
+  }
+  PARTE {
+    int id_parte PK
+    string tipo_persona
+    string nombre_razon_social
+    string calle_numero
+    string colonia
+    string codigo_postal
+  }
+  PARTICIPACION {
+    int id_asunto PK, FK
+    string cedula PK, FK
+    int id_rol PK, FK
+  }
+  PERSONA_FISICA {
+    int id_parte PK, FK
+    string tipo_persona FK
+    string curp
+    date fecha_nacimiento
+  }
+  PERSONA_MORAL {
+    int id_parte PK, FK
+    string tipo_persona FK
+    string rfc
+    string representante_legal
+  }
+  ROL {
+    int id_rol PK
+    string nombre_rol
+  }
+  TELEFONO_PARTE {
+    int id_parte PK, FK
+    string telefono PK
+  }
+  TERMINO {
+    int id_asunto PK, FK
+    int no_actuacion PK, FK
+    int no_termino PK
+    date fecha_vencimiento
+    boolean cumplido
+  }
