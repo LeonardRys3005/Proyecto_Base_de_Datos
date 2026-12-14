@@ -31,8 +31,8 @@ psql:tests/08-rendimiento.sql:7: NOTICE:  table "consulta_expediente" does not e
                      Buffers: shared hit=1471
  Planning:
    Buffers: shared hit=9
- Planning Time: 0.124 ms
- Execution Time: 19.561 ms
+ Planning Time: 0.140 ms
+ Execution Time: 25.662 ms
 (23 rows)
 
 
@@ -56,8 +56,8 @@ psql:tests/08-rendimiento.sql:7: NOTICE:  table "consulta_expediente" does not e
                Buffers: shared hit=2 read=4
  Planning:
    Buffers: shared hit=8 read=1
- Planning Time: 0.192 ms
- Execution Time: 0.354 ms
+ Planning Time: 0.334 ms
+ Execution Time: 0.340 ms
 (19 rows)
 
 
@@ -75,7 +75,7 @@ psql:tests/08-rendimiento.sql:7: NOTICE:  table "consulta_expediente" does not e
                ->  Parallel Seq Scan on consulta_expediente (actual rows=100000 loops=2)
                      Filter: (momento >= '2024-01-01 00:00:00'::timestamp without time zone)
                      Buffers: shared hit=1471
- Planning Time: 0.040 ms
- Execution Time: 18.030 ms
+ Planning Time: 0.034 ms
+ Execution Time: 24.529 ms
 (13 rows)
 

@@ -26,5 +26,5 @@ actuacion | 1623 | 1623 | 0
 termino | 818 | 818 | 0
 audiencia | 397 | 397 | 0
 --- carga terminada
---- poblar.sh terminó en 0.19 s
+--- poblar.sh terminó en 0.54 s
 == Base despacho lista
