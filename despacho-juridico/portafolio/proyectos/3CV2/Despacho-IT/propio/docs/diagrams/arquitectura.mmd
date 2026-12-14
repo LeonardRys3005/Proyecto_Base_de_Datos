@@ -1,0 +1,29 @@
+%%{init: {'theme':'neutral', 'flowchart': {'nodeSpacing': 40, 'rankSpacing': 55}}}%%
+flowchart TB
+  U["Persona usuaria<br/>(navegador)"]
+  NG["ngrok<br/>túnel HTTPS público<br/>(opcional: --profile publico)"]
+  GA["GitHub Actions<br/>docker compose run pruebas<br/>insignia en el README"]
+
+  subgraph HOST["Tu computadora: docker compose up"]
+    A["servicio web<br/>Flask + gunicorn :8000<br/>HTTP Basic + CSRF"]
+    subgraph BD["servicio db: PostgreSQL 16"]
+      direction LR
+      P["3 procedimientos<br/>SECURITY DEFINER"]
+      V["4 vistas"]
+      T[("16 tablas + bitácora<br/>4 disparadores")]
+    end
+    PR["servicio pruebas (una vez)<br/>recrear-base.sh: migraciones 001 a 006<br/>poblar.sh con COPY, pruebas 01 a 09"]
+    CSV[("db/seed/datos/*.csv<br/>datos sintéticos")]
+    VOL[("volumen pgdata")]
+  end
+
+  U -->|"HTTPS"| NG
+  U -.->|"http://localhost:8000"| A
+  NG -->|"http :8000"| A
+  A -->|"rol despacho_app:<br/>SELECT y CALL"| BD
+  P --> T
+  V --> T
+  PR -->|"rol despacho_admin:<br/>migra y prueba"| BD
+  CSV -->|"\copy con despacho_app"| PR
+  BD --- VOL
+  GA -.->|"misma imagen"| PR

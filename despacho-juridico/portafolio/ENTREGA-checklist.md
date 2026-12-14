@@ -1,35 +1,32 @@
-# Qué se sube y cómo (lista para seguir en orden)
+# Qué se sube y cómo
 
-## A. Antes de armar el PR (lo que solo puedes hacer tú)
-1. En tu máquina: `docker compose run --build --rm pruebas` debe terminar con `TODO BIEN`. Si falla, pégame el mensaje.
-2. Subir esta carpeta a tu propio repositorio (`USUARIO/REPO`), cambiar `TU_USUARIO/TU_REPO` en la insignia del README, esperar el check verde de Actions y crear la etiqueta: `git tag v1.0-final && git push --tags`.
-3. Levantar con `docker compose --profile publico up --build` (token de ngrok en `.env`, **cambia `WEB_PASSWORD`**), abrir la URL desde el celular con datos móviles, registrar un asunto de prueba y verificarlo con un `SELECT` por su clave. Tomar las 5 capturas finales (lista en la ficha, §5). Después apaga el túnel.
-4. Fork de `gabrielhuav/Data_Warehouse_IJCOPI`: copiar `asignado/mejoras/` (p. ej. a `warehouse/mejoras/`), hacer commit y etiqueta, ejecutar los 3 scripts en tu pgAdmin y capturar cada uno. Poner el enlace en la ficha asignada.
-5. Capturas legibles por parcial en `evidencias-capturas/parcial1|2|3/` con un pie que diga qué comprueba cada una. Sin credenciales, tokens ni cadenas de conexión a la vista.
-6. Llenar todos los `[COMPLETAR]` y `GRUPO`/`EQUIPO`/`USUARIO`/`REPO` (busca con `grep -rn "COMPLETAR\|GRUPO\|USUARIO" portafolio/`).
+La estructura sigue la plantilla del profesor (`plantillas/` del repositorio grupal): `README.md` del equipo + `propio/README.md` + `principal/README.md`, con imágenes en `docs/img/parcial-N/`. Los README están en inglés porque la plantilla lo está.
 
-## B. Qué va dentro del PR
-Fork de `gabrielhuav/DB-Coursework-2027-1` → rama de entrega (p. ej. `entrega-GRUPO-EQUIPO`) con **solo**:
-```
-proyectos/GRUPO/EQUIPO/
-  README.md                       (portada, ya hecha)
-  ficha-proyecto-propio.md        (ya hecha)
-  ficha-proyecto-asignado.md      (ya hecha)
-  img/                            (ER .drawio/.svg, relacional .png/.mmd, arquitectura .png/.mmd)
-  evidencias-capturas/parcial1/ parcial2/ parcial3/    (tus capturas)
-```
-Usa la plantilla del portafolio que publicó el profesor (si su estructura difiere, adapta los nombres) y mira el ejemplo del repositorio de Android. El código completo vive en tu repositorio y se enlaza con la etiqueta `v1.0-final`; no lo copies al repo grupal salvo que te lo pidan.
+## 1. Antes de armar el PR
+1. En tu máquina: `docker compose run --build --rm pruebas` → `TODO BIEN: 23 pasos sin errores`.
+2. Sube el proyecto a tu repositorio, crea la etiqueta `v1.0-final` y publica GitHub Pages (Settings → Pages → `main` + `/docs`).
+3. ngrok: levanta con `--profile publico`, prueba desde el celular y toma las capturas.
+4. Fork del almacén: copia `principal/docs/mejoras/` a `warehouse/mejoras/`, abre los 3 issues (`principal/docs/issues-propuestas.md`), haz commit por mejora, etiqueta `v1.0-mejoras`, ejecuta los scripts y captura.
 
-## C. El Pull Request
-- De la rama de tu fork hacia `main` de `gabrielhuav/DB-Coursework-2027-1`. **Uno solo** por equipo.
-- Título y descripción **en inglés**: están listos en `PULL_REQUEST.md`.
-- Revisa *Files changed*, atiende comentarios en la misma rama.
+## 2. Capturas (nombres exactos que usa la plantilla)
+`propio/docs/img/parcial-1/`: `04-landing-publica.png` (01-03 ya están generadas desde tus diagramas).
+`propio/docs/img/parcial-2/`: `01-app-entrada.png`, `02-app-registro.png`, `03-backend-sgbd.png`, `04-select-registro.png` (el diagrama `architecture.png` ya está).
+`propio/docs/img/parcial-3/`: `01-inicio.png` (panel `/`), `02-registro.png`, `03-consulta.png` (`/asuntos` filtrado), `04-reporte.png` (detalle de un expediente), `05-validacion.png` (CURP inválida rechazada), `miniatura-video.png`.
+`principal/docs/img/parcial-1/`: `01-articulo-original.png`, `02-repositorio-revision.png`, `03-carpeta-descargada.png`, `04-fuente-datos-esquema.png`.
+`principal/docs/img/parcial-2/`: `01-articulo-actualizado.png`, `clon-LeonardRys3005.png`, `consulta-01.png`, `consulta-02.png`, `consulta-03.png`, `modelo-o-normalizacion.png`.
+`principal/docs/img/parcial-3/`: `mejora-01.png`, `mejora-02.png`, `mejora-03.png`, `miniatura-video.png`.
+Sin contraseñas, tokens ni cadenas de conexión a la vista.
 
-## D. Classroom
-Pega la **URL del PR** en tu entrega personal de Classroom (cada integrante, aunque sea la misma liga).
+## 3. Llenar los marcadores
+Ya están llenos tus datos básicos. Quedan `TEAM_PR_URL` y los `FILL_IN...` (video, issues, commits, artículo). La carpeta ya es `proyectos/3CV2/Despacho-IT`.
+Comprueba: `python verificar-portafolio.py proyectos/<grupo>/<equipo>` (no debe dar ERROR; los avisos son lo que falta).
 
-## E. Después del merge
-Comprobar que dice **Merged** y que desde `main` abren las dos fichas, los enlaces de los tres parciales y los videos.
+## 4. Rama y Pull Request
+Fork de `gabrielhuav/DB-Coursework-2027-1` → rama `entrega-<grupo>-<equipo>` → copia la carpeta (o usa `armar-rama-entrega.ps1`) → **un solo PR** hacia `main`, título y descripción de `PULL_REQUEST.md` (inglés). Revisa *Files changed*.
+Pega la URL del PR en `TEAM_PR_URL` del README del equipo y en Classroom (cada integrante).
 
-## F. Pendiente por tu decisión: el video
-YouTube, cualquier persona con el enlace, ≤15 min por proyecto. Agrega el enlace y las marcas de tiempo en el README y en el PR.
+## 5. Después
+Tras el merge: verifica **Merged** y que abren las fichas, los enlaces de los tres parciales y el video (con marcas de tiempo `?t=segundos`).
+
+## Nota sobre IA
+La plantilla pide «Disclose any use of generative AI tools in the README». Tú me indicaste omitirla porque el profesor dijo que era un error; si esa indicación aplica a esta plantilla nueva, déjala fuera. Si tienes duda, confírmalo con él: es tu decisión.
