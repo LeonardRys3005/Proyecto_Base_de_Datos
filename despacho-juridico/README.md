@@ -54,4 +54,4 @@ APP_DB_PASSWORD=... WEB_PASSWORD=... python3 app/app.py
 
 ## Pending items for the author
 
-See `PENDIENTES.md`.
+https://youtu.be/rR3nHCo7K6k 
