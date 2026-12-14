@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Despacho jurídico · Base de datos de asuntos</title>
+<meta name="description" content="Base de datos PostgreSQL para el control de asuntos civiles y familiares de un despacho jurídico de la CDMX. Proyecto de Bases de Datos, ESCOM-IPN.">
+<style>
+  :root{--bg:#fafaf7;--fg:#1c1c1a;--muted:#5d5d57;--card:#fff;--line:#dcdcd4;--accent:#1f4e79;--accent-fg:#fff}
+  @media (prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecece6;--muted:#a3a39a;--card:#1f1f1c;--line:#35352f;--accent:#8ab4e0;--accent-fg:#101010}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:980px;margin:0 auto;padding:0 16px}
+  header{padding:48px 0 24px;border-bottom:1px solid var(--line)}
+  h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 8px}
+  h2{font-size:1.4rem;margin:0 0 12px}
+  h3{font-size:1.05rem;margin:0 0 6px}
+  .lead{color:var(--muted);font-size:1.1rem;max-width:62ch;margin:0}
+  .meta{color:var(--muted);font-size:.9rem;margin-top:12px}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  nav a,.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:var(--fg);text-decoration:none;background:var(--card);font-size:.95rem}
+  nav a:hover,.btn:hover{border-color:var(--accent)}
+  .btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+  section{padding:32px 0;border-bottom:1px solid var(--line)}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .card p{margin:0;color:var(--muted)}
+  figure{margin:0 0 28px}
+  figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+  figcaption{color:var(--muted);font-size:.92rem;margin-top:8px}
+  .scroll{overflow-x:auto}
+  .scroll img{max-width:none;width:2600px}
+  table{border-collapse:collapse;width:100%;font-size:.95rem}
+  th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+  code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:.9em}
+  footer{padding:24px 0 48px;color:var(--muted);font-size:.9rem}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Control de asuntos de un despacho jurídico</h1>
+    <p class="lead">Base de datos relacional en PostgreSQL para que un despacho pequeño de materia civil y familiar en la Ciudad de México lleve sus expedientes, términos y audiencias sin perder fechas.</p>
+    <p class="meta">Bases de Datos · Escuela Superior de Cómputo, IPN · Autor: <strong>Leonardo Joel Reyes González</strong> · Grupo <strong>3CV2</strong></p>
+    <nav>
+      <a href="#problema">Problema</a>
+      <a href="#diagramas">Diagramas</a>
+      <a href="#sistema">Sistema</a>
+      <a href="#repositorio">Repositorio</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="problema">
+  <h2>El problema</h2>
+  <p>Un despacho pequeño suele llevar sus asuntos en hojas de cálculo y cuadernos. Eso provoca tres fallas frecuentes:</p>
+  <div class="grid">
+    <div class="card"><h3>Términos que vencen</h3><p>Una actuación abre un plazo y nadie lo ve a tiempo. La base calcula la fecha de vencimiento y lista los términos pendientes.</p></div>
+    <div class="card"><h3>Audiencias en día inhábil</h3><p>Se programan audiencias en fechas en que el juzgado no labora. La base rechaza esas fechas y ofrece una agenda consolidada de audiencias.</p></div>
+    <div class="card"><h3>Nadie sabe quién lleva qué</h3><p>No hay un registro único de partes, abogados y su papel en cada asunto. La base lo guarda con integridad referencial.</p></div>
+  </div>
+  <p style="margin-top:16px"><strong>A quién sirve:</strong> a las personas abogadas y a quien coordina el despacho. <strong>Alcance:</strong> juzgados, abogados, partes (personas físicas y morales), asuntos (juicio civil o familiar), actuaciones, términos y audiencias. No incluye honorarios ni documentos digitalizados.</p>
+  <p><strong>Datos:</strong> sintéticos (260 asuntos, 400 partes, 1,623 actuaciones, 397 audiencias). Un expediente real contiene datos personales y secreto profesional, y no existe un conjunto abierto a nivel expediente.</p>
+</section>
+
+<section id="diagramas">
+  <h2>Diagramas</h2>
+  <figure>
+    <a href="img/er-chen.svg"><img src="img/er-chen.svg" alt="Diagrama entidad-relación del despacho jurídico, notación de Chen"></a>
+    <figcaption><strong>Modelo entidad-relación (ER).</strong> Notación de Chen. Abrir la imagen para verla completa. Editable: <a href="img/er-chen.drawio">er-chen.drawio</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="img/eer-chen.svg"><img src="img/eer-chen.svg" alt="Diagrama entidad-relación extendido con las especializaciones de Parte y de Asunto"></a>
+    <figcaption><strong>Modelo entidad-relación extendido (EER).</strong> Parte se especializa en persona física y persona moral; Asunto, en juicio civil y juicio familiar. Editable: <a href="img/eer-chen.drawio">eer-chen.drawio</a>. Versión en pata de gallo: <a href="img/eer-crows-feet.png">PNG</a>.</figcaption>
+  </figure>
+  <figure>
+    <div class="scroll"><a href="img/relacional.png"><img src="img/relacional.png" alt="Modelo relacional con tablas, claves primarias y foráneas"></a></div>
+    <figcaption><strong>Modelo relacional.</strong> Es ancho: desplázalo hacia los lados o <a href="img/relacional.png">ábrelo a tamaño completo</a>. Fuente editable: <a href="img/relacional.mmd">relacional.mmd</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="img/arquitectura.png"><img src="img/arquitectura.png" alt="Diagrama de arquitectura: navegador, túnel ngrok, aplicación web Flask y PostgreSQL"></a>
+    <figcaption><strong>Arquitectura de despliegue.</strong> Navegador → túnel ngrok → aplicación Flask → PostgreSQL 16. La base queda en la red privada de Docker.</figcaption>
+  </figure>
+</section>
+
+<section id="sistema">
+  <h2>Qué incluye el sistema</h2>
+  <table>
+    <tr><th>Elemento</th><th>Detalle</th></tr>
+    <tr><td>Esquema</td><td>17 tablas con claves, restricciones de dominio y referenciales.</td></tr>
+    <tr><td>Reglas</td><td>4 disparadores (cálculo de términos, audiencias en día hábil, bitácora, total de actuaciones) y 3 procedimientos almacenados.</td></tr>
+    <tr><td>Vistas y permisos</td><td>4 vistas y 3 roles con privilegios mínimos.</td></tr>
+    <tr><td>Aplicación web</td><td>Flask: lista y detalle de asuntos, formulario de registro, actuaciones y cierre de asunto.</td></tr>
+    <tr><td>Pruebas</td><td>Un solo comando ejecuta 23 pasos y verifica todo.</td></tr>
+  </table>
+  <p style="margin-top:16px"><a class="btn primary" href="#repositorio">Ver el código y cómo ejecutarlo</a></p>
+</section>
+
+<section id="repositorio">
+  <h2>Repositorio y cómo ejecutarlo</h2>
+  <p>Código, scripts SQL, pruebas y documentación:</p>
+  <p><a class="btn primary" id="repo-link" href="https://github.com/LeonardRys3005/Proyecto_Base_de_Datos">Repositorio en GitHub</a></p>
+  <pre class="card" style="overflow-x:auto"><code>git clone https://github.com/LeonardRys3005/Proyecto_Base_de_Datos
+cd Proyecto_Base_de_Datos
+cp .env.example .env
+docker compose run --build --rm pruebas   # debe terminar con "TODO BIEN"
+docker compose up --build                 # http://localhost:8000</code></pre>
+  <p class="meta">Los datos y las credenciales de ejemplo son de prueba.</p>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Proyecto de Bases de Datos 2027-1 · ESCOM-IPN · Todos los datos son sintéticos.</div>
+</footer>
+
+<script>
+// En GitHub Pages (usuario.github.io/repo) el enlace al repositorio se calcula solo.
+(function(){
+  try{
+    var h=location.hostname, p=location.pathname.split('/').filter(Boolean);
+    if(/\.github\.io$/.test(h) && p.length){
+      var url='https://github.com/'+h.split('.')[0]+'/'+p[0];
+      document.getElementById('repo-link').href=url;
+      document.querySelector('pre code').textContent=
+        document.querySelector('pre code').textContent.replace('https://github.com/LeonardRys3005/Proyecto_Base_de_Datos',url).replace('cd Proyecto_Base_de_Datos','cd '+p[0]);
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
