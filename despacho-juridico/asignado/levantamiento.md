@@ -6,7 +6,7 @@
 ## 1. Datos del proyecto
 - Proyecto: Almacén dimensional de consumo de agua de la CDMX (datos abiertos de SACMEX)
 - Repositorio original: https://github.com/gabrielhuav/Data_Warehouse_IJCOPI
-- Dirección de mi fork: **[COMPLETAR: https://github.com/TU_USUARIO/Data_Warehouse_IJCOPI]**
+- Dirección de mi fork: **[COMPLETAR: https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI]**
 - Confirmación (commit) con la que lo puse en funcionamiento: **[COMPLETAR: salida de `git rev-parse HEAD`]**
 - Artículo de referencia: Velázquez Arrieta et al. (en prensa)
 
@@ -20,7 +20,7 @@
 1. Hice fork en GitHub del repositorio original.
 2. Clonar el fork (en una carpeta DISTINTA a la del repositorio del equipo):
    ```
-   git clone https://github.com/TU_USUARIO/Data_Warehouse_IJCOPI.git
+   git clone https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI.git
    cd Data_Warehouse_IJCOPI
    git rev-parse HEAD
    ```
