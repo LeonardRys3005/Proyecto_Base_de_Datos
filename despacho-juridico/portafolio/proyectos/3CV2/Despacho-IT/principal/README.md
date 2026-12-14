@@ -1,6 +1,6 @@
 # Assigned project · CDMX water-consumption data warehouse
 
-<!-- Replace LeonardRys3005, Proyecto_Base_De_Datos and every FILL IN before submitting. -->
+<!-- Replace LeonardRys3005, Proyecto_Base_de_Datos and every FILL IN before submitting. -->
 
 Dimensional (star schema) data warehouse of water consumption by neighborhood and climate in Mexico City, from the repository `gabrielhuav/Data_Warehouse_IJCOPI` and the manuscript "Agua · manuscrito v3 con grafo".
 
@@ -10,14 +10,14 @@ Dimensional (star schema) data warehouse of water consumption by neighborhood an
 - **Setup.**
   ```bash
   git clone https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI && cd Data_Warehouse_IJCOPI
-  git checkout v1.0-mejoras          # the revision submitted
+  git checkout b7ca7c73abbb60805320920d38dc73883f05c868   # the submitted revision (commit with the three improvements)
   # start the warehouse as the repository's README explains (Docker), then:
   cd warehouse/mejoras
   ./ejecutar-mejoras.sh data_warehouse     # works on a COPY of the database; output in salida.txt
   ```
   Each script can also be run alone: `psql -d <db> -v dbname=<db> -v lectura_pass=<password> -f m1-restricciones-dominio.sql` (same for `m2` and `m3`). The password is a placeholder you choose; it is not stored in the repository.
-- **Submitted revision.** [Fork at the submitted tag](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/tree/v1.0-mejoras) (upstream revision: FILL_IN commit of `gabrielhuav/Data_Warehouse_IJCOPI` you used).
-- **Public demo.** [GitHub Pages](FILL_IN_FORK_PAGES_URL) (static article and site of the repository). Features that need the DBMS (the SQL queries and improvements) are reproduced with the commands above; they do not run on GitHub Pages.
+- **Submitted revision.** [Fork at the submitted tag](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/tree/b7ca7c73abbb60805320920d38dc73883f05c868) (upstream revision: [`a37e5ac`](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI/commit/a37e5ac6d3945914dfb94f504556737cb94c62b7) of `gabrielhuav/Data_Warehouse_IJCOPI`).
+- **Public demo.** [GitHub Pages](https://leonardrys3005.github.io/Data_Warehouse_IJCOPI/ijcopi/mapa-zm.html?ind=m_litros) (interactive water-consumption map of the repository's site). The SQL queries and the three improvements need the DBMS and do not run on GitHub Pages: reproduce them with the commands above.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -28,9 +28,10 @@ Dimensional (star schema) data warehouse of water consumption by neighborhood an
 
 ## Partial 1
 
-- **Download.** [Original repository](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI) and the [commit or tag you downloaded](FILL_IN_UPSTREAM_REVISION_URL). [Fork](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI).
-- **Original reading.** [Original article](FILL_IN_ARTICLE_URL). Title: FILL_IN. Authors: FILL_IN. DOI/source: FILL_IN. APA 7 citation: FILL_IN. Problem: integrate open data on water consumption by neighborhood and on climate into a warehouse to analyze consumption by borough, neighborhood and period. Data: 70,886 consumption facts and 181 climate facts, 1,553 neighborhoods, 4 development indexes, January–June 2019; the borough totals reproduce the article's Table 3 ([comparison](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/asignado/README.md)). Model: star schema (`fact_consumo_agua`, `fact_clima`; dimensions `dim_tiempo`, `dim_ubicacion`, `dim_indice_des`). Result: FILL_IN what the article reports.
-- **Reconstructed model.** [Warehouse schema and normal forms](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/normalizacion/almacen-y-formas-normales.md) and [data survey](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/asignado/levantamiento.md).
+- **Download.** [Original repository](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI) and the [commit you downloaded](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI/commit/a37e5ac6d3945914dfb94f504556737cb94c62b7). [Fork](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI).
+- **Original reading.** [Original article (base manuscript v0)](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI/blob/main/paper/ijcopi/dw_agua_IJCOPI_v0_base.docx). Title: *Territorial Information Retrieval from Heterogeneous Open Data through the Construction of a Data Warehouse for Water Management in Mexico City*. Authors: Eduardo Uriel Velázquez Arrieta, Omar Fernando Pulido Morales, Emilio García López, Clara Aide Hernández Martínez and Gabriel Hurtado Avilés (ESCOM-IPN). Source: conference version presented at ICOKG 2026 (in press; no DOI available). APA 7: Velázquez Arrieta, E. U., Pulido Morales, O. F., García López, E., Hernández Martínez, C. A., & Hurtado Avilés, G. (in press). *Territorial information retrieval from heterogeneous open data through the construction of a data warehouse for water management in Mexico City*. ICOKG 2026. Problem: the open water-consumption data of Mexico City's utility (SACMEX) is scattered and cannot be queried by territory, so the paper builds a data warehouse to retrieve it by borough and neighbourhood. Data: 70,886 consolidated consumption records, 1,553 neighbourhoods, first semester of 2019. Model: an ETL process into a star schema, an RDF knowledge graph generated with an R2RML mapping, and a static deployment on GitHub Pages. Result: the boroughs of Cuauhtémoc and Miguel Hidalgo lead the total consumption (Table 3 of the paper) and the borough totals are reproduced by the warehouse ([comparison](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/asignado/README.md)).
+- **Practice 1 readings.** [Reading list with APA 7 citations](docs/lecturas-practica-1.md).
+- **Reconstructed model.** [Warehouse schema and normal forms](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/normalizacion/almacen-y-formas-normales.md) and [data survey](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/asignado/levantamiento.md).
 
 ### Evidence for Partial 1
 
@@ -43,11 +44,15 @@ Dimensional (star schema) data warehouse of water consumption by neighborhood an
 
 ## Partial 2
 
-- **Updated article.** [Updated manuscript "Agua · manuscrito v3 con grafo"](FILL_IN_MANUSCRIPT_URL), cited in APA 7: FILL_IN. Corresponding code and data revision: FILL_IN. Comparison with the Partial 1 reading (problem, data, method, result): FILL_IN. The current warehouse includes `dim_ubicacion_adyacencia` and the view `v_ubicacion_geom` (neighborhood adjacency, the "graph"); confirm which parts are new compared with your first reading.
+- **Updated article.** [Updated manuscript "Agua · manuscrito v3 con grafo"](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI/blob/main/paper/ijcopi/dw_agua_IJCOPI_v3_grafo.docx). APA 7: Hurtado Avilés, G., Velázquez Arrieta, E. U., Pulido Morales, O. F., García López, E., Hernández Martínez, C. A., & Zagal Flores, R. E. (2026). *Territorial information retrieval from heterogeneous open data: Extending a water data warehouse from Mexico City to its metropolitan area* [Unpublished manuscript]. Escuela Superior de Cómputo, Instituto Politécnico Nacional. Corresponding code and data revision: [repository commit](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI/commit/a37e5ac6d3945914dfb94f504556737cb94c62b7) (`paper/ijcopi/dw_agua_IJCOPI_v3_grafo.docx`). Comparison with the Partial 1 reading: see below.
+  - **Problem.** The first paper asked how to make the open water data of Mexico City searchable by territory. Version 3 keeps that, but adds two questions: how much of the city's water the billed volumes really represent, and what happens when the warehouse grows from the city to its whole metropolitan area.
+  - **Data.** Same 70,886 consumption records, now compared against the 2020 Census population. For the metropolitan extension the paper integrates 62 verified files into a warehouse of 2.79 million rows and 45 tables, covering 63 municipalities (16 boroughs, 45 in the State of Mexico and 2 in Hidalgo).
+  - **Method.** The ETL, the star schema and the R2RML graph are still there. New in v3: a per-inhabitant analysis (Section 5.3), a sensitivity analysis of the atypical-consumption score (5.5 and 5.6), a municipal dimension shared with the original facts, and a metropolitan knowledge graph with neighbourhood adjacency as graph traversal.
+  - **Result.** The ranking changes when it is per inhabitant: Benito Juárez goes from third to first with 126.5 litres per person per day, and Gustavo A. Madero from fourth to tenth. The atypical-consumption score finds 82 % of injected spikes but only 2 % of drops, and on the real data none of the 15 neighbourhoods it lists is below its borough mean. 29 neighbourhoods have no billed volume at all in the semester.
 - **Local clones.** One screenshot per team member, identified with the GitHub username (one-person team).
-- **Relational algebra and SQL.** [Three queries](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/asignado/consultas-asignado.md): question, algebraic expression, operator tree, runnable SQL and results from the database set up locally; checked in RelaX ([group and expressions](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/asignado/relax)).
-- **Relational model or normalization.** [Normalization analysis](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/normalizacion/almacen-y-formas-normales.md): `dim_tiempo` is in 2NF with the transitive dependency `mes → bimestre` kept on purpose (it lets queries group by bimester without calculation); `dim_ubicacion` does not satisfy `colonia → alcaldía` because 54 neighborhood names appear in more than one borough, so the key is `id_ubicacion`; fact tables keep their foreign keys (0 orphan facts).
-- **Proposed improvements.** [Issues](FILL_IN_ISSUES_URL) (texts ready to paste in [`docs/issues-propuestas.md`](docs/issues-propuestas.md)): each states the limitation, the proposed change and how it will be verified.
+- **Relational algebra and SQL.** [Three queries](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/asignado/consultas-asignado.md): question, algebraic expression, operator tree, runnable SQL and results from the database set up locally; checked in RelaX ([group and expressions](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/asignado/relax)).
+- **Relational model or normalization.** [Normalization analysis](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/normalizacion/almacen-y-formas-normales.md): `dim_tiempo` is in 2NF with the transitive dependency `mes → bimestre` kept on purpose (it lets queries group by bimester without calculation); `dim_ubicacion` does not satisfy `colonia → alcaldía` because 54 neighborhood names appear in more than one borough, so the key is `id_ubicacion`; fact tables keep their foreign keys (0 orphan facts).
+- **Proposed improvements.** [Issues](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/issues) (texts ready to paste in [`docs/issues-propuestas.md`](docs/issues-propuestas.md)): each states the limitation, the proposed change and how it will be verified.
 
 ### Evidence for Partial 2
 
@@ -60,21 +65,20 @@ Dimensional (star schema) data warehouse of water consumption by neighborhood an
 
 ## Partial 3
 
-- **Implementation.** Three improvements built on the Partial 2 proposals ([details and before/after tables](docs/mejoras.md)): M1 domain constraints, M2 single-grain view, M3 read-only role. Scripts: [`docs/mejoras/`](docs/mejoras/) (copy in the fork at `warehouse/mejoras/`, tag `v1.0-mejoras`).
+- **Implementation.** Three improvements built on the Partial 2 proposals ([details and before/after tables](docs/mejoras.md)): M1 domain constraints, M2 single-grain view, M3 read-only role. Scripts: [`docs/mejoras/`](docs/mejoras/) (copy in the fork at `warehouse/mejoras/`, commit `b7ca7c7`).
 - **Verification.** Same warehouse data before and after each change (70,886 facts). Recorded output: [`salida.txt`](docs/mejoras/salida.txt). Reproduce with `./ejecutar-mejoras.sh data_warehouse`.
-- **Final models.** The schema did not change: the improvements add constraints, one view and one role. Editable and exported models: the [normalization analysis](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/normalizacion/almacen-y-formas-normales.md) maps to the implemented schema; the view `v_consumo_colonia_bimestre` is defined in [`m2-vista-grano-colonia.sql`](docs/mejoras/m2-vista-grano-colonia.sql).
-- **Demo.** [Submitted revision](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/tree/v1.0-mejoras), [complete project demo on YouTube](FILL_IN_YOUTUBE_URL?t=FILL_IN_SECONDS) (same video as the original project; this demo starts at FILL_IN mm:ss), and [analytical queries](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/blob/v1.0-final/asignado/analiticas) (RANK, LAG and ROW_NUMBER window functions; the borough totals agree with the article's Table 3).
-- **Completed extras.** FILL_IN or "none".
+- **Final models.** The schema did not change: the improvements add constraints, one view and one role. Editable and exported models: the [normalization analysis](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/normalizacion/almacen-y-formas-normales.md) maps to the implemented schema; the view `v_consumo_colonia_bimestre` is defined in [`m2-vista-grano-colonia.sql`](docs/mejoras/m2-vista-grano-colonia.sql).
+- **Demo.** [Submitted revision](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/tree/b7ca7c73abbb60805320920d38dc73883f05c868), [complete project demo on YouTube](FILL_IN_YOUTUBE_URL?t=FILL_IN_SECONDS) (same video as the original project; this demo starts at FILL_IN mm:ss), and [analytical queries](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/blob/v1.0-final/asignado/analiticas) (RANK, LAG and ROW_NUMBER window functions; the borough totals agree with the article's Table 3).
+- **Completed extras.** None (no SQL injection lab or data cube report for this project).
 
 ### Evidence for Partial 3
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| [M1 · Domain constraints (issue)](FILL_IN_ISSUE_M1_URL) | [Commit or pull request](FILL_IN_COMMIT_M1_URL) · [`m1-restricciones-dominio.sql`](docs/mejoras/m1-restricciones-dominio.sql) | [Result](docs/img/parcial-3/mejora-01.png) | Before: a fact with consumption −999 and a date with month 13 are accepted. After: both are rejected by `ck_consumo_no_negativo` and `ck_bimestre`; 70,886 facts unchanged. |
-| [M2 · Single-grain view (issue)](FILL_IN_ISSUE_M2_URL) | [Commit or pull request](FILL_IN_COMMIT_M2_URL) · [`m2-vista-grano-colonia.sql`](docs/mejoras/m2-vista-grano-colonia.sql) | [Result](docs/img/parcial-3/mejora-02.png) | Before: 70,886 rows for 10,641 (date, neighborhood, index) combinations. After: the view has 10,641 rows; the total consumption is identical (120,357,145.33). In bimester 1, 23,266 fact rows cover 1,553 neighborhoods. |
-| [M3 · Read-only role (issue)](FILL_IN_ISSUE_M3_URL) | [Commit or pull request](FILL_IN_COMMIT_M3_URL) · [`m3-rol-solo-lectura.sql`](docs/mejoras/m3-rol-solo-lectura.sql) | [Result](docs/img/parcial-3/mejora-03.png) | Before: the owner role can `DELETE`. After: `dw_lectura` can `SELECT` (70,886 facts) and gets `permission denied` on `DELETE`, `UPDATE` and `INSERT`. |
+| [M1 · Domain constraints (issue)](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/issues/1) | [Commit or pull request](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/commit/b7ca7c73abbb60805320920d38dc73883f05c868) · [`m1-restricciones-dominio.sql`](docs/mejoras/m1-restricciones-dominio.sql) | [Result](docs/img/parcial-3/mejora-01.png) | Before: a fact with consumption −999 and a date with month 13 are accepted. After: both are rejected by `ck_consumo_no_negativo` and `ck_bimestre`; 70,886 facts unchanged. |
+| [M2 · Single-grain view (issue)](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/issues/2) | [Commit or pull request](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/commit/b7ca7c73abbb60805320920d38dc73883f05c868) · [`m2-vista-grano-colonia.sql`](docs/mejoras/m2-vista-grano-colonia.sql) | [Result](docs/img/parcial-3/mejora-02.png) | Before: 70,886 rows for 10,641 (date, neighborhood, index) combinations. After: the view has 10,641 rows; the total consumption is identical (120,357,145.33). In bimester 1, 23,266 fact rows cover 1,553 neighborhoods. |
+| [M3 · Read-only role (issue)](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/issues/3) | [Commit or pull request](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/commit/b7ca7c73abbb60805320920d38dc73883f05c868) · [`m3-rol-solo-lectura.sql`](docs/mejoras/m3-rol-solo-lectura.sql) | [Result](docs/img/parcial-3/mejora-03.png) | Before: the owner role can `DELETE`. After: `dw_lectura` can `SELECT` (70,886 facts) and gets `permission denied` on `DELETE`, `UPDATE` and `INSERT`. |
 
-[Automated checks](FILL_IN_CHECKS_URL_OR_REMOVE).
 
 ## Contributions and credits
 
@@ -82,4 +86,4 @@ Dimensional (star schema) data warehouse of water consumption by neighborhood an
 | --- | --- | --- |
 | Leonardo Joel Reyes González | One-person team: reading of the article, warehouse survey, relational algebra and normalization (Partial 2), three implemented improvements (Partial 3) | [Commits or pull requests](https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/commits/main) |
 
-Credit: the original team of `Data_Warehouse_IJCOPI` and the authors of the manuscript (FILL_IN), the open data sources cited by the article, and the repository's license (FILL_IN). The improvement scripts are original work.
+Credit: the original team of `Data_Warehouse_IJCOPI` and the authors of the manuscript (Hurtado Avilés, Velázquez Arrieta, Pulido Morales, García López, Hernández Martínez and Zagal Flores), the open data sources cited by the article, and the repository's license (MIT). The improvement scripts are original work.

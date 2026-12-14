@@ -60,12 +60,12 @@ A PostgreSQL 16 database with a Flask web application for a civil/family law fir
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/tree/v1.0-final"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/tree/v1.0-final"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://pushcart-encrust-cement.ngrok-free.dev/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
   <a href="FILL_IN_YOUTUBE_URL?t=0"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](https://github.com/LeonardRys3005/Proyecto_Base_De_Datos/commits/main) · [GitHub Pages](https://leonardrys3005.github.io/Proyecto_Base_de_Datos/)
+[Team contributions](https://github.com/LeonardRys3005/Proyecto_Base_de_Datos/commits/main) · [GitHub Pages](https://leonardrys3005.github.io/Proyecto_Base_de_Datos/)
 
 #### Demo video
 
@@ -79,8 +79,8 @@ A star-schema warehouse of water consumption by neighborhood and climate in Mexi
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/tree/v1.0-mejoras"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="FILL_IN_FORK_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
+  <a href="https://github.com/LeonardRys3005/Data_Warehouse_IJCOPI/tree/b7ca7c73abbb60805320920d38dc73883f05c868"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://leonardrys3005.github.io/Data_Warehouse_IJCOPI/ijcopi/mapa-zm.html?ind=m_litros"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
   <a href="FILL_IN_YOUTUBE_URL?t=FILL_IN_SECONDS"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 

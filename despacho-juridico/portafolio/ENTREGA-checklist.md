@@ -6,7 +6,7 @@ La estructura sigue la plantilla del profesor (`plantillas/` del repositorio gru
 1. En tu máquina: `docker compose run --build --rm pruebas` → `TODO BIEN: 23 pasos sin errores`.
 2. Sube el proyecto a tu repositorio, crea la etiqueta `v1.0-final` y publica GitHub Pages (Settings → Pages → `main` + `/docs`).
 3. ngrok: levanta con `--profile publico`, prueba desde el celular y toma las capturas.
-4. Fork del almacén: copia `principal/docs/mejoras/` a `warehouse/mejoras/`, abre los 3 issues (`principal/docs/issues-propuestas.md`), haz commit por mejora, etiqueta `v1.0-mejoras`, ejecuta los scripts y captura.
+4. Fork del almacén: copia `principal/docs/mejoras/` a `warehouse/mejoras/`, abre los 3 issues (`principal/docs/issues-propuestas.md`), haz commit por mejora, (opcional) etiqueta `v1.0-mejoras`, ejecuta los scripts y captura.
 
 ## 2. Capturas (nombres exactos que usa la plantilla)
 `propio/docs/img/parcial-1/`: `04-landing-publica.png` (01-03 ya están generadas desde tus diagramas).

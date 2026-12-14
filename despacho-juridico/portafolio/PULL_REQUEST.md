@@ -19,7 +19,7 @@ Single portfolio submission for the three partial deliveries, with evidence for 
 
 ### How to test
 ```bash
-git clone https://github.com/LeonardRys3005/Proyecto_Base_De_Datos && cd Proyecto_Base_De_Datos && git checkout v1.0-final
+git clone https://github.com/LeonardRys3005/Proyecto_Base_de_Datos && cd Proyecto_Base_de_Datos && git checkout v1.0-final
 cp .env.example .env
 docker compose run --build --rm pruebas   # rebuilds the DB, loads data, runs 23 checks; must end with "TODO BIEN: 23 pasos sin errores"
 docker compose up --build                 # web app on http://localhost:8000 (test credentials in .env.example)

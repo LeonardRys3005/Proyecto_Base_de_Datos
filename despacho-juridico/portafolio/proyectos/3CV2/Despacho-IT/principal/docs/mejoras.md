@@ -4,8 +4,6 @@
 
 ## Proposals (Partial 2) 
 
-[COMPLETAR: reconcilia esta tabla con las mejoras que escribiste en el segundo parcial. Si propusiste otras, cámbialas por las tuyas o implementa las tuyas con el mismo formato.]
-
 | # | Limitación | Cambio | Prueba |
 |---|---|---|---|
 | M1 | El almacén acepta valores imposibles (consumo negativo, mes 13, bimestre 9). | `CHECK` de dominio en `fact_consumo_agua` y `dim_tiempo`. | Insertar un hecho con consumo −999 y una fecha con mes 13: antes se aceptan; después se rechazan; los 70,886 hechos existentes no cambian. |
@@ -13,7 +11,7 @@
 | M3 | Quien consulta usa un rol con permisos de escritura. | Rol `dw_lectura` con solo `SELECT`. | Antes puede borrar; después `DELETE`/`UPDATE`/`INSERT` dan `permission denied` y `SELECT` funciona. |
 
 ## 4. Mejoras implementadas y verificadas
-Código: `docs/mejoras/` (`m1-restricciones-dominio.sql`, `m2-vista-grano-colonia.sql`, `m3-rol-solo-lectura.sql`). Commit/etiqueta: `v1.0-final` [COMPLETAR commit en tu fork del almacén si copias estos scripts allí, p. ej. a `warehouse/mejoras/`].
+Código: `docs/mejoras/` (`m1-restricciones-dominio.sql`, `m2-vista-grano-colonia.sql`, `m3-rol-solo-lectura.sql`). Commit in the fork: `b7ca7c7`.
 
 Cómo se ejecutan (sobre una **copia** de la base; no modifica la original):
 ```bash
@@ -30,5 +28,5 @@ Salida real de la ejecución: `docs/mejoras/salida.txt`.
 | M2 | 70,886 filas; 10,641 combinaciones; suma 120,357,145.33; en el bimestre 1: 23,266 filas de hecho para 1,553 colonias | Vista: **10,641** filas = 10,641 combinaciones; suma **idéntica** 120,357,145.33; hasta 111 renglones colapsados en uno |
 | M3 | El propietario puede `DELETE` | `dw_lectura`: `SELECT` devuelve 70,886; `DELETE`, `UPDATE`, `INSERT` → `permission denied` |
 
-Capturas (una por mejora funcionando): `evidencias-capturas/parcial3/` [COMPLETAR: ejecuta los scripts en tu pgAdmin/psql y captura cada salida].
+Capturas (una por mejora funcionando): `evidencias-capturas/parcial3/` see `img/parcial-3/mejora-01.png`, `mejora-02.png` and `mejora-03.png`.
 
