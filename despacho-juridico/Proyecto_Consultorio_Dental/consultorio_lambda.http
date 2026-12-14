@@ -1,0 +1,217 @@
+### API de Consultorio Dental - AWS Lambda
+@baseUrl = https://bx0i0omxaa.execute-api.mx-central-1.amazonaws.com
+@route = /server_function
+@odontologoId = 1
+@pacienteId = 1
+@citaId = 1
+@bloqueoId = 1
+@indiceId = 1
+
+### NOTAS
+### Usa REST Client en VS Code. Sustituye los IDs y fechas por datos reales.
+### Fechas: AAAA-MM-DD. Fecha/hora: AAAA-MM-DDTHH:MM.
+### IMPORTANTE: la Lambda compartida espera rutas /pacientes, /citas, /agenda y /higiene.
+### Si API Gateway envía /server_function/pacientes tal cual, la Lambda dará 404.
+### Configura API Gateway para quitar ese prefijo o modifica _parsear() para retirarlo.
+
+###############################################################################
+### PACIENTES
+###############################################################################
+
+### 1. Listar pacientes
+GET {{baseUrl}}{{route}}/pacientes?id_odontologo={{odontologoId}}
+Accept: application/json
+
+### 2. Detalle por ID
+GET {{baseUrl}}{{route}}/pacientes/detalle?id_odontologo={{odontologoId}}&id_paciente={{pacienteId}}
+Accept: application/json
+
+### 3. Detalle por nombre (no enviar id_paciente al mismo tiempo)
+GET {{baseUrl}}{{route}}/pacientes/detalle?id_odontologo={{odontologoId}}&nombre=Juan
+Accept: application/json
+
+### 4. Crear paciente
+POST {{baseUrl}}{{route}}/pacientes
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "numero_expediente": "EXP-0001",
+  "nombre_completo": "Juan Pérez López",
+  "fecha_nacimiento": "1990-05-20",
+  "motivo_consulta": "Limpieza dental",
+  "antecedente": {
+    "descripcion": "Alergia reportada por el paciente",
+    "fecha_diagnostico": "2020-03-15"
+  }
+}
+
+### 5. Actualizar paciente
+PUT {{baseUrl}}{{route}}/pacientes
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "id_paciente": {{pacienteId}},
+  "nombre_completo": "Juan Pérez López",
+  "fecha_nacimiento": "1990-05-20"
+}
+
+### 6. Eliminar registros del paciente para este odontólogo (DESTRUCTIVO)
+DELETE {{baseUrl}}{{route}}/pacientes?id_odontologo={{odontologoId}}&id_paciente={{pacienteId}}
+
+###############################################################################
+### CITAS
+###############################################################################
+
+### 7. Listar citas por rango
+GET {{baseUrl}}{{route}}/citas?id_odontologo={{odontologoId}}&desde=2026-12-01&hasta=2026-12-31
+
+### 8. Filtrar citas por estado y paciente
+GET {{baseUrl}}{{route}}/citas?id_odontologo={{odontologoId}}&estado=programada&id_paciente={{pacienteId}}
+
+### 9. Crear cita
+POST {{baseUrl}}{{route}}/citas
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "id_paciente": {{pacienteId}},
+  "fecha_inicio": "2026-12-16T10:00",
+  "duracion_min": 30,
+  "motivo": "Revisión dental",
+  "notas": "Primera revisión"
+}
+
+### 10. Crear cita ignorando horario/bloqueos (NO ignora traslapes con otras citas)
+POST {{baseUrl}}{{route}}/citas
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "id_paciente": {{pacienteId}},
+  "fecha_inicio": "2026-12-16T18:30",
+  "duracion_min": 30,
+  "motivo": "Consulta extraordinaria",
+  "notas": "Fuera del horario habitual",
+  "forzar": true
+}
+
+### 11. Actualizar cita
+PUT {{baseUrl}}{{route}}/citas
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "id_cita": {{citaId}},
+  "fecha_inicio": "2026-12-16T11:00",
+  "duracion_min": 45,
+  "motivo": "Revisión y limpieza",
+  "notas": "Horario actualizado"
+}
+
+### 12. Cambiar estado: programada, confirmada, completada, cancelada, no_asistio
+PATCH {{baseUrl}}{{route}}/citas
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "id_cita": {{citaId}},
+  "estado": "confirmada"
+}
+
+### 13. Eliminar cita (DESTRUCTIVO)
+DELETE {{baseUrl}}{{route}}/citas?id_odontologo={{odontologoId}}&id_cita={{citaId}}
+
+###############################################################################
+### AGENDA
+###############################################################################
+
+### 14. Consultar agenda (rango máximo: 62 días)
+GET {{baseUrl}}{{route}}/agenda?id_odontologo={{odontologoId}}&desde=2026-12-01&hasta=2026-12-31
+
+### 15. Consultar disponibilidad
+GET {{baseUrl}}{{route}}/agenda/disponibilidad?id_odontologo={{odontologoId}}&fecha=2026-12-16&duracion_min=30&paso=30
+
+### 16. Reemplazar horarios semanales. 1=lunes ... 7=domingo. [] elimina horarios configurados.
+PUT {{baseUrl}}{{route}}/agenda/horarios
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "horarios": [
+    {"dia_semana": 1, "hora_inicio": "09:00", "hora_fin": "13:00"},
+    {"dia_semana": 1, "hora_inicio": "14:00", "hora_fin": "18:00"},
+    {"dia_semana": 2, "hora_inicio": "09:00", "hora_fin": "18:00"},
+    {"dia_semana": 3, "hora_inicio": "09:00", "hora_fin": "18:00"},
+    {"dia_semana": 4, "hora_inicio": "09:00", "hora_fin": "18:00"},
+    {"dia_semana": 5, "hora_inicio": "09:00", "hora_fin": "18:00"},
+    {"dia_semana": 6, "hora_inicio": "09:00", "hora_fin": "14:00"}
+  ]
+}
+
+### 17. Crear bloqueo de agenda
+POST {{baseUrl}}{{route}}/agenda/bloqueos
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "fecha_inicio": "2026-12-16T13:00",
+  "fecha_fin": "2026-12-16T15:00",
+  "motivo": "Comida o asunto personal"
+}
+
+### 18. Eliminar bloqueo (DESTRUCTIVO)
+DELETE {{baseUrl}}{{route}}/agenda/bloqueos?id_odontologo={{odontologoId}}&id_bloqueo={{bloqueoId}}
+
+###############################################################################
+### ÍNDICE DE HIGIENE ORAL (OHI-S)
+###############################################################################
+
+### 19. Listar evaluaciones de un paciente
+GET {{baseUrl}}{{route}}/higiene?id_odontologo={{odontologoId}}&id_paciente={{pacienteId}}
+
+### 20. Crear evaluación OHI-S. Piezas: 16, 11, 26, 36, 31, 46.
+### residuos/calculo: valores de 0 a 3. Se requieren al menos 2 piezas.
+POST {{baseUrl}}{{route}}/higiene
+Content-Type: application/json
+
+{
+  "id_odontologo": {{odontologoId}},
+  "id_paciente": {{pacienteId}},
+  "fecha_evaluacion": "2026-12-14",
+  "observaciones": "Evaluación de control",
+  "piezas": [
+    {"pieza": 16, "residuos": 1, "calculo": 0},
+    {"pieza": 11, "residuos": 1, "calculo": 1},
+    {"pieza": 26, "residuos": 0, "calculo": 0},
+    {"pieza": 36, "residuos": 2, "calculo": 1},
+    {"pieza": 31, "residuos": 1, "calculo": 0},
+    {"pieza": 46, "residuos": 0, "calculo": 1}
+  ]
+}
+
+### 21. Eliminar evaluación OHI-S (DESTRUCTIVO)
+DELETE {{baseUrl}}{{route}}/higiene?id_odontologo={{odontologoId}}&id_indice={{indiceId}}
+
+###############################################################################
+### TODAS LAS RUTAS QUE EXISTEN EN EL CÓDIGO
+###############################################################################
+### GET     /pacientes
+### GET     /pacientes/detalle
+### POST    /pacientes
+### PUT     /pacientes
+### DELETE  /pacientes
+### GET     /citas
+### POST    /citas
+### PUT     /citas
+### PATCH   /citas
+### DELETE  /citas
+### GET     /agenda
+### GET     /agenda/disponibilidad
+### PUT     /agenda/horarios
+### POST    /agenda/bloqueos
+### DELETE  /agenda/bloqueos
+### GET     /higiene
+### POST    /higiene
+### DELETE  /higiene
